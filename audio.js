@@ -53,7 +53,35 @@
     if (p && p.then) p.then(function () { started = true; btn.innerHTML = icon(true); removeGesture(); }).catch(function () {});
     else { started = true; removeGesture(); }
   }
-  function onGesture() { start(); }
+  var chimed = false;
+  function chime() {
+    if (chimed) return; chimed = true;
+    try {
+      var e = new (window.AudioContext || window.webkitAudioContext)(), a = e.currentTime;
+      [523.25, 659.25, 783.99, 1046.5].forEach(function (f, r) {
+        var n = e.createOscillator(), l = e.createGain(); n.connect(l); l.connect(e.destination); n.type = "sine";
+        var o = a + .1 * r; n.frequency.setValueAtTime(f, o); l.gain.setValueAtTime(0, a);
+        l.gain.linearRampToValueAtTime(.035 - .005 * r, o + .01); l.gain.exponentialRampToValueAtTime(.001, o + 1.8); n.start(o); n.stop(o + 1.8);
+      });
+      [1567.98, 2093].forEach(function (f, r) {
+        var n = e.createOscillator(), l = e.createGain(); n.connect(l); l.connect(e.destination); n.type = "sine";
+        var o = a + .35 + .1 * r; n.frequency.setValueAtTime(f, o); l.gain.setValueAtTime(0, a);
+        l.gain.linearRampToValueAtTime(.015, o + .02); l.gain.exponentialRampToValueAtTime(.001, o + 1.2); n.start(o); n.stop(o + 1.2);
+      });
+      var t = e.createOscillator(), g = e.createGain(), fl = e.createBiquadFilter();
+      t.connect(fl); fl.connect(g); g.connect(e.destination); t.type = "sine"; t.frequency.setValueAtTime(261.63, a);
+      fl.type = "lowpass"; fl.frequency.value = 400; g.gain.setValueAtTime(0, a); g.gain.linearRampToValueAtTime(.025, a + .4);
+      g.gain.setValueAtTime(.02, a + 1); g.gain.exponentialRampToValueAtTime(.001, a + 2.5); t.start(a); t.stop(a + 2.5);
+      setTimeout(function () {
+        [783.99, 987.77, 1174.66, 1567.98].forEach(function (f, i) {
+          var r = e.createOscillator(), c = e.createGain(); r.connect(c); c.connect(e.destination); r.type = "sine";
+          var l = e.currentTime + .06 * i; r.frequency.setValueAtTime(f, l); c.gain.setValueAtTime(0, e.currentTime);
+          c.gain.linearRampToValueAtTime(.025, l + .01); c.gain.exponentialRampToValueAtTime(.001, l + .6); r.start(l); r.stop(l + .6);
+        });
+      }, 1200);
+    } catch (x) {}
+  }
+  function onGesture(ev) { if (ev && ev.type === "click" && !(btn && btn.contains(ev.target))) chime(); start(); }
   function addGesture() { ["pointerdown", "touchend", "click", "keydown"].forEach(function (ev) { window.addEventListener(ev, onGesture, true); }); }
   function removeGesture() { ["pointerdown", "touchend", "click", "keydown"].forEach(function (ev) { window.removeEventListener(ev, onGesture, true); }); }
 
