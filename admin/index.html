@@ -41,6 +41,7 @@ h2{font-size:18px;margin:0 0 10px;color:#2f4a33}
 </div>
 
 <div class="hidden" id="panel">
+  <div class="card" id="vis"><h2>عدد الزوار</h2><div id="vst" class="st"></div><div id="vbody"></div></div>
   <div class="card">
     <h2>الأصوات</h2>
     <div id="tracks"></div>
@@ -91,13 +92,24 @@ function collect(){
   });
   return out;
 }
+
+var AR=function(n){return String(n).replace(/\d/g,function(c){return"٠١٢٣٤٥٦٧٨٩"[c]})};
+function loadStats(){rpc("get_visit_stats",{pw:PW}).then(function(r){var s=r.json;if(!r.ok||!s||typeof s!=="object"){$("vst").textContent="العداد لسه مش جاهز";return}
+ $("vst").textContent="";var pd={};(s.per_design||[]).forEach(function(x){pd[x.design]=x});
+ var h='<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">';
+ [["كل الزوار",s.unique_visitors],["زوار النهارده",s.today_unique],["كل الزيارات",s.total_visits],["زيارات النهارده",s.today_visits]].forEach(function(c){h+='<div style="background:#f7f4ee;border-radius:12px;padding:10px;text-align:center"><div style="font-size:26px;font-weight:700;color:#8a6420">'+AR(c[1]||0)+'</div><div style="font-size:13px">'+c[0]+'</div></div>'});
+ h+='</div><b style="font-size:14px">لكل دعوة (زوار / زيارات)</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;margin:6px 0 12px;font-size:14px">';
+ var ks=["home"];for(var i=1;i<=26;i++)ks.push(String(i));
+ ks.forEach(function(k){var x=pd[k]||{};h+='<div style="display:flex;justify-content:space-between;border-bottom:1px dashed #e2d6b8"><span>'+(k==="home"?"المعرض":"دعوة "+AR(k))+'</span><span>'+AR(x.unique||0)+" / "+AR(x.visits||0)+'</span></div>'});
+ h+='</div><b style="font-size:14px">آخر ٧ أيام</b>';(s.last7||[]).forEach(function(x){h+='<div style="display:flex;justify-content:space-between;font-size:14px;border-bottom:1px dashed #e2d6b8"><span dir="ltr">'+x.day+'</span><span>'+AR(x.unique)+" / "+AR(x.visits)+'</span></div>'});
+ $("vbody").innerHTML=h}).catch(function(){$("vst").textContent="مشكلة في الاتصال"})}
 function enter(pw,silent){
   $("go").disabled=true;if(!silent)$("lst").textContent="";
   return rpc("check_admin",{pw:pw}).then(function(r){
     if(!(r.ok&&r.json===true)){sessionStorage.removeItem("ap");if(!silent)$("lst").textContent="كلمة السر غلط";$("go").disabled=false;return}
     PW=pw;sessionStorage.setItem("ap",pw);
     return Promise.all([fetch("/audio/tracks.json").then(function(x){return x.json()}),rpc("get_site_config",{})]).then(function(a){
-      tracks=a[0];cfg=(a[1].ok&&a[1].json)||{};build();
+      tracks=a[0];cfg=(a[1].ok&&a[1].json)||{};build();loadStats();
       $("login").classList.add("hidden");$("panel").classList.remove("hidden");$("bar").classList.remove("hidden");$("go").disabled=false;
     });
   }).catch(function(){$("lst").textContent="حصلت مشكلة في الاتصال، جرب تاني";$("go").disabled=false});
