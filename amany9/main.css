@@ -5677,3 +5677,6 @@ body,
 
 .w9-board{direction:ltr}
 .w9-board em{direction:rtl}
+
+/* Arabic joining fix: any letter-spacing detaches letters on Safari/WebKit */
+:lang(ar), :lang(ar) *, :lang(ar) *::before, :lang(ar) *::after { letter-spacing: normal !important; }

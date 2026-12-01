@@ -7850,3 +7850,6 @@ a.lb-social:hover {
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
 
 .brn-cell .brn-num{top:0 !important;left:0 !important;right:0 !important;bottom:auto !important;height:auto !important;aspect-ratio:1/1 !important;transform:translateY(-.12em) !important;display:flex !important;align-items:center;justify-content:center;text-align:center;padding:0;margin:0}
+
+/* Arabic joining fix: any letter-spacing detaches letters on Safari/WebKit */
+:lang(ar), :lang(ar) *, :lang(ar) *::before, :lang(ar) *::after { letter-spacing: normal !important; }

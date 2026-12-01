@@ -5496,3 +5496,6 @@ body,
   }
 }
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
+
+/* Arabic joining fix: any letter-spacing detaches letters on Safari/WebKit */
+:lang(ar), :lang(ar) *, :lang(ar) *::before, :lang(ar) *::after { letter-spacing: normal !important; }
