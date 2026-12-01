@@ -83,9 +83,94 @@ const DESIGNS = [
     desc: "لعبة توصيل النجوم الأول: توصّل النجوم ببعض بالترتيب، وبعدها تبدأ رحلة مرسومة بين ليل ونهار.",
     palette: ["#1d2a5c", "#f3d27a", "#eef1f7"],
   },
+  {
+    slug: "vwae25wtmd1o",
+    name: "ليلة النيل",
+    cat: "night",
+    desc: "ليل على النيل وفانوسين: اسحب أي فانوس ناحية التاني لحد ما يتقابلوا، وبعدها تبدأ الرحلة.",
+    palette: ["#1a1b4b", "#f2c66d", "#e8604c"],
+  },
+  {
+    slug: "kmcollvj9whk",
+    name: "ورد أبيض على أخضر",
+    cat: "nature",
+    desc: "كارت كريمي بورد أبيض على خلفية خضرا هادية، وزرار «فتح» بيفتح الدعوة.",
+    palette: ["#2f5a3e", "#c9a24a", "#f4ead2"],
+  },
+  {
+    slug: "pm0sow0nnss9",
+    name: "عنّابي بسيط",
+    cat: "lux",
+    desc: "عنّابي غامق بورد وردي وإطار ذهبي رفيع، بسيط وفخم، وزرار «فتح» بيفتح الدعوة.",
+    palette: ["#6b1428", "#c9a275", "#f3e6e0"],
+  },
+  {
+    slug: "iygrt4303d4s",
+    name: "سانتوريني أزرق",
+    cat: "nature",
+    desc: "غلاف قوس أبيض على أزرق بحري متدرج، وورد ديزي أبيض وأزرق بيتمايل، وبعد «فتح» الدعوة كاملة.",
+    palette: ["#1d3f7a", "#c9a24a", "#ffffff"],
+  },
+  {
+    slug: "8a9yens0umiy",
+    name: "ذهبي دافئ",
+    cat: "warm",
+    desc: "كارت كريمي دافي بورد أبيض وورق ذهبي على خلفية بني غامق، وزرار «فتح» يفتح الدعوة.",
+    palette: ["#4a2f12", "#c9a24a", "#f6e7c4"],
+  },
+  {
+    slug: "0kpqajr3ypfy",
+    name: "وردي ناعم",
+    cat: "nature",
+    desc: "كارت زجاجي شفاف على تدرج وردي، بورد أبيض وأخضر، وزرار «فتح» بلون العنّابي.",
+    palette: ["#d9729a", "#7b2d4a", "#ffffff"],
+  },
+  {
+    slug: "n8r3ydz3ycq0",
+    name: "أخضر هادي",
+    cat: "nature",
+    desc: "كارت أبيض على خلفية أخضر رمادي هادية، وزهور الكالا البيضا في الركنين.",
+    palette: ["#a9b8a6", "#3d4a42", "#ffffff"],
+  },
+  {
+    slug: "dz6tgvcww875",
+    name: "دايرة زرقا",
+    cat: "nature",
+    desc: "كارت دايري أبيض على أزرق ملكي، وورد ديزي أبيض وأزرق، وزرار «فتح» كحلي.",
+    palette: ["#1d3f8a", "#c9a24a", "#ffffff"],
+  },
+  {
+    slug: "ln6hrota8ejl",
+    name: "قوس بنفسجي",
+    cat: "lux",
+    desc: "قوس كريمي على بنفسجي غامق، وورد أبيض وفوشيا، وزرار «فتح» بنفسجي.",
+    palette: ["#4a1459", "#c9a24a", "#f6e7c4"],
+  },
+  {
+    slug: "iceulgmyh2b6",
+    name: "لافندر",
+    cat: "nature",
+    desc: "كارت زجاجي على تدرج لافندر، وورد ديزي أبيض كبير، وزرار «فتح» بنفسجي.",
+    palette: ["#b58ad0", "#5b3a82", "#ffffff"],
+  },
+  {
+    slug: "8en78uxlwzny",
+    name: "كحلي كريمي",
+    cat: "lux",
+    desc: "كارت كريمي على كحلي غامق، وورد أبيض بأوراق رمادي أزرق، وزرار «فتح» كحلي.",
+    palette: ["#17274f", "#a8935c", "#f4efe0"],
+  },
+  {
+    slug: "e0om2pmnyc9j",
+    name: "كراميل دايري",
+    cat: "warm",
+    desc: "كارت دايري كريمي على كراميل ودهبي، وورد ديزي أبيض، وزرار «فتح» بني.",
+    palette: ["#b57d48", "#5a3a22", "#f6e9d2"],
+  },
 ];
 
-const link = (slug) => BASE + slug;
+DESIGNS.forEach((d, i) => (d.n = i + 1));
+const link = (slug) => location.origin + "/amany" + (DESIGNS.find((d) => d.slug === slug) || {}).n;
 const catLabel = (key) => (CATS.find((c) => c.key === key) || {}).label || "";
 const $ = (sel) => document.querySelector(sel);
 
@@ -275,8 +360,49 @@ window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
 /* ---------- boot ---------- */
+const SB = "https://czwtwqoqdoskrbpxrqsm.supabase.co";
+const SBKEY = "sb_publishable_gW0_i5hy6fMAaTMOK_e4kQ_oxz8y11J";
+async function loadConfig() {
+  try {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 2500);
+    const r = await fetch(SB + "/rest/v1/rpc/get_site_config", {
+      method: "POST",
+      headers: { apikey: SBKEY, Authorization: "Bearer " + SBKEY, "Content-Type": "application/json" },
+      body: "{}",
+      signal: ctl.signal,
+    });
+    clearTimeout(t);
+    const cfg = await r.json();
+    const ov = (cfg && cfg.designs) || {};
+    for (let i = DESIGNS.length - 1; i >= 0; i--) {
+      const o = ov[String(DESIGNS[i].n)];
+      if (!o) continue;
+      if (o.hidden) DESIGNS.splice(i, 1);
+      else if (o.name && String(o.name).trim()) DESIGNS[i].name = String(o.name).trim();
+    }
+  } catch (e) {}
+}
 buildFilters();
+
+/* automatic intro count */
+(function () {
+  const n = DESIGNS.length;
+  const words = { 3: "تلات", 4: "أربع", 5: "خمس", 6: "ست", 7: "سبع", 8: "تمان", 9: "تسع", 10: "عشر", 11: "حداشر", 12: "اتناشر" };
+  const el = document.getElementById("count-phrase");
+  if (!el) return;
+  const ar = String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[d]);
+  el.setAttribute("dir", "rtl");
+  el.style.unicodeBidi = "isolate";
+  el.textContent = `${ar} تصميم`;
+})();
 render();
+loadConfig().then(() => {
+  buildFilters();
+  const el = document.getElementById("count-phrase");
+  if (el) el.textContent = `${String(DESIGNS.length).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[d])} تصميم`;
+  render();
+});
 
 const initial = location.hash.match(/^#d\/(.+)$/);
 if (initial) openSheet(initial[1], false);

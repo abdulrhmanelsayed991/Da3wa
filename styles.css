@@ -55,8 +55,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.25;margin:0}
   font-family:var(--display);font-size:1.35rem;line-height:1;
   padding-bottom:2px;
 }
-.brand-text{display:flex;flex-direction:column;line-height:1.15}
-.brand-text strong{font-family:var(--display);font-size:1.15rem}
+.brand-text{display:flex;flex-direction:column;line-height:1.4;gap:1px}
+.brand-text strong{font-family:var(--display);font-size:1.15rem;line-height:1.5;padding-top:2px;overflow:visible}
 .brand-text small{font-size:.68rem;color:var(--muted);letter-spacing:.02em}
 .topbar-link{
   font-size:.82rem;color:var(--ink-soft);

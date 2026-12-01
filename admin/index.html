@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>لوحة التحكم</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f4ee;color:#2b2b2b;font-family:"Almarai","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;line-height:1.6}
+main{max-width:640px;margin:0 auto;padding:22px 14px 110px}
+h1{text-align:center;color:#8a6420;font-size:26px;margin:6px 0 4px}
+.sub{text-align:center;opacity:.7;font-size:14px;margin:0 0 18px}
+.card{background:#fffdf8;border:1.5px solid #b8893a;border-radius:18px;padding:16px;margin:0 0 14px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+input[type=password],input[type=text],select{width:100%;padding:11px 12px;border-radius:12px;border:1.5px solid #cdb27a;background:#fff;font:inherit;font-size:16px}
+input[type=password]{direction:ltr;text-align:center}
+button{font:inherit;cursor:pointer}
+.btn{display:block;width:100%;padding:12px;border:0;border-radius:999px;background:#b8893a;color:#fff;font-size:17px;font-weight:700}
+.btn:disabled{opacity:.55}
+.btn2{padding:8px 14px;border-radius:999px;border:1.5px solid #b8893a;background:#fff;color:#8a6420;font-size:14px}
+.st{min-height:22px;margin:8px 0 0;text-align:center;font-size:14px;color:#a33a4a}
+.ok{color:#2f6b3a}
+.hidden{display:none}
+h2{font-size:18px;margin:0 0 10px;color:#2f4a33}
+.trk{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed #e2d6b8}
+.trk:last-child{border:0}
+.trk b{flex:1;font-size:15px}
+.row{display:grid;grid-template-columns:56px 1fr;gap:10px;padding:12px 0;border-bottom:1px dashed #e2d6b8}
+.row:last-child{border:0}
+.row img{width:56px;height:98px;object-fit:cover;border-radius:10px;border:1px solid #d9c9a0}
+.row .f{display:grid;gap:7px}
+.row .h{display:flex;align-items:center;gap:8px;font-size:14px}
+.row .t{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.row a{color:#8a6420}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fffdf8ee;border-top:1.5px solid #b8893a;padding:10px 14px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.bar .in{max-width:640px;margin:0 auto}
+</style></head><body><main>
+<h1>لوحة التحكم</h1>
+<p class="sub">الصوت والأسماء لكل دعوة</p>
+
+<div class="card" id="login">
+  <input id="pw" type="password" placeholder="كلمة السر" autocomplete="current-password">
+  <div style="height:10px"></div>
+  <button class="btn" id="go" type="button">دخول</button>
+  <p class="st" id="lst" role="status"></p>
+</div>
+
+<div class="hidden" id="panel">
+  <div class="card">
+    <h2>الأصوات</h2>
+    <div id="tracks"></div>
+  </div>
+  <div class="card">
+    <h2>الافتراضي لكل الدعوات</h2>
+    <select id="def"></select>
+    <p class="sub" style="margin:8px 0 0;font-size:13px">«عشوائي» يعني كل مرة حد يفتح الدعوة يشتغل صوت مختلف من الأصوات.</p>
+  </div>
+  <div class="card">
+    <h2>الدعوات</h2>
+    <div id="rows"></div>
+  </div>
+</div>
+</main>
+<div class="bar hidden" id="bar"><div class="in"><button class="btn" id="save" type="button">حفظ التعديلات</button><p class="st" id="sst" role="status"></p></div></div>
+<script>
+var SB="https://czwtwqoqdoskrbpxrqsm.supabase.co",KEY="sb_publishable_gW0_i5hy6fMAaTMOK_e4kQ_oxz8y11J";
+var H={apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json"};
+var DESIGNS=[{"n":1,"slug":"dt9lwjuxsnqo","name":"الأخضر والذهب"},{"n":2,"slug":"j7otl4p993x4","name":"طيني دافئ"},{"n":3,"slug":"9cvl92tarttw","name":"ليلة الفانوس"},{"n":4,"slug":"w8zb2iaxvumv","name":"فانوس بنفسجي"},{"n":5,"slug":"elsjy1hko0h0","name":"خطاب الفرح"},{"n":6,"slug":"dstobymlktwk","name":"نجمة الفسيفساء"},{"n":7,"slug":"bsz0g3vz66kl","name":"حديقة الفرح"},{"n":8,"slug":"jxzjqoa3w4zo","name":"الباب الأزرق"},{"n":9,"slug":"q88u6pb75693","name":"تذكرة الفرح"},{"n":10,"slug":"vr82v47gjkj5","name":"رحلة الفرح"},{"n":11,"slug":"vwae25wtmd1o","name":"ليلة النيل"},{"n":12,"slug":"kmcollvj9whk","name":"ورد أبيض على أخضر"},{"n":13,"slug":"pm0sow0nnss9","name":"عنّابي بسيط"},{"n":14,"slug":"iygrt4303d4s","name":"سانتوريني أزرق"},{"n":15,"slug":"8a9yens0umiy","name":"ذهبي دافئ"},{"n":16,"slug":"0kpqajr3ypfy","name":"وردي ناعم"},{"n":17,"slug":"n8r3ydz3ycq0","name":"أخضر هادي"},{"n":18,"slug":"dz6tgvcww875","name":"دايرة زرقا"},{"n":19,"slug":"ln6hrota8ejl","name":"قوس بنفسجي"},{"n":20,"slug":"iceulgmyh2b6","name":"لافندر"},{"n":21,"slug":"8en78uxlwzny","name":"كحلي كريمي"},{"n":22,"slug":"e0om2pmnyc9j","name":"كراميل دايري"}];
+var $=function(id){return document.getElementById(id)};
+var tracks=[],cfg={},PW="";
+function rpc(fn,body){return fetch(SB+"/rest/v1/rpc/"+fn,{method:"POST",headers:H,body:JSON.stringify(body)}).then(function(r){return r.json().then(function(j){return{ok:r.ok,json:j}})})}
+var player=new Audio();var playing=null;
+function opts(extra){var o=(extra?'<option value="default">زي الافتراضي</option>':'')+'<option value="random">عشوائي</option><option value="off">بدون صوت</option>';tracks.forEach(function(t){o+='<option value="'+t.id+'">'+t.name+'</option>'});return o}
+function build(){
+  var tr=$("tracks");tr.innerHTML="";
+  tracks.forEach(function(t){var d=document.createElement("div");d.className="trk";var b=document.createElement("b");b.textContent=t.name;var p=document.createElement("button");p.type="button";p.className="btn2";p.textContent="تشغيل";p.onclick=function(){if(playing===t.id){player.pause();playing=null;p.textContent="تشغيل";return}document.querySelectorAll(".trk .btn2").forEach(function(x){x.textContent="تشغيل"});player.src=t.file;player.play();playing=t.id;p.textContent="إيقاف"};d.appendChild(b);d.appendChild(p);tr.appendChild(d)});
+  $("def").innerHTML=opts(false);$("def").value=cfg.defaultAudio||"random";
+  var rows=$("rows");rows.innerHTML="";
+  DESIGNS.forEach(function(d){
+    var o=(cfg.designs&&cfg.designs[d.n])||{};
+    var r=document.createElement("div");r.className="row";
+    r.innerHTML='<img alt="" loading="lazy" src="/img/d-'+d.slug+'.jpg"><div class="f"><div class="t"><b>دعوة رقم '+d.n+'</b><a href="/amany'+d.n+'" target="_blank" rel="noopener">فتح</a></div><input type="text" data-k="name" data-n="'+d.n+'" placeholder="'+d.name+'"><select data-k="audio" data-n="'+d.n+'">'+opts(true)+'</select><label class="h"><input type="checkbox" data-k="hidden" data-n="'+d.n+'"> إخفاء من المعرض</label></div>';
+    rows.appendChild(r);
+    r.querySelector('[data-k=name]').value=o.name||"";
+    r.querySelector('[data-k=audio]').value=o.audio||"default";
+    r.querySelector('[data-k=hidden]').checked=!!o.hidden;
+  });
+}
+function collect(){
+  var out={defaultAudio:$("def").value,designs:{}};
+  DESIGNS.forEach(function(d){
+    var q=function(k){return document.querySelector('[data-k='+k+'][data-n="'+d.n+'"]')};
+    var o={};var nm=q("name").value.trim();var a=q("audio").value;var h=q("hidden").checked;
+    if(nm)o.name=nm;if(a&&a!=="default")o.audio=a;if(h)o.hidden=true;
+    if(Object.keys(o).length)out.designs[d.n]=o;
+  });
+  return out;
+}
+function enter(pw,silent){
+  $("go").disabled=true;if(!silent)$("lst").textContent="";
+  return rpc("check_admin",{pw:pw}).then(function(r){
+    if(!(r.ok&&r.json===true)){sessionStorage.removeItem("ap");if(!silent)$("lst").textContent="كلمة السر غلط";$("go").disabled=false;return}
+    PW=pw;sessionStorage.setItem("ap",pw);
+    return Promise.all([fetch("/audio/tracks.json").then(function(x){return x.json()}),rpc("get_site_config",{})]).then(function(a){
+      tracks=a[0];cfg=(a[1].ok&&a[1].json)||{};build();
+      $("login").classList.add("hidden");$("panel").classList.remove("hidden");$("bar").classList.remove("hidden");$("go").disabled=false;
+    });
+  }).catch(function(){$("lst").textContent="حصلت مشكلة في الاتصال، جرب تاني";$("go").disabled=false});
+}
+$("go").onclick=function(){var v=$("pw").value;if(v)enter(v,false)};
+$("pw").onkeydown=function(e){if(e.key==="Enter")$("go").click()};
+$("save").onclick=function(){
+  $("save").disabled=true;$("sst").className="st";$("sst").textContent="";
+  rpc("set_site_config",{pw:PW,cfg:collect()}).then(function(r){
+    if(r.ok&&r.json===true){$("sst").className="st ok";$("sst").textContent="اتحفظ ✓"}
+    else{$("sst").textContent="ماتحفظش، جرب تاني"}
+    $("save").disabled=false;
+  }).catch(function(){$("sst").textContent="حصلت مشكلة في الاتصال";$("save").disabled=false});
+};
+var s=sessionStorage.getItem("ap");if(s)enter(s,true);
+</script><script src="/digits.js"></script></body></html>
