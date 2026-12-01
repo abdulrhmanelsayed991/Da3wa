@@ -12563,7 +12563,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var AR = (n) => n.toLocaleString("ar-EG");
   var HOME = "2026-12-12T00:00:00+02:00";
   var HOTEL = "2026-12-14T00:00:00+02:00";
-  var ICS = "data:text/calendar;charset=utf-8," + encodeURIComponent(["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//wedding//AR", "BEGIN:VEVENT", "UID:home-20261212@wedding", "DTSTAMP:20261201T000000Z", "DTSTART;VALUE=DATE:20261212", "DTEND;VALUE=DATE:20261213", "SUMMARY:\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A - \u0625\u0633\u0644\u0627\u0645 \u0648\u0623\u0645\u0627\u0646\u064A", "END:VEVENT", "BEGIN:VEVENT", "UID:hotel-20261214@wedding", "DTSTAMP:20261201T000000Z", "DTSTART;TZID=Africa/Cairo:20261214T180000", "DTEND;TZID=Africa/Cairo:20261214T220000", "SUMMARY:\u062D\u0641\u0644 \u0632\u0641\u0627\u0641 \u0625\u0633\u0644\u0627\u0645 \u0648\u0623\u0645\u0627\u0646\u064A - \u0641\u0646\u062F\u0642 \u062C\u0648\u0644\u062F\u0646 \u062C\u0648\u064A\u0644 - \u0627\u0644\u0625\u0633\u0645\u0627\u0639\u064A\u0644\u064A\u0629", "END:VEVENT", "END:VCALENDAR"].join("\r\n"));
+  var ICS = "data:text/calendar;charset=utf-8," + encodeURIComponent(["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//wedding//AR", "BEGIN:VEVENT", "UID:home-20261212@wedding", "DTSTAMP:20261201T000000Z", "DTSTART;VALUE=DATE:20261212", "DTEND;VALUE=DATE:20261213", "SUMMARY:الحنة - \u0625\u0633\u0644\u0627\u0645 \u0648\u0623\u0645\u0627\u0646\u064A", "END:VEVENT", "BEGIN:VEVENT", "UID:hotel-20261214@wedding", "DTSTAMP:20261201T000000Z", "DTSTART;TZID=Africa/Cairo:20261214T180000", "DTEND;TZID=Africa/Cairo:20261214T220000", "SUMMARY:\u062D\u0641\u0644 \u0632\u0641\u0627\u0641 \u0625\u0633\u0644\u0627\u0645 \u0648\u0623\u0645\u0627\u0646\u064A - \u0641\u0646\u062F\u0642 \u062C\u0648\u0644\u062F\u0646 \u062C\u0648\u064A\u0644 - \u0627\u0644\u0625\u0633\u0645\u0627\u0639\u064A\u0644\u064A\u0629", "END:VEVENT", "END:VCALENDAR"].join("\r\n"));
   function Leaf({ x: x2, y, r, s = 1, c = 0 }) {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("g", { transform: `translate(${x2} ${y}) rotate(${r}) scale(${s})`, children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: "M0 0 C14 -10 34 -10 54 0 C34 10 14 10 0 0Z", fill: `url(#w12lf${c % 3})` }),
@@ -12828,7 +12828,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: BRIDE })
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "w12-ev", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "w12-lab", children: "\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A" }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "w12-lab", children: "الحنة" }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "w12-day", children: "\u0627\u0644\u0633\u0628\u062A" }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "w12-date", children: [
               /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: AR(12) }),
@@ -12864,7 +12864,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("h3", { className: "w12-t", children: "\u0627\u0644\u0639\u062F \u0627\u0644\u062A\u0646\u0627\u0632\u0644\u064A" }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { className: "w12-cd", children: [
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: AR(dh) }),
-            " \u064A\u0648\u0645 \u0639\u0644\u0649 \u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A"
+            " \u064A\u0648\u0645 \u0639\u0644\u0649 الحنة"
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { className: "w12-cd", children: [
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: AR(dw) }),

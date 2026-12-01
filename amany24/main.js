@@ -12778,7 +12778,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   
   <p class="vh-date" data-move="ce-9">\u0661\u0662 \u0648 \u0661\u0664 \u062F\u064A\u0633\u0645\u0628\u0631 \u0662\u0660\u0662\u0666</p>
   
-  <p class="vh-sub" data-move="ce-10">\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A \u0648\u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641</p>
+  <p class="vh-sub" data-move="ce-10">الحنة \u0648\u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641</p>
   <div class="vh-cue" aria-hidden="true">
     
     <span data-move="ce-11">\u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u062F\u0639\u0648\u0629</span>
@@ -12852,7 +12852,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     <circle cx="156" cy="7" r="1.4" fill="#b9995a"></circle>
   </svg>
   <div class="vc-row vc-row2" role="timer" aria-live="off">
-    <div class="vc-unit"><div class="vc-tile"><span class="vc-num" data-u="home" data-move="ce-7">\u0661\u0661</span></div><span class="vc-lab" data-move="ce-8">\u064A\u0648\u0645 \u0639\u0644\u0649 \u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A</span></div>
+    <div class="vc-unit"><div class="vc-tile"><span class="vc-num" data-u="home" data-move="ce-7">\u0661\u0661</span></div><span class="vc-lab" data-move="ce-8">\u064A\u0648\u0645 \u0639\u0644\u0649 الحنة</span></div>
     <div class="vc-unit"><div class="vc-tile"><span class="vc-num" data-u="wed" data-move="ce-9">\u0669</span></div><span class="vc-lab" data-move="ce-10">\u064A\u0648\u0645 \u0639\u0644\u0649 \u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641</span></div>
   </div>
   <p class="vc-date" data-move="ce-15"></p>
@@ -12891,7 +12891,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   <div class="vd-list">
     <div class="vd-row">
       <span class="vd-ic"><svg viewbox="0 0 24 24" aria-hidden="true" data-move="ce-7"><rect x="4" y="5.5" width="16" height="14" rx="2" fill="none" stroke="#b9995a" stroke-width="1.3"></rect><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="#b9995a" stroke-width="1.3" stroke-linecap="round"></path><path d="M12 12.6l1.1 2.2 2.4.3-1.8 1.6.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.6 2.4-.3z" fill="#b9995a"></path></svg></span>
-      <span class="vd-tx"><span class="vd-lb" data-move="ce-30">\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A</span><span class="vd-v" data-move="ce-31">\u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631 \u0662\u0660\u0662\u0666</span></span>
+      <span class="vd-tx"><span class="vd-lb" data-move="ce-30">الحنة</span><span class="vd-v" data-move="ce-31">\u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631 \u0662\u0660\u0662\u0666</span></span>
     </div>
     <div class="vd-row">
       <span class="vd-ic"><svg viewbox="0 0 24 24" aria-hidden="true" data-move="ce-7"><rect x="4" y="5.5" width="16" height="14" rx="2" fill="none" stroke="#b9995a" stroke-width="1.3"></rect><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="#b9995a" stroke-width="1.3" stroke-linecap="round"></path><path d="M12 12.6l1.1 2.2 2.4.3-1.8 1.6.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.6 2.4-.3z" fill="#b9995a"></path></svg></span>

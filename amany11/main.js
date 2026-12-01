@@ -13098,7 +13098,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("section", { className: "w11-sec", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "w11-card", children: [
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "w11-tag", children: "\u0627\u0644\u064A\u0648\u0645 \u0627\u0644\u0623\u0648\u0644" }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("h2", { children: "\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A" }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("h2", { children: "الحنة" }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "w11-d", children: "\u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631 \u0662\u0660\u0662\u0666" }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "w11-hint", "aria-live": "polite", children: lit.every(Boolean) ? "\u0627\u0644\u0634\u0628\u0627\u0628\u064A\u0643 \u0646\u0648\u0651\u0631\u062A\u060C \u0648\u0627\u0644\u062D\u0645\u0627\u0645 \u0637\u0627\u0631 \u0641\u0631\u062D\u0627\u0646" : "\u0627\u0644\u0645\u0633 \u0627\u0644\u0634\u0628\u0627\u0628\u064A\u0643 \u0648\u0628\u0631\u062C \u0627\u0644\u062D\u0645\u0627\u0645\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0627\u0646\u0632\u0644 \u0644\u062A\u0628\u062F\u0623 \u0627\u0644\u0631\u062D\u0644\u0629" })
           ] }) }),
@@ -13114,7 +13114,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "w11-cd", children: [
               /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
                 /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: AR(dh) }),
-                /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: "\u064A\u0648\u0645 \u0639\u0644\u0649 \u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A" })
+                /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: "\u064A\u0648\u0645 \u0639\u0644\u0649 الحنة" })
               ] }),
               /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
                 /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: AR(dw) }),

@@ -12550,7 +12550,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     <p class="brv-to" data-move="ce-6">\u0648</p>
     <p class="brv-name" data-move="ce-7">\u0623\u0645\u0627\u0646\u064A</p>
     
-    <p class="brv-when" data-move="ce-9">\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A \xB7 \u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631 \u0662\u0660\u0662\u0666<br>\u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641 \xB7 \u0627\u0644\u0627\u062B\u0646\u064A\u0646 \u0661\u0664 \u062F\u064A\u0633\u0645\u0628\u0631 \u0662\u0660\u0662\u0666</p>
+    <p class="brv-when" data-move="ce-9">الحنة \xB7 \u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631 \u0662\u0660\u0662\u0666<br>\u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641 \xB7 \u0627\u0644\u0627\u062B\u0646\u064A\u0646 \u0661\u0664 \u062F\u064A\u0633\u0645\u0628\u0631 \u0662\u0660\u0662\u0666</p>
   </div>
   <div class="brv-fold" aria-hidden="true"></div>
 </div>
@@ -12562,7 +12562,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 <div class="brk" data-date="2026-12-14T18:00:00" data-hours="5" data-title="\u062D\u0641\u0644 \u0632\u0641\u0627\u0641 \u0625\u0633\u0644\u0627\u0645 \u0648\u0623\u0645\u0627\u0646\u064A" data-place="\u0641\u0646\u062F\u0642 \u062C\u0648\u0644\u062F\u0646 \u062C\u0648\u064A\u0644\u060C \u0627\u0644\u0625\u0633\u0645\u0627\u0639\u064A\u0644\u064A\u0629" data-move="ce-1">
   
   <p class="brk-k" data-move="ce-2">\u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u062D\u0641\u0644</p>
-  <p class="brk-sub" data-move="ce-3">\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A \u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631\u060C \u0648\u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641 \u0641\u064A \u0641\u0646\u062F\u0642 \u062C\u0648\u0644\u062F\u0646 \u062C\u0648\u064A\u0644 \u064A\u0648\u0645</p>
+  <p class="brk-sub" data-move="ce-3">الحنة \u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631\u060C \u0648\u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641 \u0641\u064A \u0641\u0646\u062F\u0642 \u062C\u0648\u0644\u062F\u0646 \u062C\u0648\u064A\u0644 \u064A\u0648\u0645</p>
   <div class="brk-when"><span data-move="ce-4">\u0666:\u0660\u0660 \u0645\u0633\u0627\u0621\u064B</span><span data-move="ce-5">\u0627\u0644\u0627\u062B\u0646\u064A\u0646</span></div>
   <div class="brk-big"><span class="brk-day" data-move="ce-6">\u0661\u0664</span><i class="brk-bar" aria-hidden="true"></i><span class="brk-my" data-move="ce-7">\u062F\u064A\u0633\u0645\u0628\u0631<br>\u0662\u0660\u0662\u0666</span></div>
   <div class="brk-card">
@@ -12599,7 +12599,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     <div class="brp-rule" aria-hidden="true"><i></i><b></b><i></i></div>
     <div class="brp-tl">
       
-      <div class="brp-row"><p class="brp-time" data-move="ce-4">\u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631</p><i class="brp-dot"></i><p class="brp-what" data-move="ce-5">\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A</p></div>
+      <div class="brp-row"><p class="brp-time" data-move="ce-4">\u0627\u0644\u0633\u0628\u062A \u0661\u0662 \u062F\u064A\u0633\u0645\u0628\u0631</p><i class="brp-dot"></i><p class="brp-what" data-move="ce-5">الحنة</p></div>
       <div class="brp-row" data-move="ce-15"><p class="brp-time" data-move="ce-6">\u0627\u0644\u0627\u062B\u0646\u064A\u0646 \u0661\u0664 \u062F\u064A\u0633\u0645\u0628\u0631 \xB7 \u0666 \u0645\u0633\u0627\u0621\u064B</p><i class="brp-dot"></i><p class="brp-what" data-move="ce-7">\u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641</p></div>
     </div>
     <div class="brp-run" aria-hidden="true"></div>
@@ -12829,7 +12829,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     (function (el) {
       if (!el || !isFinite(target)) return;
       const dt = new Date(target), f = (o) => dt.toLocaleString('en-US', o);
-      el.innerHTML = '<p class="brn-dm">\u062F\u064A\u0633\u0645\u0628\u0631</p><div class="brn-drow"><span>\u0627\u0644\u0633\u0628\u062A</span><b>12</b><span>\u0641\u0631\u062D\u0629 \u0627\u0644\u0628\u064A\u062A</span></div><p class="brn-dy">2026</p>';
+      el.innerHTML = '<p class="brn-dm">\u062F\u064A\u0633\u0645\u0628\u0631</p><div class="brn-drow"><span>\u0627\u0644\u0633\u0628\u062A</span><b>12</b><span>الحنة</span></div><p class="brn-dy">2026</p>';
     })(scope.querySelector('.brn-date'));
 
     function build() {
