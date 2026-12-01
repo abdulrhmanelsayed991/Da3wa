@@ -168,7 +168,7 @@ const DESIGNS = [
     palette: ["#b57d48", "#5a3a22", "#f6e9d2"],
   },
   {
-    slug: "q2zh6r3ik8xt",
+    slug: "y4zx7hrlp9es",
     name: "ياسمين أخضر",
     cat: "nature",
     desc: "كارت كريمي على أخضر غامق، وورد ياسمين أبيض وبتلات بتنزل، وزرار «فتح» أخضر.",
