@@ -61,10 +61,11 @@ button:disabled{opacity:.55}
 <script>
 const SB='https://czwtwqoqdoskrbpxrqsm.supabase.co', KEY='sb_publishable_gW0_i5hy6fMAaTMOK_e4kQ_oxz8y11J';
 const H={apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json'};
-const NUM={dt9lwjuxsnqo:1,j7otl4p993x4:2,'9cvl92tarttw':3,w8zb2iaxvumv:4,elsjy1hko0h0:5,dstobymlktwk:6,bsz0g3vz66kl:7,jxzjqoa3w4zo:8,q88u6pb75693:9,vr82v47gjkj5:10,vwae25wtmd1o:11,kmcollvj9whk:12,pm0sow0nnss9:13,iygrt4303d4s:14,'8a9yens0umiy':15,'0kpqajr3ypfy':16,n8r3ydz3ycq0:17,dz6tgvcww875:18,ln6hrota8ejl:19,iceulgmyh2b6:20,'8en78uxlwzny':21,e0om2pmnyc9j:22,y4zx7hrlp9es:23,q9acv59yzrx3:24,w9y9wseov58n:25,eihyq83d9se1:26,d9vcwtz4ss0k:27,ypvv2po8wcgr:28,4ttwou3ax9ws:29,21vg49mup7ku:30};
+const NUM={dt9lwjuxsnqo:1,j7otl4p993x4:2,'9cvl92tarttw':3,w8zb2iaxvumv:4,elsjy1hko0h0:5,dstobymlktwk:6,bsz0g3vz66kl:7,jxzjqoa3w4zo:8,q88u6pb75693:9,vr82v47gjkj5:10,vwae25wtmd1o:11,kmcollvj9whk:12,pm0sow0nnss9:13,iygrt4303d4s:14,'8a9yens0umiy':15,'0kpqajr3ypfy':16,n8r3ydz3ycq0:17,dz6tgvcww875:18,ln6hrota8ejl:19,iceulgmyh2b6:20,'8en78uxlwzny':21,e0om2pmnyc9j:22,y4zx7hrlp9es:23,q9acv59yzrx3:24,w9y9wseov58n:25,eihyq83d9se1:26,d9vcwtz4ss0k:27,ypvv2po8wcgr:28,'4ttwou3ax9ws':29,'21vg49mup7ku':30};
 const EYE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M1.8 12S5.6 5.2 12 5.2 22.2 12 22.2 12 18.4 18.8 12 18.8 1.8 12 1.8 12z"/><circle cx="12" cy="12" r="3.1"/></svg>';
 const EYE_OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M1.8 12S5.6 5.2 12 5.2 22.2 12 22.2 12 18.4 18.8 12 18.8 1.8 12 1.8 12z"/><circle cx="12" cy="12" r="3.1"/><path d="M3 3l18 18"/></svg>';
 const TRASH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6.2h17"/><path d="M8.6 6.2V4.4c0-.9.7-1.6 1.6-1.6h3.6c.9 0 1.6.7 1.6 1.6v1.8"/><path d="M5.6 6.2l1 13c.1 1 .9 1.7 1.9 1.7h7c1 0 1.8-.7 1.9-1.7l1-13"/><path d="M10.2 10.4v6.6M13.8 10.4v6.6"/></svg>';
+const PIN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3.5h5l-1 6.5 3.5 3.5v2.5h-5v4l-1.5 1.5L9 19.5v-4H4v-2.5l3.5-3.5-1-6.5z" transform="rotate(15 12 12)"/></svg>';
 const $=id=>document.getElementById(id);
 let PW='', ROWS=[];
 async function rpc(fn,body){const r=await fetch(SB+'/rest/v1/rpc/'+fn,{method:'POST',headers:H,body:JSON.stringify(body)});const t=await r.text();let j=null;try{j=JSON.parse(t)}catch{}return{ok:r.ok,status:r.status,json:j}}
@@ -73,7 +74,7 @@ function countText(){
   $('count').textContent=ROWS.length+' تهنئة'+(h?' · '+h+' مخفية':'');
 }
 function show(rows){
-  ROWS=rows||[];
+  ROWS=(rows||[]).slice().sort(function(a,b){return (b.pinned?1:0)-(a.pinned?1:0)});
   $('login').classList.add('hidden');$('setup').classList.add('hidden');
   $('list').classList.remove('hidden');
   countText();
@@ -87,12 +88,18 @@ function card(w){
   const txt=document.createElement('div');txt.className='wtxt';
   const b=document.createElement('b');b.textContent=w.name;
   if(w.hidden){const bd=document.createElement('span');bd.className='badge';bd.textContent='مخفية';b.appendChild(bd)}
+  if(w.pinned){const pb=document.createElement('span');pb.className='badge';pb.style.color='#8a6420';pb.style.background='#f0e3bd';pb.textContent='مثبتة';b.appendChild(pb)}
   const p=document.createElement('p');p.textContent=w.message;
   const s=document.createElement('small');
   const n=NUM[w.design];
   s.textContent=(n?'دعوة رقم '+n:w.design)+' · '+new Date(w.created_at).toLocaleString('ar-EG',{dateStyle:'medium',timeStyle:'short'});
   txt.append(b,p,s);
   const acts=document.createElement('div');acts.className='acts';
+  const pin=document.createElement('button');pin.type='button';pin.className='pin';
+  pin.setAttribute('aria-label',w.pinned?'إلغاء تثبيت التهنئة':'تثبيت التهنئة الأول');
+  pin.title=pin.getAttribute('aria-label');pin.innerHTML=PIN;
+  if(w.pinned){pin.style.background='#b8893a';pin.style.color='#fff'}
+  pin.onclick=()=>togglePin(w,pin);
   const eye=document.createElement('button');eye.type='button';eye.className='eye';
   eye.setAttribute('aria-label',w.hidden?'إظهار التهنئة':'إخفاء التهنئة');
   eye.title=eye.getAttribute('aria-label');eye.innerHTML=w.hidden?EYE_OFF:EYE;
@@ -100,9 +107,19 @@ function card(w){
   const del=document.createElement('button');del.type='button';del.className='del';
   del.setAttribute('aria-label','حذف التهنئة');del.title='حذف التهنئة';del.innerHTML=TRASH;
   del.onclick=()=>removeWish(w,del);
-  acts.append(eye,del);
+  acts.append(pin,eye,del);
   top.append(txt,acts);d.append(top);
   return d;
+}
+async function togglePin(w,btn){
+  const make=!w.pinned;
+  btn.disabled=true;
+  try{
+    const r=await rpc('set_wish_pinned',{pw:PW,wish_id:w.id,make_pinned:make});
+    if(r.ok&&r.json===true){ROWS.forEach(x=>{x.pinned=false});w.pinned=make;show(ROWS)}
+    else{alert('مش عارف أغيّر التثبيت، جرب تاني');}
+  }catch{alert('حصلت مشكلة في الاتصال، جرب تاني')}
+  btn.disabled=false;
 }
 async function toggleHide(w,btn){
   const make=!w.hidden;
