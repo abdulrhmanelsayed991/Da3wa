@@ -12853,7 +12853,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
               /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: AR(d) })
             ] }) : d ? AR(d) : "" }, i)) })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("a", { className: "w12-addcal", href: ICS, download: "wedding-islam-amani.ics", children: "\u0623\u0636\u0641 \u0625\u0644\u0649 \u0627\u0644\u062A\u0642\u0648\u064A\u0645" })
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("a", { className: "w12-addcal", href: ICS, download: "wedding-islam-amany.ics", children: "\u0623\u0636\u0641 \u0625\u0644\u0649 \u0627\u0644\u062A\u0642\u0648\u064A\u0645" })
         ] }) }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Guestbook, { design: "kmcollvj9whk", theme: { card: "#fffdf8", text: "#2f4a33", accent: "#b8893a", accentText: "#ffffff", title: "#2f4a33" } }),
         /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("footer", { className: "w12-foot", children: [

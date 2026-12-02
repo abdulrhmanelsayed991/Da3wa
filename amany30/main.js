@@ -7397,7 +7397,7 @@
   var ICS = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Da3wa//Islam and Amani//AR",
+    "PRODID:-//Da3wa//Islam and Amany//AR",
     "CALSCALE:GREGORIAN",
     "BEGIN:VEVENT",
     "UID:henna-20261212@da3wa",
@@ -7466,7 +7466,7 @@
           " \u0661\u0664 \u062D\u0641\u0644 \u0627\u0644\u0632\u0641\u0627\u0641"
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("a", { className: "iv-btn iv-btn-ghost", href: ICS_URL, download: "islam-amani-wedding.ics", children: "\u0623\u0636\u0641 \u0625\u0644\u0649 \u0627\u0644\u062A\u0642\u0648\u064A\u0645" })
+      /* @__PURE__ */ (0, import_jsx_runtime3.jsx)("a", { className: "iv-btn iv-btn-ghost", href: ICS_URL, download: "islam-amany-wedding.ics", children: "\u0623\u0636\u0641 \u0625\u0644\u0649 \u0627\u0644\u062A\u0642\u0648\u064A\u0645" })
     ] });
   }
   function Invitation({ slug, theme, hero: hero2, divider, footerArt }) {

@@ -12583,7 +12583,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       const a = m.querySelector("a[data-jz-ics]");
       if (a) {
         a.href = ICS;
-        a.setAttribute("download", "wedding-islam-amani.ics");
+        a.setAttribute("download", "wedding-islam-amany.ics");
       }
       const upd = () => {
         const h2 = m.querySelector('[data-jz-cd="home"]'), w2 = m.querySelector('[data-jz-cd="wed"]');
