@@ -7852,32 +7852,3 @@ a.lb-social:hover {
 
 /* Arabic joining fix: any letter-spacing detaches letters on Safari/WebKit */
 :lang(ar), :lang(ar) *, :lang(ar) *::before, :lang(ar) *::after { letter-spacing: normal !important; }
-
-/* Dec 3 (user request): keep the intro curtains & roses as the page background after opening */
-.ln-cover.as-bg {
-  opacity: 1 !important;
-  pointer-events: none !important;
-  z-index: 0;
-}
-.ln-cover.as-bg .be {
-  pointer-events: none;
-  cursor: default;
-}
-.ln-cover.as-bg .be.is-done { visibility: visible; }
-.ln-cover.as-bg .be .be-card,
-.ln-cover.as-bg .be .be-sweep,
-.ln-cover.as-bg .be .be-cv,
-.ln-cover.as-bg .be .be-glow { display: none !important; }
-.ln-cover.as-bg .be .be-drape svg,
-.ln-cover.as-bg .be .be-sp svg { opacity: 1 !important; transform: none !important; animation: none !important; }
-.ln-cover.as-bg .be .be-pt { opacity: 1 !important; animation: none !important; }
-.ln-cover.as-bg .be .be-pt.p1 { transform: rotate(24deg) scale(1) !important; }
-.ln-cover.as-bg .be .be-pt.p2 { transform: rotate(-38deg) scale(1) !important; }
-.ln-cover.as-bg .be .be-pt.p3 { transform: rotate(60deg) scale(1) !important; }
-.ln-cover.as-bg .be .be-pt.p4 { transform: rotate(-14deg) scale(1) !important; }
-/* let that background show through the page */
-.ln-scroll { z-index: 1; }
-.ln-scroll, .ln-page { background: transparent !important; }
-.ln-stage { background-color: transparent !important; background-image: none !important; }
-/* remove the page-column shadow seam over the textured background */
-.ln-stage.lb-stage, .lb-stage.ln-stage { box-shadow: none !important; }

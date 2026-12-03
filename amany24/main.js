@@ -13162,11 +13162,6 @@ io.observe(el);})();}catch(e){}})();`,
       return () => window.removeEventListener("pointerdown", kick);
     }, [open]);
     (0, import_react31.useEffect)(() => () => timers.current.forEach((t) => window.clearTimeout(t)), []);
-    (0, import_react31.useEffect)(() => {
-      if (!open) return;
-      const beBg = coverRef.current?.querySelector(".be");
-      if (beBg) beBg.classList.remove("is-open", "is-leave");
-    }, [open]);
     const go2 = () => {
       if (closing || open) return;
       const a = audioRef.current;
@@ -13244,15 +13239,14 @@ io.observe(el);})();}catch(e){}})();`,
           ]
         }
       ) }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      !open && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
         "div",
         {
           ref: coverRef,
-          className: open ? "lb-intro ln-cover as-bg" : "lb-intro ln-cover" + (closing ? " closing" : ""),
-          onClick: open ? void 0 : go2,
-          role: open ? void 0 : "button",
-          tabIndex: open ? void 0 : 0,
-          "aria-hidden": open ? "true" : void 0,
+          className: "lb-intro ln-cover" + (closing ? " closing" : ""),
+          onClick: go2,
+          role: "button",
+          tabIndex: 0,
           "aria-label": "\u0627\u0641\u062A\u062D \u0627\u0644\u062F\u0639\u0648\u0629",
           onKeyDown: (e2) => {
             if (e2.key === "Enter" || e2.key === " ") go2();
