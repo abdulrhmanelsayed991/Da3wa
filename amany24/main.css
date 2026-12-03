@@ -7751,7 +7751,9 @@ a.lb-social:hover {
 .ln-root {
   position: fixed;
   inset: 0;
-  background: #f7f2ea;
+  background: radial-gradient(130% 95% at 50% 45%, rgba(0, 0, 0, 0) 58%, rgba(90, 30, 30, .16) 100%),
+      radial-gradient(80% 50% at 50% 0%, rgba(255, 252, 245, .95) 0%, rgba(255, 252, 245, 0) 70%),
+      radial-gradient(150% 105% at 50% 42%, #fcf9f2 0%, #f5eee0 55%, #ebe0ca 88%, #dfd1b3 100%);
   color: #2c2620;
   font-family: var(--font-body);
   line-height: 1.75;
@@ -7788,26 +7790,25 @@ a.lb-social:hover {
   overflow-y: auto;
   overflow-x: hidden;
   -webkit-overflow-scrolling: touch;
-  background: #f7f2ea;
+  background: transparent;
 }
 .ln-page {
   display: flex;
   width: 100%;
   justify-content: center;
   overflow-x: clip;
-  background: #f7f2ea;
+  background: transparent;
 }
 .ln-stage {
   width: 100%;
   max-width: 720px;
   margin-inline: auto;
   min-height: 100dvh;
-  background-color: #f7f2ea;
-  background-size: cover;
-  background-position: 50% 0;
-  background-repeat: no-repeat;
+  background-color: transparent;
+  background-image: none;
   position: relative;
   isolation: isolate;
+  box-shadow: none;
 }
 .ln-stage .lb {
   padding-inline: 0;

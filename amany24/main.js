@@ -13207,7 +13207,6 @@ io.observe(el);})();}catch(e){}})();`,
         {
           className: "lb-stage ln-stage",
           ref: stageRef,
-          style: { backgroundImage: `url(${champagne_silk_default})` },
           children: [
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { dangerouslySetInnerHTML: { __html: BODY_TOP } }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
