@@ -13100,6 +13100,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 .gb-msg{padding:10px 13px;border-radius:14px;background:rgba(127,127,127,.12);border-inline-start:3px solid var(--gb-accent)}
 .gb-msg b{display:block;font-size:15px;color:var(--gb-title)}
 .gb-msg p{margin:2px 0 0;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.gb-msg.gb-gold{position:relative;overflow:hidden;flex-shrink:0;background:linear-gradient(135deg,#fdf6dd 0%,#f3dd9a 45%,#e9c66e 100%);border:1.5px solid #c19a3f;border-inline-start:3px solid #8a6508;box-shadow:0 8px 20px -8px rgba(160,120,30,.55)}
+.gb-msg.gb-gold b{color:#7a1b35}
+.gb-msg.gb-gold p{color:#4a3410}
+.gb-msg.gb-gold::after{content:"";position:absolute;inset:-2px;pointer-events:none;mix-blend-mode:soft-light;background:linear-gradient(115deg,transparent 36%,rgba(255,255,255,.95) 46%,#ffffff 50%,rgba(255,246,214,.95) 54%,transparent 64%);background-size:280% 100%;background-position:130% 0;animation:gb-shine 3.4s ease-in-out infinite}
+@keyframes gb-shine{0%{background-position:130% 0}60%{background-position:-40% 0}100%{background-position:-40% 0}}
 .gb-empty{text-align:center;font-size:14px;opacity:.7;margin:8px 0 0}
 `;
   function Guestbook({ design, theme }) {
@@ -13169,7 +13174,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "gb-st", role: "status", children: status }),
         loadErr && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "gb-empty", children: "\u0645\u0627 \u0642\u062F\u0631\u0646\u0627\u0634 \u0646\u062D\u0645\u0651\u0644 \u0627\u0644\u062A\u0647\u0627\u0646\u064A \u062F\u0644\u0648\u0642\u062A\u064A" }),
         wishes && wishes.length === 0 && !loadErr && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "gb-empty", children: "\u0643\u0646 \u0623\u0648\u0644 \u0645\u0646 \u064A\u0647\u0646\u0651\u0626" }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "gb-list", children: (wishes ?? []).map((w2, i) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "gb-msg", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "gb-list", children: (wishes ?? []).map((w2, i) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "gb-msg" + (w2.name && w2.name.indexOf("\u0627\u0645 \u0627\u0644\u0639\u0631\u0648\u0633") !== -1 ? " gb-gold" : ""), children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: w2.name }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { children: w2.message })
         ] }, i)) })
