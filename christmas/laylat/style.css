@@ -277,12 +277,14 @@ body.is-open .invite{opacity:1}
 .gal__i--d{grid-column:span 4;aspect-ratio:4/5}
 .gal__i--e{grid-column:span 4;aspect-ratio:4/5}
 .gal__i--f{grid-column:span 12;aspect-ratio:21/9}
+.gal__i--g{grid-column:span 3;aspect-ratio:4/5}
 @media (max-width:760px){
   .gal__i--a{grid-column:span 12;aspect-ratio:4/3}
   .gal__i--b{grid-column:span 12;aspect-ratio:4/3}
   .gal__i--c,.gal__i--d,.gal__i--e{grid-column:span 6;aspect-ratio:3/4}
   .gal__i--f{grid-column:span 12;aspect-ratio:4/3}
   .gal__i--e{grid-column:span 12;aspect-ratio:4/3}
+  .gal__i--g{grid-column:span 6;aspect-ratio:3/4}
 }
 .gal__hint{text-align:center;font-size:.76rem;color:rgba(232,206,153,.6);margin-top:1.2rem}
 

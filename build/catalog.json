@@ -1,0 +1,861 @@
+{
+ "occasions": [
+  {
+   "slug": "weddings",
+   "family": "love",
+   "ar": "الزفاف",
+   "en": "Weddings",
+   "short_ar": "دعوة الفرح، الحنة، عقد القران.",
+   "short_en": "The wedding day, henna night, the contract.",
+   "desc_ar": "من أول ظرف مقفول بختم شمع لحد ليلة فانوس وكأنها بتولّع في إيد ضيفك. كل تصميم بيتفتح بتفاعل، وبعدين الأسماء والمواعيد وسجل تهاني الضيوف.",
+   "desc_en": "From a wax-sealed envelope to a lantern night that lights up in your guest's hand. Each design opens with a small interaction, then your names, the dates and a guest wishes log.",
+   "cover": "/assets/da3wa/img/cov-weddings.jpg",
+   "subs": [],
+   "id": "530a2966-4df0-4f10-9a3e-0ffadac35c71"
+  },
+  {
+   "slug": "engagements",
+   "family": "love",
+   "ar": "الخطوبة",
+   "en": "Engagements",
+   "short_ar": "لحظة السؤال، والقبول، والحلقة.",
+   "short_en": "The question, the yes, the ring.",
+   "desc_ar": "دعوة هادية بلمسة ذهب، بتقدّم الخبر قبل أي تفاصيل. جاهزة لاستقبال تصميمك الأول قريب.",
+   "desc_en": "A quiet invitation with a touch of gold that announces the news before anything else. Ready for the first designs soon.",
+   "cover": "/assets/da3wa/img/cov-engagements.jpg",
+   "subs": [],
+   "id": "245d4195-b18f-43e2-9c31-cedfaedf58c6"
+  },
+  {
+   "slug": "christmas",
+   "family": "season",
+   "ar": "الكريسمس",
+   "en": "Christmas",
+   "short_ar": "عشاء، شموع، هدايا، وتهاني.",
+   "short_en": "Dinner, candles, gifts, wishes.",
+   "desc_ar": "مجموعة الميلاد الأولى: ست تصاميم بنفس البنية والترتيب — ظرف يتفتح، أسماء وموعد، ألبوم صور، وسجل تهاني. اللي بيتغيّر هو الإحساس.",
+   "desc_en": "The first Christmas collection: six designs with the same structure — an envelope that opens, names and a date, a photo album, a wishes log. What changes is the feeling.",
+   "cover": "/assets/da3wa/img/cov-christmas.jpg",
+   "subs": [],
+   "id": "51d7fb67-34b1-4451-9a59-ca4e6884bfe5"
+  },
+  {
+   "slug": "new-year",
+   "family": "season",
+   "ar": "رأس السنة",
+   "en": "New Year",
+   "short_ar": "ليلة واحدة، بداية سنة.",
+   "short_en": "One night, a new year.",
+   "desc_ar": "دعوة ليلة رأس السنة بإحساس المدينة: كحلي، ذهب، وساعة قرب نص الليل. التصميم الأول في الطريق.",
+   "desc_en": "A New Year's Eve invitation with a city feel: midnight blue, gold, and a clock near twelve. The first design is on its way.",
+   "cover": "/assets/da3wa/img/cov-newyear.jpg",
+   "subs": [],
+   "id": "3cfc970a-3f5c-4089-8c79-2dacdc899ae5"
+  },
+  {
+   "slug": "birthdays",
+   "family": "family",
+   "ar": "أعياد الميلاد",
+   "en": "Birthdays",
+   "short_ar": "كيكة، شمع، وناس بتحبك.",
+   "short_en": "Cake, candles, people who love you.",
+   "desc_ar": "من عيد ميلاد طفل صغير لعشاء كبير. التصاميم بتوصل قريب، والقسم جاهز يستقبلها.",
+   "desc_en": "From a small kid's birthday to a grown-up dinner. Designs arrive soon; the section is ready for them.",
+   "cover": "/assets/da3wa/img/cov-birthday.jpg",
+   "subs": [],
+   "id": "da37f984-276c-4221-bdcf-bc25764fe96a"
+  },
+  {
+   "slug": "graduation",
+   "family": "family",
+   "ar": "التخرج",
+   "en": "Graduation",
+   "short_ar": "سنين تعب، ولحظة واحدة.",
+   "short_en": "Years of work, one moment.",
+   "desc_ar": "دعوة تخرج تحتفل باللي خلص فعلاً. تصميمات القسم بتتجهز.",
+   "desc_en": "A graduation invitation that celebrates what was actually finished. Designs are being prepared.",
+   "cover": "/assets/da3wa/img/cov-graduation.jpg",
+   "subs": [],
+   "id": "80c2f3eb-f32b-467c-b225-58bd7c3c87b5"
+  },
+  {
+   "slug": "baby-shower",
+   "family": "family",
+   "ar": "استقبال مولود",
+   "en": "Baby shower",
+   "short_ar": "قبل ما نوصل، بنحتفل.",
+   "short_en": "Before the arrival, we celebrate.",
+   "desc_ar": "دعوة ناعمة لاستقبال المولود أو الكشف عن النوع. التصميمات في الطريق.",
+   "desc_en": "A soft invitation for a baby shower or a gender reveal. Designs on their way.",
+   "cover": "/assets/da3wa/img/cov-babyshower.jpg",
+   "subs": [],
+   "id": "d692f566-1845-4261-a264-aa7f41bad372"
+  },
+  {
+   "slug": "anniversaries",
+   "family": "love",
+   "ar": "الذكريات",
+   "en": "Anniversaries",
+   "short_ar": "كل سنة وانتوا مع بعض.",
+   "short_en": "Another year, still together.",
+   "desc_ar": "دعوة صغيرة لسنة عدّت، أو لعشاء في نفس المكان. التصميمات بتتجهز.",
+   "desc_en": "A small invitation for a year that passed, or dinner in the same place. Designs are being prepared.",
+   "cover": "/assets/da3wa/img/cov-anniversary.jpg",
+   "subs": [],
+   "id": "df48dc43-13dd-4357-a45d-8a612c5cb3fc"
+  },
+  {
+   "slug": "special",
+   "family": "family",
+   "ar": "مناسبات خاصة",
+   "en": "Special celebrations",
+   "short_ar": "أي حاجة تستحق تجمع الناس.",
+   "short_en": "Anything worth gathering people for.",
+   "desc_ar": "عزومات، بيت جديد، نجاح، أو مناسبة مالهاش اسم جاهز. قول لنا الفكرة وإحنا نعملها.",
+   "desc_en": "Dinners, a new home, a success, or an occasion with no ready name. Tell us the idea and we make it.",
+   "cover": "/assets/da3wa/img/cov-special.jpg",
+   "subs": [],
+   "id": "3ed9b467-10f4-4448-99cd-919e1c9c8628"
+  },
+  {
+   "slug": "greeting-cards",
+   "family": "cards",
+   "ar": "كروت المعايدة",
+   "en": "Greeting cards",
+   "short_ar": "كلمة صغيرة توصل بدل رسالة طويلة.",
+   "short_en": "A small note instead of a long message.",
+   "desc_ar": "كروت مكتوبة باسم صاحبها: شكر، تهنئة، سلام، ونوعية كويسة من الكلام. المجموعة بتتجهز.",
+   "desc_en": "Cards written in your name: thanks, congratulations, get well, good luck. The collection is being prepared.",
+   "cover": "/assets/da3wa/img/cov-greetingcards.jpg",
+   "subs": [],
+   "id": "4988267f-b496-483b-a2d0-5bb5db5736f1"
+  }
+ ],
+ "templates": [
+  {
+   "slug": "amany-1",
+   "n": 1,
+   "ar": "ظرف الدعوة الأزرق",
+   "en": "The Blue Envelope",
+   "occasion": "weddings",
+   "style": "classic",
+   "kind": "invite",
+   "preview": "/amany1/",
+   "thumb": "/assets/da3wa/img/t-1.jpg",
+   "desc_ar": "دعوة في ظرف أزرق بختم، بتتفتح على الأسماء والمواعيد.",
+   "desc_en": "An invitation inside a sealed blue envelope that opens onto the names and dates.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "66617458-b89a-4b8d-8de2-5fe3b00ae71d"
+  },
+  {
+   "slug": "amany-2",
+   "n": 2,
+   "ar": "زجاج بنفسجي",
+   "en": "Violet Glass",
+   "occasion": "weddings",
+   "style": "artistic",
+   "kind": "invite",
+   "preview": "/amany2/",
+   "thumb": "/assets/da3wa/img/t-2.jpg",
+   "desc_ar": "زجاج ملوّن بنفسجي، والنور بيدخل من بين السطور.",
+   "desc_en": "Violet stained glass with light falling between the lines.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "fdf580cb-fecf-400e-b9ae-54ab0c90de9c"
+  },
+  {
+   "slug": "amany-3",
+   "n": 3,
+   "ar": "قوس الورد",
+   "en": "Rose Arch",
+   "occasion": "weddings",
+   "style": "floral",
+   "kind": "invite",
+   "preview": "/amany3/",
+   "thumb": "/assets/da3wa/img/t-3.jpg",
+   "desc_ar": "قوس ورد كبير على الأسماء، وأوراق بتتحرك مع التمرير.",
+   "desc_en": "A wide rose arch over the names, with leaves that move as you scroll.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "4bad5f04-4629-4ee0-b098-3e11fa9d81d4"
+  },
+  {
+   "slug": "amany-4",
+   "n": 4,
+   "ar": "قلب الروز جولد",
+   "en": "Rose Gold Heart",
+   "occasion": "weddings",
+   "style": "romantic",
+   "kind": "invite",
+   "preview": "/amany4/",
+   "thumb": "/assets/da3wa/img/t-4.jpg",
+   "desc_ar": "قلب روز جولد في النص، ونبض خفيف أول ما الدعوة تفتح.",
+   "desc_en": "A rose-gold heart at the centre, with a quiet pulse as the invitation opens.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "1a96cdf3-13c4-4a7e-9218-065fdf737fc6"
+  },
+  {
+   "slug": "amany-5",
+   "n": 5,
+   "ar": "الأخضر والذهب",
+   "en": "Green & Gold",
+   "occasion": "weddings",
+   "style": "luxury",
+   "kind": "invite",
+   "preview": "/amany5/",
+   "thumb": "/assets/da3wa/img/t-5.jpg",
+   "desc_ar": "أخضر غامق وذهبي، زخرفة محفورة، وزرار «فتح» بينفجر ورق.",
+   "desc_en": "Deep green and gold, engraved ornament, and an open button that bursts into paper.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "bf917029-e2b7-484a-a30d-c490f36fa2cb"
+  },
+  {
+   "slug": "amany-6",
+   "n": 6,
+   "ar": "طيني دافئ",
+   "en": "Warm Terracotta",
+   "occasion": "weddings",
+   "style": "romantic",
+   "kind": "invite",
+   "preview": "/amany6/",
+   "thumb": "/assets/da3wa/img/t-6.jpg",
+   "desc_ar": "طيني ولبني فاتح، وقوس كبير على الأسماء وشريط أسماء متحرك.",
+   "desc_en": "Terracotta and cream, a large arch over the names and a moving names band.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "a6f84561-28db-4f56-bc55-d4235e6a4539"
+  },
+  {
+   "slug": "amany-7",
+   "n": 7,
+   "ar": "ليلة الفانوس",
+   "en": "Lantern Night",
+   "occasion": "weddings",
+   "style": "festive",
+   "kind": "invite",
+   "preview": "/amany7/",
+   "thumb": "/assets/da3wa/img/t-7.jpg",
+   "desc_ar": "سما ليل ونجوم وفانوس مطفّي؛ تلمسه يولّع والأسماء تطلع دهبي.",
+   "desc_en": "Night sky, stars and a lantern at rest; touch it and the names glow gold.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "874e08fd-d18a-45b4-864d-08dd92d46412"
+  },
+  {
+   "slug": "amany-8",
+   "n": 8,
+   "ar": "فانوس بنفسجي",
+   "en": "Violet Lantern",
+   "occasion": "weddings",
+   "style": "festive",
+   "kind": "invite",
+   "preview": "/amany8/",
+   "thumb": "/assets/da3wa/img/t-8.jpg",
+   "desc_ar": "سما بنفسجية وهلال، وفانوس بيطير لفوق والمدينة بتولّع تحت.",
+   "desc_en": "A violet sky and crescent, a lantern rising while the city lights up below.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "60a05a8f-ef8a-478d-995a-25632a8732a0"
+  },
+  {
+   "slug": "amany-9",
+   "n": 9,
+   "ar": "خطاب الفرح",
+   "en": "The Wedding Letter",
+   "occasion": "weddings",
+   "style": "classic",
+   "kind": "invite",
+   "preview": "/amany9/",
+   "thumb": "/assets/da3wa/img/t-9.jpg",
+   "desc_ar": "ظرف مقفول بختم شمع، وخطاب بيطلع، وطوابع بريد على كل حاجة.",
+   "desc_en": "A wax-sealed envelope, a letter that slides out, and postage stamps throughout.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "3726071c-65e8-4d25-8dc1-4754f04cb046"
+  },
+  {
+   "slug": "amany-10",
+   "n": 10,
+   "ar": "نجمة الفسيفساء",
+   "en": "Mosaic Star",
+   "occasion": "weddings",
+   "style": "artistic",
+   "kind": "invite",
+   "preview": "/amany10/",
+   "thumb": "/assets/da3wa/img/t-10.jpg",
+   "desc_ar": "أربع بلاطات متلخبطة؛ لفّهم بإيدك لحد ما النجمة تكتمل.",
+   "desc_en": "Four shuffled tiles; turn them with your hand until the star completes.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "0ab445d6-52b3-47d7-9e45-9f9fb6503a26"
+  },
+  {
+   "slug": "amany-11",
+   "n": 11,
+   "ar": "حديقة الفرح",
+   "en": "Garden of Joy",
+   "occasion": "weddings",
+   "style": "floral",
+   "kind": "invite",
+   "preview": "/amany11/",
+   "thumb": "/assets/da3wa/img/t-11.jpg",
+   "desc_ar": "بذرة في تربة، وكل لمسة مية والنبتة بتكبر لحد ما وردة تتفتح.",
+   "desc_en": "A seed in soil; every touch is water until a rose opens.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "b4101678-9c66-4fda-831f-5089c9db23da"
+  },
+  {
+   "slug": "amany-12",
+   "n": 12,
+   "ar": "الباب الأزرق",
+   "en": "The Blue Door",
+   "occasion": "weddings",
+   "style": "minimal",
+   "kind": "invite",
+   "preview": "/amany12/",
+   "thumb": "/assets/da3wa/img/t-12.jpg",
+   "desc_ar": "باب أزرق بسيط بيتفتح على الدعوة، وبعده كله هادي.",
+   "desc_en": "A plain blue door that opens onto the invitation, calm from there on.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "3cc26d1a-c8ac-44fb-a75f-5a1b0b479a82"
+  },
+  {
+   "slug": "amany-13",
+   "n": 13,
+   "ar": "تذكرة الفرح",
+   "en": "The Wedding Ticket",
+   "occasion": "weddings",
+   "style": "playful",
+   "kind": "invite",
+   "preview": "/amany13/",
+   "thumb": "/assets/da3wa/img/t-13.jpg",
+   "desc_ar": "الدعوة في شكل تذكرة سفر، بأسماء الرحلة والموعد.",
+   "desc_en": "The invitation as a travel ticket, with the journey, the names and the date.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "37ee764e-46d5-4cea-b67b-0dd93ce03dd8"
+  },
+  {
+   "slug": "amany-14",
+   "n": 14,
+   "ar": "رحلة الفرح",
+   "en": "The Journey",
+   "occasion": "weddings",
+   "style": "modern",
+   "kind": "invite",
+   "preview": "/amany14/",
+   "thumb": "/assets/da3wa/img/t-14.jpg",
+   "desc_ar": "خط سير من أول يوم لحد الفرح، بيتحرك مع التمرير.",
+   "desc_en": "A route from the first day to the wedding, moving as you scroll.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "397cf64b-b353-4914-8fdd-a63bdf3a38f5"
+  },
+  {
+   "slug": "amany-15",
+   "n": 15,
+   "ar": "ليلة النيل",
+   "en": "Nile Night",
+   "occasion": "weddings",
+   "style": "classic",
+   "kind": "invite",
+   "preview": "/amany15/",
+   "thumb": "/assets/da3wa/img/t-15.jpg",
+   "desc_ar": "ليل على النيل، ونور على المية، وأسماء بتلمع في النص.",
+   "desc_en": "Night on the Nile, light on the water, names shining at the centre.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "cd4a5e3b-f1b0-460a-af97-e6d4d973dc22"
+  },
+  {
+   "slug": "amany-16",
+   "n": 16,
+   "ar": "ورد أبيض على أخضر",
+   "en": "White Roses on Green",
+   "occasion": "weddings",
+   "style": "floral",
+   "kind": "invite",
+   "preview": "/amany16/",
+   "thumb": "/assets/da3wa/img/t-16.jpg",
+   "desc_ar": "أبيض على أخضر غامق، وورد مرسوم باليد حوالين الأسماء.",
+   "desc_en": "White on deep green, hand-drawn roses around the names.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "f7bfb380-ad4c-41e3-8c21-97654fbeb176"
+  },
+  {
+   "slug": "amany-17",
+   "n": 17,
+   "ar": "عنّابي بسيط",
+   "en": "Simple Burgundy",
+   "occasion": "weddings",
+   "style": "minimal",
+   "kind": "invite",
+   "preview": "/amany17/",
+   "thumb": "/assets/da3wa/img/t-17.jpg",
+   "desc_ar": "عنّابي غامق وخط رفيع؛ كل حاجة في مكانها.",
+   "desc_en": "Deep burgundy and a thin line; everything exactly where it belongs.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "fc43c253-72ee-47d1-8740-6e3014cb09e4"
+  },
+  {
+   "slug": "amany-18",
+   "n": 18,
+   "ar": "سانتوريني أزرق",
+   "en": "Santorini Blue",
+   "occasion": "weddings",
+   "style": "modern",
+   "kind": "invite",
+   "preview": "/amany18/",
+   "thumb": "/assets/da3wa/img/t-18.jpg",
+   "desc_ar": "أزرق وأبيض، وقباب، وإحساس بحر.",
+   "desc_en": "Blue and white, domes, and a sea feeling.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "d5556198-c3b1-486a-b535-ed819d230181"
+  },
+  {
+   "slug": "amany-19",
+   "n": 19,
+   "ar": "ذهبي دافئ",
+   "en": "Warm Gold",
+   "occasion": "weddings",
+   "style": "luxury",
+   "kind": "invite",
+   "preview": "/amany19/",
+   "thumb": "/assets/da3wa/img/t-19.jpg",
+   "desc_ar": "ذهبي على عاجي، ونقشة خفيفة على الأطراف.",
+   "desc_en": "Gold on ivory with a light pattern along the edges.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "197c7d53-e62b-49d5-bb0c-f4d1ff46b1f8"
+  },
+  {
+   "slug": "amany-20",
+   "n": 20,
+   "ar": "وردي ناعم",
+   "en": "Soft Pink",
+   "occasion": "weddings",
+   "style": "romantic",
+   "kind": "invite",
+   "preview": "/amany20/",
+   "thumb": "/assets/da3wa/img/t-20.jpg",
+   "desc_ar": "وردي هادي وبودرة، وخط مكتوب بإيد.",
+   "desc_en": "Quiet pink and powder, with handwriting in the margins.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "eb9c82d0-6701-4e88-a0a5-94053b0b4dd5"
+  },
+  {
+   "slug": "amany-21",
+   "n": 21,
+   "ar": "أخضر هادي",
+   "en": "Quiet Green",
+   "occasion": "weddings",
+   "style": "minimal",
+   "kind": "invite",
+   "preview": "/amany21/",
+   "thumb": "/assets/da3wa/img/t-21.jpg",
+   "desc_ar": "أخضر فاتح وسطور مرتبة، من غير أي زحمة.",
+   "desc_en": "Pale green and tidy lines, with nothing crowding it.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "8a4550f8-f405-497b-93d5-2f55c4e7136e"
+  },
+  {
+   "slug": "amany-22",
+   "n": 22,
+   "ar": "دايرة زرقا",
+   "en": "Blue Circle",
+   "occasion": "weddings",
+   "style": "modern",
+   "kind": "invite",
+   "preview": "/amany22/",
+   "thumb": "/assets/da3wa/img/t-22.jpg",
+   "desc_ar": "دايرة زرقا كبيرة هي الإطار، والأسماء جواها.",
+   "desc_en": "One large blue circle as the frame, the names inside it.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "61100c51-9d55-4916-8725-7b142fd0fd1f"
+  },
+  {
+   "slug": "amany-23",
+   "n": 23,
+   "ar": "قوس بنفسجي",
+   "en": "Violet Arch",
+   "occasion": "weddings",
+   "style": "artistic",
+   "kind": "invite",
+   "preview": "/amany23/",
+   "thumb": "/assets/da3wa/img/t-23.jpg",
+   "desc_ar": "قوس بنفسجي طويل، وخطوط هندسية ورا الأسماء.",
+   "desc_en": "A tall violet arch with geometric lines behind the names.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "a1a7a0fb-7ab5-4cdf-81bc-20db7baed7a4"
+  },
+  {
+   "slug": "amany-24",
+   "n": 24,
+   "ar": "لافندر",
+   "en": "Lavender",
+   "occasion": "weddings",
+   "style": "floral",
+   "kind": "invite",
+   "preview": "/amany24/",
+   "thumb": "/assets/da3wa/img/t-24.jpg",
+   "desc_ar": "لافندر وفروع صغيرة، وإحساس حديقة في الصيف.",
+   "desc_en": "Lavender and small sprigs, like a garden in summer.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "128bd357-12ba-4214-9b8d-a17c6ae97a98"
+  },
+  {
+   "slug": "amany-25",
+   "n": 25,
+   "ar": "كحلي كريمي",
+   "en": "Navy & Cream",
+   "occasion": "weddings",
+   "style": "luxury",
+   "kind": "invite",
+   "preview": "/amany25/",
+   "thumb": "/assets/da3wa/img/t-25.jpg",
+   "desc_ar": "كحلي غامق وكريمي، وحروف دهبية رفيعة.",
+   "desc_en": "Deep navy and cream with thin gold lettering.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "86bdec32-2d24-4c07-8195-31a4a9be30c4"
+  },
+  {
+   "slug": "amany-26",
+   "n": 26,
+   "ar": "كراميل دايري",
+   "en": "Caramel Round",
+   "occasion": "weddings",
+   "style": "playful",
+   "kind": "invite",
+   "preview": "/amany26/",
+   "thumb": "/assets/da3wa/img/t-26.jpg",
+   "desc_ar": "كراميل دافئ وشكل دايرة، وحركة خفيفة على الأسماء.",
+   "desc_en": "Warm caramel in a round layout, with a light motion on the names.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "94873471-c844-47a6-9de7-122a4ea73aea"
+  },
+  {
+   "slug": "amany-27",
+   "n": 27,
+   "ar": "ياسمين أخضر",
+   "en": "Green Jasmine",
+   "occasion": "weddings",
+   "style": "floral",
+   "kind": "invite",
+   "preview": "/amany27/",
+   "thumb": "/assets/da3wa/img/t-27.jpg",
+   "desc_ar": "ياسمين أبيض على أخضر، وريحة حديقة.",
+   "desc_en": "White jasmine on green, a garden in the air.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "48920020-0924-48d7-9bf4-a0d764b20706"
+  },
+  {
+   "slug": "amany-28",
+   "n": 28,
+   "ar": "فانوس بورجندي",
+   "en": "Burgundy Lantern",
+   "occasion": "weddings",
+   "style": "festive",
+   "kind": "invite",
+   "preview": "/amany28/",
+   "thumb": "/assets/da3wa/img/t-28.jpg",
+   "desc_ar": "بورجندي غامق وفانوس، ونور دافي في النص.",
+   "desc_en": "Deep burgundy, a lantern, and a warm light at the centre.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "932a1922-f9cf-4099-91e6-397eed979e98"
+  },
+  {
+   "slug": "amany-29",
+   "n": 29,
+   "ar": "وردة القصر",
+   "en": "Palace Rose",
+   "occasion": "weddings",
+   "style": "luxury",
+   "kind": "invite",
+   "preview": "/amany29/",
+   "thumb": "/assets/da3wa/img/t-29.jpg",
+   "desc_ar": "وردة كبيرة وحواف دهبية، وإحساس قصر قديم.",
+   "desc_en": "A large rose, gilded edges, and the feel of an old palace.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "370dce18-f4aa-451e-96db-8420557cb4ec"
+  },
+  {
+   "slug": "amany-30",
+   "n": 30,
+   "ar": "حديقة زجاجية",
+   "en": "Glass Garden",
+   "occasion": "weddings",
+   "style": "artistic",
+   "kind": "invite",
+   "preview": "/amany30/",
+   "thumb": "/assets/da3wa/img/t-30.jpg",
+   "desc_ar": "أوراق تحت الزجاج، وخطوط شفافة حوالين الأسماء.",
+   "desc_en": "Leaves under glass, translucent lines around the names.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "3f78ed08-a1d5-45b5-90f0-2b4d8fa23074"
+  },
+  {
+   "slug": "christmas-eve",
+   "n": 100,
+   "ar": "ليلة الميلاد",
+   "en": "Christmas Eve",
+   "occasion": "christmas",
+   "style": "classic",
+   "kind": "invite",
+   "preview": "/christmas/laylat/",
+   "thumb": "/assets/da3wa/img/x-christmas-eve.jpg",
+   "desc_ar": "قالب دعوة حفلة: ظرف مشمّع، برنامج الليلة، وألبوم صور.",
+   "desc_en": "A party invitation: wax-sealed envelope, the night's programme, and a photo album.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "ff8b6bc9-7db4-4ee5-b9fd-5127dd8cc776"
+  },
+  {
+   "slug": "gift-box",
+   "n": 100,
+   "ar": "هدية",
+   "en": "A Gift for You",
+   "occasion": "christmas",
+   "style": "festive",
+   "kind": "card",
+   "preview": "/christmas/gift/",
+   "thumb": "/assets/da3wa/img/x-gift.jpg",
+   "desc_ar": "صندوق هدية يتفتح، شجرة بصور الشهور الاثني عشر، أغنيتكما، ورسالة رأس السنة.",
+   "desc_en": "A gift box that opens, a tree of the twelve months, your song, and a new-year letter.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "7715f386-d6de-493b-8161-b670805f4c08"
+  },
+  {
+   "slug": "northern-night",
+   "n": 100,
+   "ar": "ليل الشمال",
+   "en": "Northern Night",
+   "occasion": "christmas",
+   "style": "modern",
+   "kind": "card",
+   "preview": "/christmas/layl-shamal/",
+   "thumb": "/assets/da3wa/img/x-northern-night.jpg",
+   "desc_ar": "كحلي ليلي وفضة — رسالة وصور من قلبك لقلبه.",
+   "desc_en": "Night navy and silver — a letter and photos from your heart to theirs.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "0f82e129-3a03-4acd-8625-2d84fabcd69a"
+  },
+  {
+   "slug": "ink-and-gold",
+   "n": 100,
+   "ar": "حبر وذهب",
+   "en": "Ink & Gold",
+   "occasion": "christmas",
+   "style": "luxury",
+   "kind": "card",
+   "preview": "/christmas/hebr-dahab/",
+   "thumb": "/assets/da3wa/img/x-ink-and-gold.jpg",
+   "desc_ar": "ورق عاجي وخط عربي ذهبي — كارت معايدة شخصي.",
+   "desc_en": "Ivory paper and a gold Arabic line — a personal greeting card.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "63b88795-33dd-4324-8a07-c02933079bde"
+  },
+  {
+   "slug": "paper-and-snow",
+   "n": 100,
+   "ar": "ورق وثلج",
+   "en": "Paper & Snow",
+   "occasion": "christmas",
+   "style": "playful",
+   "kind": "card",
+   "preview": "/christmas/waraq-talj/",
+   "thumb": "/assets/da3wa/img/x-paper-and-snow.jpg",
+   "desc_ar": "أبيض ناصع وصنوبر وتوت — كارت نهاري دافي.",
+   "desc_en": "Bright white, pine and berries — a warm daylight card.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "36b22786-e4f1-4b69-b2dc-afcc759443b4"
+  },
+  {
+   "slug": "warm-candles",
+   "n": 100,
+   "ar": "شموع دافئة",
+   "en": "Warm Candles",
+   "occasion": "christmas",
+   "style": "romantic",
+   "kind": "card",
+   "preview": "/christmas/shumu-dafya/",
+   "thumb": "/assets/da3wa/img/x-warm-candles.jpg",
+   "desc_ar": "طين ونحاس وكريم — إحساس بيت دافي ورسالة طويلة.",
+   "desc_en": "Clay, copper and cream — a warm home feeling and a longer letter.",
+   "langs": [
+    "ar"
+   ],
+   "featured": true,
+   "custom": "request",
+   "id": "73528133-501a-48a0-aba7-5bc98fa5521b"
+  },
+  {
+   "slug": "stained-glass",
+   "n": 100,
+   "ar": "زجاج ملوّن",
+   "en": "Stained Glass",
+   "occasion": "christmas",
+   "style": "artistic",
+   "kind": "card",
+   "preview": "/christmas/zujaj-mulawwan/",
+   "thumb": "/assets/da3wa/img/x-stained-glass.jpg",
+   "desc_ar": "زمرد وياقوت وذهب — كارت داكن فخم.",
+   "desc_en": "Emerald, ruby and gold — a dark, luxurious card.",
+   "langs": [
+    "ar"
+   ],
+   "featured": false,
+   "custom": "request",
+   "id": "699b7cc6-8a27-4755-b263-13b366cb2f1b"
+  }
+ ],
+ "strings": {
+  "home.christmas_h2": {
+   "ar": "مجموعة الكريسمس.",
+   "en": "The Christmas collection."
+  },
+  "home.christmas_lede": {
+   "ar": "خمس كروت معايدة شخصية وصفحة هدية وقالب دعوة حفلة — كلهم بنفس البنية: ظرف مشمّع يتفتح، رسالة من القلب، صور وذكريات، وكلمة «كل سنة واحنا سوا». اللي بيتغيّر هو التصميم.",
+   "en": "Five personal greeting cards, a gift page and one party invitation — all the same structure: a wax-sealed envelope that opens, a letter from the heart, photos and memories, and one line: same again next year. What changes is the design."
+  },
+  "cards.lede": {
+   "ar": "خمس كروت معايدة شخصية جاهزة دلوقتي، وكلهم بنفس البنية: ظرف مشمّع، رسالة، صور، وسطر «كل سنة واحنا سوا».",
+   "en": "Five personal greeting cards are ready now, all with the same structure: a wax-sealed envelope, a letter, photos, and one line — same again next year."
+  },
+  "cards.more": {
+   "ar": "باقي المناسبات (عيد ميلاد، تخرج، مولود، ذكريات) لسه بنجهزلها كروت. قول لنا المناسبة وإحنا نرشّحلك أو نعمل تصميم مخصوص.",
+   "en": "Cards for the other occasions (birthdays, graduation, new baby, anniversaries) are still being made. Tell us the occasion and we will suggest one or design it for you."
+  },
+  "templates.lede": {
+   "ar": "كل تصميم بيتفتح بتفاعل صغير، وبعدها الأسماء والمواعيد وسجل تهاني الضيوف.",
+   "en": "Each design opens with a small interaction, then the names, the dates and a guest wishes log."
+  }
+ }
+}

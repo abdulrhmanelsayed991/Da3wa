@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>استوديو دعوة — إدارة المحتوى</title>
+<link rel="stylesheet" href="/studio/studio.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="login-form" class="login__card" autocomplete="on">
+    <div class="login__brand"><span>DA3WA</span> <em>دعوة</em></div>
+    <h1>استوديو دعوة</h1>
+    <p class="muted">إدارة المناسبات والقوالب والنصوص. الدخول بحساب فريق العمل فقط.</p>
+    <label>الإيميل
+      <input type="email" id="email" name="email" required placeholder="name@example.com" dir="ltr">
+    </label>
+    <label>كلمة السر <span class="muted">(اختياري — لو عندك)</span>
+      <input type="password" id="password" name="password" dir="ltr">
+    </label>
+    <button class="btn btn--gold" type="submit" id="login-btn">دخول</button>
+    <button class="btn btn--ghost" type="button" id="magic-btn">ابعتلي لينك دخول على الإيميل</button>
+    <p id="login-msg" class="msg" role="status"></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="top__brand"><span>DA3WA</span> <em>دعوة</em> <small>استوديو</small></div>
+    <nav class="tabs" id="tabs">
+      <button data-tab="templates" class="is-on">القوالب</button>
+      <button data-tab="occasions">المناسبات</button>
+      <button data-tab="content">النصوص</button>
+      <button data-tab="media">الوسائط</button>
+      <button data-tab="audit">السجل</button>
+    </nav>
+    <div class="top__user">
+      <span id="who" class="muted"></span>
+      <a href="/" target="_blank" rel="noopener" class="btn btn--ghost btn--xs">الموقع</a>
+      <button class="btn btn--ghost btn--xs" id="logout">خروج</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <section id="panel-templates" class="panel is-on">
+      <div class="panel__head">
+        <h2>القوالب <span class="count" id="tpl-count"></span></h2>
+        <div class="panel__tools">
+          <input type="search" id="tpl-search" placeholder="دور بالاسم أو الـslug">
+          <select id="tpl-filter">
+            <option value="">كل المناسبات</option>
+          </select>
+          <select id="tpl-status">
+            <option value="">كل الحالات</option>
+            <option value="published">منشور</option>
+            <option value="draft">مسودة</option>
+            <option value="archived">مؤرشف</option>
+          </select>
+        </div>
+      </div>
+      <div class="split">
+        <div class="tablewrap"><table id="tpl-table" class="tbl"><thead><tr>
+          <th>القالب</th><th>المناسبة</th><th>النوع</th><th>الحالة</th><th>مميز</th><th>ترتيب</th>
+        </tr></thead><tbody></tbody></table></div>
+        <aside class="editor" id="tpl-editor" hidden></aside>
+      </div>
+    </section>
+
+    <section id="panel-occasions" class="panel">
+      <div class="panel__head"><h2>المناسبات</h2></div>
+      <div class="split">
+        <div class="tablewrap"><table id="occ-table" class="tbl"><thead><tr>
+          <th>المناسبة</th><th>slug</th><th>الحالة</th><th>ترتيب</th></tr></thead><tbody></tbody></table></div>
+        <aside class="editor" id="occ-editor" hidden></aside>
+      </div>
+    </section>
+
+    <section id="panel-content" class="panel">
+      <div class="panel__head"><h2>نصوص الموقع</h2>
+        <p class="muted" style="margin:0">كل مفتاح بيتحرر عربي وإنجليزي، وبيظهر في الصفحات بعد إعادة النشر.</p>
+      </div>
+      <div id="content-list" class="cards"></div>
+    </section>
+
+    <section id="panel-media" class="panel">
+      <div class="panel__head"><h2>الوسائط</h2>
+        <label class="btn btn--gold btn--sm">ارفع صورة <input type="file" id="media-file" accept="image/*" hidden></label>
+      </div>
+      <div id="media-list" class="media-grid"></div>
+    </section>
+
+    <section id="panel-audit" class="panel">
+      <div class="panel__head"><h2>السجل</h2></div>
+      <div class="tablewrap"><table id="audit-table" class="tbl"><thead><tr>
+        <th>الوقت</th><th>مين</th><th>إيه</th><th>على إيه</th></tr></thead><tbody></tbody></table></div>
+    </section>
+  </main>
+</div>
+
+<script src="/assets/studio/supabase.js"></script>
+<script src="/studio/studio.js"></script>
+</body>
+</html>

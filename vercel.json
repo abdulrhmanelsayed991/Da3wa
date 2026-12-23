@@ -1,0 +1,154 @@
+{
+  "redirects": [
+    {
+      "source": "/weddings",
+      "destination": "/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/weddings/",
+      "destination": "/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/weddings/index.html",
+      "destination": "/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/birthdays",
+      "destination": "/occasions/birthdays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/birthdays/",
+      "destination": "/occasions/birthdays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/birthdays/index.html",
+      "destination": "/occasions/birthdays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/anniversaries",
+      "destination": "/occasions/anniversaries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/anniversaries/",
+      "destination": "/occasions/anniversaries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/anniversaries/index.html",
+      "destination": "/occasions/anniversaries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/engagements",
+      "destination": "/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/engagements/",
+      "destination": "/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/engagements/index.html",
+      "destination": "/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/engagement",
+      "destination": "/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/engagement/",
+      "destination": "/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/engagement/index.html",
+      "destination": "/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/graduation",
+      "destination": "/occasions/graduation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/graduation/",
+      "destination": "/occasions/graduation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/graduation/index.html",
+      "destination": "/occasions/graduation/",
+      "statusCode": 301
+    },
+    {
+      "source": "/baby-shower",
+      "destination": "/occasions/baby-shower/",
+      "statusCode": 301
+    },
+    {
+      "source": "/baby-shower/",
+      "destination": "/occasions/baby-shower/",
+      "statusCode": 301
+    },
+    {
+      "source": "/baby-shower/index.html",
+      "destination": "/occasions/baby-shower/",
+      "statusCode": 301
+    },
+    {
+      "source": "/new-year",
+      "destination": "/occasions/new-year/",
+      "statusCode": 301
+    },
+    {
+      "source": "/new-year/",
+      "destination": "/occasions/new-year/",
+      "statusCode": 301
+    },
+    {
+      "source": "/new-year/index.html",
+      "destination": "/occasions/new-year/",
+      "statusCode": 301
+    },
+    {
+      "source": "/special",
+      "destination": "/occasions/special/",
+      "statusCode": 301
+    },
+    {
+      "source": "/special/",
+      "destination": "/occasions/special/",
+      "statusCode": 301
+    },
+    {
+      "source": "/special/index.html",
+      "destination": "/occasions/special/",
+      "statusCode": 301
+    },
+    {
+      "source": "/christmas-invitations",
+      "destination": "/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/christmas-invitations/",
+      "destination": "/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/christmas-invitations/index.html",
+      "destination": "/occasions/weddings/",
+      "statusCode": 301
+    }
+  ]
+}

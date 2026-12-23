@@ -222,7 +222,7 @@ _X = [
      "قالب دعوة حفلة: ظرف مشمّع، برنامج الليلة، وألبوم صور.",
      "A party invitation: wax-sealed envelope, the night's programme, and a photo album.",
      "/christmas/laylat/", "/assets/da3wa/img/x-christmas-eve.jpg", True),
-    ("gift-box", "هدية · A gift for you", "A Gift for You", "festive", "card",
+    ("gift-box", "هدية", "A Gift for You", "festive", "card",
      "صندوق هدية يتفتح، شجرة بصور الشهور الاثني عشر، أغنيتكما، ورسالة رأس السنة.",
      "A gift box that opens, a tree of the twelve months, your song, and a new-year letter.",
      "/christmas/gift/", "/assets/da3wa/img/x-gift.jpg", True),
@@ -256,3 +256,36 @@ BY_SLUG = {t["slug"]: t for t in TEMPLATES}
 
 def count(occ):
     return sum(1 for t in TEMPLATES if t["occasion"] == occ)
+
+# ---- live catalog (Supabase) overrides the hand-written defaults ----
+STRINGS = {}
+try:
+    import catalog as _catalog
+    _cat, _cat_src = _catalog.load()
+except Exception as _e:  # pragma: no cover
+    _cat, _cat_src = None, 'none'
+if _cat:
+    _static = {o['slug']: o for o in OCCASIONS}
+    _order = [o['slug'] for o in _cat['occasions']]
+    _merged = []
+    for o in _cat['occasions']:
+        base = _static.get(o['slug'])
+        if base:
+            for k, v in o.items():
+                if v not in (None, '', [], 0) or k in ('sort',):
+                    base[k] = v
+            _merged.append(base)
+        else:
+            o.setdefault('family', '')
+            o.setdefault('subs', [])
+            _merged.append(o)
+    for slug, o in _static.items():
+        if slug not in _order:
+            _merged.append(o)
+    OCCASIONS = _merged
+    if _cat.get('templates'):
+        TEMPLATES = _cat['templates']
+    STRINGS = _cat.get('strings') or {}
+    print('catalog: %s — %d occasions, %d templates' % (_cat_src, len(OCCASIONS), len(TEMPLATES)))
+
+BY_SLUG = {t['slug']: t for t in TEMPLATES}
