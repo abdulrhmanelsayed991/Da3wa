@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ليلة العمر · فرح · دعوة</title>
+<meta name="description" content="ليلة العمر — دعوة فرح مقفولة بكلمة سر: رسالة، صور، مزيكا ورسالة سرية.">
+<meta name="theme-color" content="#0E1620">
+<link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/invitations/_kit/inv.css">
+<style>:root{--bg:#0E1620;--ink:#F3E7D0;--accent:#C9A45F;--paper:#F8F0E0;--paperink:#22303A;--soft:rgba(243,231,208,.66)}
+.gate{--hero:url('/assets/img/inv-wedding-night-hero.jpg')}
+.card__bow{color:#C9A45F}
+</style>
+</head>
+<body data-slug="wedding-night" data-deco="stars" class="is-locked">
+
+<!-- 1. GATE -->
+<section class="gate" id="gate">
+  <div class="gate__card">
+    <div class="gate__art"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3">
+<circle cx="40" cy="60" r="21"/><circle cx="62" cy="60" r="21"/>
+<path d="M62 36l-6-10h12l-6 10z" stroke-width="2.5"/></svg></div>
+    <p class="kicker">فرح · دعوة</p>
+    <h1>ليلة العمر</h1>
+    <p class="gate__sub">الدعوة مقفولة بكلمة سر. اكتبها تفتح.</p>
+    <form id="gateForm" data-pw="1111" autocomplete="off">
+      <input id="pw" type="text" inputmode="numeric" placeholder="الباسورد" aria-label="كلمة السر" autocomplete="off" spellcheck="false">
+      <button class="btn btn--solid" type="submit">افتح الدعوة</button>
+    </form>
+    <p class="gate__err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
+    <p class="gate__hint">باسورد التجربة: <b>1111</b></p>
+  </div>
+</section>
+
+<!-- 2. INVITATION -->
+<main id="invite" hidden>
+  <div class="wrap">
+
+    <section class="card reveal">
+      <svg class="card__bow" viewBox="0 0 160 90" aria-hidden="true">
+<path d="M80 44C62 16 22 14 22 34s38 26 58 10z" fill="currentColor"/>
+<path d="M80 44c18-28 58-30 58-10s-38 26-58 10z" fill="currentColor"/>
+<path d="M72 50 50 88l19-6 9-26z" fill="currentColor" opacity=".82"/>
+<path d="M88 50 110 88l-19-6-9-26z" fill="currentColor" opacity=".82"/>
+<ellipse cx="80" cy="45" rx="10" ry="9" fill="currentColor"/>
+<ellipse cx="80" cy="45" rx="4" ry="3.4" fill="rgba(0,0,0,.22)"/>
+</svg>
+      <p class="kicker">فرح</p>
+      <h1>ليلة العمر</h1>
+      <p class="card__names">محمد &amp; سارة</p>
+      <p class="card__meta">الجمعة ١٢ يونيو ٢٠٢٦ · ٨ مساءً — فيلا النيل، الجيزة</p>
+      <div class="card__body">
+        <p>في ليلة واحدة، بنبدأ حكاية عمر كامل.</p>
+        <p>بنحب نحتفل معاكم بأول ليلة في بيتنا، وسط اللي بيحبونا من كل قلبهم.</p>
+        <p>وجودكم هو أحلى هدية، وذكرى الليلة دي هتفضل معانا سنين.</p>
+      </div>
+    </section>
+
+    <section class="music reveal">
+      <h2>مزيكا الدعوة</h2>
+      <button class="vinyl" id="vinyl" type="button" aria-label="تشغيل المزيكا">
+        <span class="vinyl__label"><span>لـ سارة</span></span>
+      </button>
+      <p class="music__hint">دوس على الأسطوانة تشغّل أو توقف</p>
+      <audio id="audio" src="/assets/audio/inv-wedding-night.mp3" loop preload="metadata"></audio>
+    </section>
+
+    <section class="album">
+      <h2 class="reveal">صور وذكريات</h2>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">إيدينا</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/inv-wedding-night-m1.jpg" alt="إيدينا" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">الممر</figcaption>
+        <div class="memory__frame" style="--tilt:1.2deg">
+          <img src="/assets/img/inv-wedding-night-m2.jpg" alt="الممر" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">نخب ليك</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/inv-wedding-night-m3.jpg" alt="نخب ليك" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+    </section>
+
+    <section class="secret reveal">
+      <h2>رسالة سرية</h2>
+      <button class="gift" id="gift" type="button" aria-expanded="false">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+<rect x="30" y="76" width="140" height="106" rx="8" fill="currentColor" opacity=".9"/>
+<rect x="22" y="56" width="156" height="26" rx="6" fill="currentColor"/>
+<rect x="90" y="56" width="20" height="126" fill="#F6E9D2" opacity=".85"/>
+<rect x="30" y="116" width="140" height="14" fill="#F6E9D2" opacity=".35"/>
+<path d="M100 56C70 22 46 44 82 56c-36 10-16 26 18 4 34 22 54 6 18-4 36-12 12-34-18 0z" fill="#F6E9D2" opacity=".9"/>
+<circle cx="100" cy="56" r="8" fill="#F6E9D2"/></svg>
+        <span class="gift__hint">دوس تفتح</span>
+      </button>
+      <div class="letter" id="letter" hidden>
+        <span class="letter__seal">♥</span>
+          <p>«لو رجع بيا الزمن ألف مرة، هختارك في كل مرة.»</p>
+          <p>وانتِ هتفضلي أحلى حاجة حصلتلي من غير ما أطلبها.</p>
+        <div class="letter__sign">دايمًا ليك ❤️</div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <a href="/invitations/">كل الدعوات</a>
+      <a href="/invitations/engagement-garden/">شوف كمان: خطوبة في الجنينة</a>
+    </footer>
+  </div>
+</main>
+
+<script src="/invitations/_kit/inv.js" defer></script>
+</body>
+</html>

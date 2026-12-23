@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#EFE3CE">
+<title>كارت من زمان · كارت معايدة كريسمس — دعوة</title>
+<meta name="description" content="لو كان ليا أن أبعتلك حاجة بالبريد القديم، كنت بعتّلك كارت مكتوب بإيدي.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="كارت من زمان">
+<meta property="og:description" content="لو كان ليا أن أبعتلك حاجة بالبريد القديم، كنت بعتّلك كارت مكتوب بإيدي.">
+<meta property="og:image" content="https://www.congratulations.site/assets/img/x15-postcard.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/christmas/_kit/kit.css">
+<style>
+body{--bg:#EFE3CE;--ink:#3B2E22;--accent:#A8433C;--soft:rgba(59,46,34,.72);--display:"Amiri";--backdrop:url('/assets/img/x15-postcard.jpg')}
+[data-open="flip"] .cover__meta{background:#FBF4E6;color:#3B2E22;border:1px dashed rgba(168,67,60,.5);
+  border-radius:8px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:34px 28px;max-width:520px}
+[data-open="flip"] .cover h1,[data-open="flip"] .cover p{color:#3B2E22}
+[data-open="flip"] .cover__veil{background:linear-gradient(180deg,rgba(239,227,206,.75),rgba(239,227,206,.92))}
+[data-open="flip"] .kicker{color:#A8433C;border-color:rgba(168,67,60,.4);background:transparent}
+[data-open="flip"] .openbtn{background:#A8433C;color:#fff}
+</style>
+</head>
+<body data-open="flip">
+<a class="back" href="/christmas/cards/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="15" height="15"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>الكروت</span></a>
+
+<section class="cover" id="cover">
+  <img class="cover__img" src="/assets/img/x15-postcard.jpg" alt="" width="1400" height="1750" fetchpriority="high">
+  <div class="cover__veil"></div>
+  <div class="cover__meta">
+    <span class="kicker">Postmarked · بريد قديم</span>
+    <h1 class="display">كارت <em>من زمان</em></h1>
+    <p>كارت معايدة شخصي — افتحه على مهلك</p>
+    <button class="openbtn" id="openBtn" aria-label="افتح الكارت">افتح</button>
+  </div>
+  
+</section>
+
+<main class="letter" id="letter" hidden>
+  <div class="letter__inner">
+    <div class="letter__rule"></div>
+    <p class="letter__eyebrow">بريد قديم</p>
+    <h2 class="letter__title display">كارت <em>من زمان</em></h2>
+    <p class="letter__body" id="typed" data-text="لو كان ليا أن أبعتلك حاجة بالبريد القديم، كنت بعتّلك كارت مكتوب بإيدي.
+مفيش كلام كبير… بس فيه اسمك، وسنة كاملة من الامتنان."></p>
+    <div class="rest" id="rest">
+      <div class="photos"><img src="/assets/img/p-woman-cocoa.webp" alt="" loading="lazy" width="1100" height="1375"><img src="/assets/img/p-family-dinner.webp" alt="" loading="lazy" width="1100" height="1375"></div>
+      <p class="sign display">كل سنة وإحنا سوا</p>
+      <p class="from">من: <span>اسمك هنا</span> · إلى: <span>اللي بيحبك</span></p>
+      <div class="foot">
+        <button id="share">شارك الكارت</button>
+        <button id="again">افتحه تاني</button>
+        <a href="/christmas/cards/">باقي الكروت</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<button class="sound has-audio" id="soundBtn" aria-label="الصوت" hidden></button>
+<script src="/christmas/_kit/kit.js"></script>
+</body>
+</html>

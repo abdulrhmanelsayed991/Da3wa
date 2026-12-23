@@ -1,0 +1,452 @@
+/* DA3WA invitations — locked greeting experience
+   Shared kit for /invitations/<slug>/ pages. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans Arabic", "Tajawal", system-ui, sans-serif;
+  line-height: 1.9;
+  overflow-x: hidden;
+}
+
+body.is-locked { overflow: hidden; }
+
+a { color: inherit; }
+
+/* ---------- shared bits ---------- */
+
+.kicker {
+  display: inline-block;
+  font-size: 12.5px;
+  letter-spacing: .16em;
+  color: var(--accent);
+  margin: 0 0 10px;
+}
+
+.display {
+  font-family: Amiri, "Cormorant Garamond", serif;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background .25s ease, color .25s ease, transform .2s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn--solid { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn--solid:hover { filter: brightness(1.06); }
+
+/* ---------- 1. the gate ---------- */
+
+.gate {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 24px 18px;
+  background: var(--bg);
+  background-image:
+    linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.72)),
+    var(--hero);
+  background-size: cover;
+  background-position: center;
+  overflow-y: auto;
+}
+
+.gate__card {
+  position: relative;
+  width: min(440px, 100%);
+  padding: 40px 28px 32px;
+  border-radius: 22px;
+  background: color-mix(in srgb, var(--paper) 96%, transparent);
+  color: var(--paperink);
+  text-align: center;
+  box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.25) inset;
+}
+
+.gate__art {
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 18px;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+}
+.gate__art svg { width: 100%; height: 100%; }
+
+.gate h1 {
+  font-family: Amiri, "Cormorant Garamond", serif;
+  font-weight: 400;
+  font-size: clamp(1.9rem, 6vw, 2.5rem);
+  line-height: 1.45;
+  margin: 0 0 8px;
+  color: var(--paperink);
+}
+
+.gate__sub {
+  font-size: 14.5px;
+  margin: 0 0 22px;
+  color: color-mix(in srgb, var(--paperink) 72%, transparent);
+}
+
+.gate form { display: grid; gap: 10px; }
+
+.gate input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--paperink) 22%, transparent);
+  background: #fff;
+  color: var(--paperink);
+  font: inherit;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: .22em;
+  outline: none;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.gate input::placeholder { letter-spacing: normal; color: #9a9285; }
+.gate input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.gate .btn { width: 100%; }
+.gate .btn--solid { color: #fff; }
+
+.gate__err {
+  margin: 12px 0 0;
+  font-size: 13.5px;
+  color: #b03a3a;
+}
+.gate__err[hidden] { display: none; }
+
+.gate__hint {
+  margin: 18px 0 0;
+  font-size: 12px;
+  color: color-mix(in srgb, var(--paperink) 48%, transparent);
+}
+.gate__hint b { font-weight: 600; letter-spacing: .12em; }
+
+.gate.shake { animation: shake .4s ease; }
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(7px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(3px); }
+}
+
+.gate.is-gone { animation: gateOut .6s ease forwards; }
+@keyframes gateOut {
+  to { opacity: 0; transform: scale(1.02); visibility: hidden; }
+}
+
+/* ---------- 2. the invitation ---------- */
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(28px, 6vw, 64px) clamp(16px, 4vw, 28px) 80px;
+}
+
+main[hidden] { display: none; }
+
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+.card {
+  position: relative;
+  margin: 34px auto 44px;
+  padding: clamp(34px, 7vw, 62px) clamp(22px, 5vw, 46px);
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--paperink);
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0,0,0,.22);
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.card__bow {
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  width: 96px;
+  height: 54px;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 4px 6px rgba(0,0,0,.25));
+}
+
+.card h1 {
+  font-family: Amiri, "Cormorant Garamond", serif;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 5.4vw, 2.6rem);
+  line-height: 1.5;
+  margin: 6px 0 10px;
+}
+
+.card__names {
+  font-size: clamp(1rem, 3vw, 1.15rem);
+  color: var(--accent);
+  margin: 0 0 6px;
+  letter-spacing: .02em;
+}
+
+.card__meta {
+  font-size: 13.5px;
+  margin: 0 0 26px;
+  color: color-mix(in srgb, var(--paperink) 76%, transparent);
+}
+
+.card__body p {
+  font-size: 15.5px;
+  line-height: 2;
+  margin: 0 0 14px;
+}
+.card__body p:last-child { margin-bottom: 0; }
+
+/* music */
+.music { text-align: center; margin: 0 0 46px; }
+
+.music h2 {
+  font-family: Amiri, serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+  margin: 0 0 18px;
+  color: var(--ink);
+}
+
+.vinyl {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, #2a2a2a 0 26%, #111 27% 100%);
+  box-shadow: 0 14px 34px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,255,255,.08);
+  cursor: pointer;
+  color: var(--ink);
+}
+.vinyl::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,.05) 0 1px, transparent 1px 5px);
+}
+.vinyl__label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--accent);
+  z-index: 2;
+}
+.vinyl__label span {
+  display: block;
+  max-width: 86px;
+  line-height: 1.4;
+}
+.vinyl.is-playing { animation: spin 6s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.music__hint {
+  font-size: 12.5px;
+  margin: 14px 0 0;
+  color: var(--soft);
+}
+
+/* album */
+.album { display: grid; gap: 34px; margin: 0 0 50px; }
+
+.album h2 {
+  font-family: Amiri, serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 0 0 4px;
+}
+
+.memory { text-align: center; }
+
+.memory__cap {
+  font-family: Amiri, serif;
+  font-size: 1.15rem;
+  color: var(--accent);
+  margin: 0 0 10px;
+}
+
+.memory__frame {
+  display: inline-block;
+  padding: 12px;
+  border-radius: 6px;
+  background: var(--paper);
+  box-shadow: 0 16px 34px rgba(0,0,0,.28);
+  transform: rotate(var(--tilt, -1.2deg));
+  transition: transform .45s ease;
+}
+.memory:hover .memory__frame { transform: rotate(0deg) translateY(-3px); }
+
+.memory__frame img {
+  display: block;
+  width: min(340px, 74vw);
+  aspect-ratio: 4 / 5;
+  height: auto;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* secret */
+.secret { text-align: center; margin: 0 0 52px; }
+
+.secret h2 {
+  font-family: Amiri, serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+  margin: 0 0 18px;
+}
+
+.gift {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--accent);
+  width: 132px;
+  height: 132px;
+  transition: transform .35s ease;
+}
+.gift:hover { transform: translateY(-4px) scale(1.02); }
+.gift svg { width: 100%; height: 100%; }
+
+.gift__hint {
+  display: block;
+  font-size: 12px;
+  letter-spacing: .18em;
+  color: var(--soft);
+  margin-top: 8px;
+}
+
+.letter {
+  position: relative;
+  margin: 22px auto 0;
+  padding: 40px 26px 30px;
+  max-width: 460px;
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--paperink);
+  box-shadow: 0 22px 50px rgba(0,0,0,.3);
+  text-align: center;
+  animation: letterIn .7s ease both;
+}
+.letter[hidden] { display: none; }
+@keyframes letterIn {
+  from { opacity: 0; transform: translateY(14px) scale(.98); }
+}
+
+.letter__seal {
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 35% 30%, #b8484f, #7d1f26);
+  color: #f6e7d4;
+  font-size: 18px;
+  box-shadow: 0 6px 14px rgba(0,0,0,.35);
+}
+
+.letter p { margin: 0 0 14px; font-size: 15.5px; line-height: 2; }
+.letter p:first-of-type { font-style: italic; }
+.letter__sign {
+  font-family: Amiri, serif;
+  font-size: 1.3rem;
+  color: var(--accent);
+  margin-top: 18px;
+}
+
+/* footer */
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  border-top: 1px solid color-mix(in srgb, var(--ink) 18%, transparent);
+  padding-top: 26px;
+}
+.foot a {
+  font-size: 13.5px;
+  text-decoration: none;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--ink) 26%, transparent);
+  color: var(--ink);
+  transition: background .2s ease, color .2s ease;
+}
+.foot a:hover { background: var(--ink); color: var(--bg); }
+
+/* falling decoration */
+.deco {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+.deco span {
+  position: absolute;
+  top: -6vh;
+  animation: fall linear infinite;
+  opacity: .65;
+}
+@keyframes fall {
+  to { transform: translateY(115vh) rotate(220deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .deco span, .vinyl.is-playing { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+@media (min-width: 700px) {
+  .album { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 420px) {
+  .card::before { inset: 8px; }
+  .gate__card { padding: 32px 20px 26px; }
+}

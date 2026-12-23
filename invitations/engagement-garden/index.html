@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطوبة في الجنينة · خطوبة · دعوة</title>
+<meta name="description" content="خطوبة في الجنينة — دعوة خطوبة مقفولة بكلمة سر: رسالة، صور، مزيكا ورسالة سرية.">
+<meta name="theme-color" content="#EFF1E6">
+<link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/invitations/_kit/inv.css">
+<style>:root{--bg:#EFF1E6;--ink:#26332B;--accent:#6F8568;--paper:#FCFCF6;--paperink:#2A3830;--soft:rgba(38,51,43,.6)}
+.gate{--hero:url('/assets/img/inv-engagement-garden-hero.jpg')}
+.card__bow{color:#6F8568}
+</style>
+</head>
+<body data-slug="engagement-garden" data-deco="petals" class="is-locked">
+
+<!-- 1. GATE -->
+<section class="gate" id="gate">
+  <div class="gate__card">
+    <div class="gate__art"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3">
+<path d="M20 52h60v30a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6V52z"/>
+<path d="M18 40h64v12H18z"/><circle cx="50" cy="34" r="9"/>
+<path d="M50 25v-6"/></svg></div>
+    <p class="kicker">خطوبة · دعوة</p>
+    <h1>خطوبة في الجنينة</h1>
+    <p class="gate__sub">الدعوة لسه مقفولة. اكتب كلمة السر تفتح.</p>
+    <form id="gateForm" data-pw="1111" autocomplete="off">
+      <input id="pw" type="text" inputmode="numeric" placeholder="الباسورد" aria-label="كلمة السر" autocomplete="off" spellcheck="false">
+      <button class="btn btn--solid" type="submit">افتح الدعوة</button>
+    </form>
+    <p class="gate__err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
+    <p class="gate__hint">باسورد التجربة: <b>1111</b></p>
+  </div>
+</section>
+
+<!-- 2. INVITATION -->
+<main id="invite" hidden>
+  <div class="wrap">
+
+    <section class="card reveal">
+      <svg class="card__bow" viewBox="0 0 160 90" aria-hidden="true">
+<path d="M80 44C62 16 22 14 22 34s38 26 58 10z" fill="currentColor"/>
+<path d="M80 44c18-28 58-30 58-10s-38 26-58 10z" fill="currentColor"/>
+<path d="M72 50 50 88l19-6 9-26z" fill="currentColor" opacity=".82"/>
+<path d="M88 50 110 88l-19-6-9-26z" fill="currentColor" opacity=".82"/>
+<ellipse cx="80" cy="45" rx="10" ry="9" fill="currentColor"/>
+<ellipse cx="80" cy="45" rx="4" ry="3.4" fill="rgba(0,0,0,.22)"/>
+</svg>
+      <p class="kicker">خطوبة</p>
+      <h1>خطوبة في الجنينة</h1>
+      <p class="card__names">أحمد &amp; مريم</p>
+      <p class="card__meta">السبت ٤ أبريل ٢٠٢٦ · ٥ العصر — حديقة القصر، المعادي</p>
+      <div class="card__body">
+        <p>من أول قعدة، وأنا عارف إن الحكاية دي مش هتخلص عند قهوة.</p>
+        <p>النهاردة بنقولها قدام الناس كلها: إحنا لبعض.</p>
+        <p>تعالوا تفرحوا معانا، والخضرة والنور والضحك علينا.</p>
+      </div>
+    </section>
+
+    <section class="music reveal">
+      <h2>مزيكا الدعوة</h2>
+      <button class="vinyl" id="vinyl" type="button" aria-label="تشغيل المزيكا">
+        <span class="vinyl__label"><span>لـ مريم</span></span>
+      </button>
+      <p class="music__hint">دوس على الأسطوانة تشغّل أو توقف</p>
+      <audio id="audio" src="/assets/audio/inv-engagement-garden.mp3" loop preload="metadata"></audio>
+    </section>
+
+    <section class="album">
+      <h2 class="reveal">صور وذكريات</h2>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">قهوتنا الأولى</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/inv-engagement-garden-m1.jpg" alt="قهوتنا الأولى" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">الجنينة</figcaption>
+        <div class="memory__frame" style="--tilt:1.2deg">
+          <img src="/assets/img/inv-engagement-garden-m2.jpg" alt="الجنينة" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">الخاتم</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/inv-engagement-garden-m3.jpg" alt="الخاتم" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+    </section>
+
+    <section class="secret reveal">
+      <h2>رسالة سرية</h2>
+      <button class="gift" id="gift" type="button" aria-expanded="false">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+<rect x="30" y="76" width="140" height="106" rx="8" fill="currentColor" opacity=".9"/>
+<rect x="22" y="56" width="156" height="26" rx="6" fill="currentColor"/>
+<rect x="90" y="56" width="20" height="126" fill="#F6E9D2" opacity=".85"/>
+<rect x="30" y="116" width="140" height="14" fill="#F6E9D2" opacity=".35"/>
+<path d="M100 56C70 22 46 44 82 56c-36 10-16 26 18 4 34 22 54 6 18-4 36-12 12-34-18 0z" fill="#F6E9D2" opacity=".9"/>
+<circle cx="100" cy="56" r="8" fill="#F6E9D2"/></svg>
+        <span class="gift__hint">دوس تفتح</span>
+      </button>
+      <div class="letter" id="letter" hidden>
+        <span class="letter__seal">♥</span>
+          <p>«انتِ أكتر حد بيخليني مبسوط من غير ما تعملي حاجة.»</p>
+          <p>خلّي الجنينة شاهدة على أول وعد من وعود كتير.</p>
+        <div class="letter__sign">لـ مريم، دايمًا</div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <a href="/invitations/">كل الدعوات</a>
+      <a href="/invitations/birthday-confetti/">شوف كمان: سنة أحلى</a>
+    </footer>
+  </div>
+</main>
+
+<script src="/invitations/_kit/inv.js" defer></script>
+</body>
+</html>

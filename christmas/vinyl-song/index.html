@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1B1512">
+<title>أغنية بتفكّرني بيك · كارت معايدة كريسمس — دعوة</title>
+<meta name="description" content="فيه أغنية كل ما تيجي، بفتكر أول مرة قلتلك فيها إنك فارقة معايا.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="أغنية بتفكّرني بيك">
+<meta property="og:description" content="فيه أغنية كل ما تيجي، بفتكر أول مرة قلتلك فيها إنك فارقة معايا.">
+<meta property="og:image" content="https://www.congratulations.site/assets/img/x15-vinyl-song.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/christmas/_kit/kit.css">
+<style>
+body{--bg:#1B1512;--ink:#F1E4D3;--accent:#C98B3F;--soft:rgba(243,231,211,.62);--display:"Alexandria";--backdrop:url('/assets/img/x15-vinyl-song.jpg')}
+[data-open="play"] .cover__meta{max-width:560px}
+[data-open="play"] .cover__veil{background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.8))}
+</style>
+</head>
+<body data-open="play">
+<a class="back" href="/christmas/cards/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="15" height="15"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>الكروت</span></a>
+
+<section class="cover" id="cover">
+  <img class="cover__img" src="/assets/img/x15-vinyl-song.jpg" alt="" width="1400" height="1750" fetchpriority="high">
+  <div class="cover__veil"></div>
+  <div class="cover__meta">
+    <span class="kicker">Side A · موسيقى وذكريات</span>
+    <h1 class="display">أغنية <em>بتفكّرني بيك</em></h1>
+    <p>كارت معايدة شخصي — افتحه على مهلك</p>
+    <button class="openbtn" id="openBtn" aria-label="افتح الكارت">افتح</button>
+  </div>
+  
+</section>
+
+<main class="letter" id="letter" hidden>
+  <div class="letter__inner">
+    <div class="letter__rule"></div>
+    <p class="letter__eyebrow">موسيقى وذكريات</p>
+    <h2 class="letter__title display">أغنية <em>بتفكّرني بيك</em></h2>
+    <p class="letter__body" id="typed" data-text="فيه أغنية كل ما تيجي، بفتكر أول مرة قلتلك فيها إنك فارقة معايا.
+شغّلها… واقعد جنبي لحد ما تخلص."></p>
+    <div class="rest" id="rest">
+      <div class="photos"><img src="/assets/img/p-man.webp" alt="" loading="lazy" width="1100" height="1375"><img src="/assets/img/p-woman-cocoa.webp" alt="" loading="lazy" width="1100" height="1375"></div>
+      <p class="sign display">كل سنة وإحنا سوا</p>
+      <p class="from">من: <span>اسمك هنا</span> · إلى: <span>اللي بيحبك</span></p>
+      <div class="foot">
+        <button id="share">شارك الكارت</button>
+        <button id="again">افتحه تاني</button>
+        <a href="/christmas/cards/">باقي الكروت</a>
+      </div>
+    </div>
+  </div>
+</main>
+<audio id="song" src="/christmas/gift/assets/song.mp3" loop preload="none"></audio>
+<button class="sound has-audio" id="soundBtn" aria-label="الصوت" hidden></button>
+<script src="/christmas/_kit/kit.js"></script>
+</body>
+</html>
