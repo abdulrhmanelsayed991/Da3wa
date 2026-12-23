@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#5a0f1f">
+<meta name="robots" content="noindex,nofollow">
+<title>A gift for you 🎁</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="A gift for you">
+<meta property="og:title" content="A gift for you 🎁">
+<meta property="og:description" content="Wrapped with love, just for you. Open it when you are ready.">
+<meta property="og:image" content="assets/share-preview.jpg">
+<meta property="og:image:secure_url" content="assets/share-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A wrapped Christmas gift with a burgundy velvet bow beside a lit tree">
+<meta name="description" content="Wrapped with love, just for you. Open it when you are ready.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A gift for you 🎁">
+<meta name="twitter:description" content="Wrapped with love, just for you. Open it when you are ready.">
+<meta name="twitter:image" content="assets/share-preview.jpg">
+<style>body{background:#5a0f1f}</style>
+<link rel="stylesheet" href="./fonts.css?v=44">
+<link rel="stylesheet" href="./style.css?v=44">
+</head>
+<body>
+<a class="giftback" href="../index.html" aria-label="Back to Christmas templates">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+  <span>كريسمس</span>
+</a>
+<div class="bg" aria-hidden="true"></div>
+
+<!-- SITE -->
+<main id="site" class="site">
+
+  <!-- 2. TREE -->
+  <section class="tree" aria-label="Memory tree">
+    <div class="tree__stage" id="treeStage">
+      <img class="tree__img" src="assets/tree.jpg" alt="Christmas tree">
+    </div>
+  </section>
+
+  <!-- 3. HAPPY NEW YEAR CARD -->
+  <section class="cardwrap">
+    <div class="card reveal">
+      <img class="card__bg" src="assets/card.jpg" alt="">
+      <div class="card__text">
+        <h2 class="card__title">Happy New Year</h2>
+        <p>A year passed filled with all our little moments, our laughter, our ups and downs, and every memory we made together. Every picture holds a story I love, and having you by my side was the best part of my days. I hope we keep making memories, loving each other more, and choosing each other every single year. No matter how many years pass, I hope it's always you and me.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SONG -->
+  <section class="song reveal">
+    <h3 class="song__title">
+      <button class="song__toggle" id="songToggle" type="button" aria-pressed="false" aria-label="Play our song">Play our song</button>
+    </h3>
+    <div class="vinyl" id="vinyl" role="button" tabindex="0" aria-pressed="false" aria-label="Play our song">
+      <div class="vinyl__spin" id="vinylSpin">
+        <img class="vinyl__disc" src="assets/disc.png" alt="A burgundy vinyl record">
+      </div>
+      <span class="vinyl__label" aria-hidden="true"><span class="vinyl__word">Christmas</span><i class="vinyl__play"></i></span>
+    </div>
+    <audio id="audio" src="assets/song.mp3" preload="auto" playsinline></audio>
+  </section>
+
+  <!-- 5. MONTHS -->
+  <section class="months" id="months"></section>
+
+  <!-- 6. CLOSING -->
+  <section class="closing reveal">
+    <div class="closing__box">
+      <span class="closing__velvet" aria-hidden="true"></span>
+      <img class="closing__bow" src="assets/bow-real.png" alt="">
+      <p class="closing__text">The sweetest 365 days, and the sweetest person in every single one of them is you.</p>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" class="lightbox" hidden>
+  <button class="lightbox__close" id="lbClose" aria-label="Close">×</button>
+  <figure class="frame frame--lb"><div class="frame__in"><img id="lbImg" alt=""></div></figure>
+  <p id="lbCap" class="lightbox__cap"></p>
+</div>
+
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false"><filter id="velvetEdge" x="-8%" y="-12%" width="116%" height="124%"><feTurbulence type="fractalNoise" baseFrequency="0.015 0.03" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<script src="./app.js?v=44"></script>
+</body>
+</html>

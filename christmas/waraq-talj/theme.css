@@ -1,0 +1,151 @@
+/* ============================================================
+   نسخة ٠٣ · ورق وثلج — أبيض، صنوبر، وتوت أحمر
+   ============================================================ */
+:root{
+  --cream:#FBFAF6;--cream-2:#F2F0E7;--cream-3:#FFFFFF;
+  --pine:#1F3B2C;--pine-2:#254734;--pine-3:#2F5842;
+  --gold:#B23A34;--gold-2:#D9584F;--gold-3:#8E2B26;
+  --ink:#1C2620;--muted:#5E6B60;--wine:#B23A34;--berry:#B23A34;
+  --display:'El Messiri',serif;--ui:'Tajawal',sans-serif;--serif:var(--display);
+}
+body{background:var(--cream);color:var(--ink);font-family:var(--ui)}
+img{background:#EEECE3}
+
+/* ---------- gate ---------- */
+.gate{background:#EEF1EA}
+.gate__bg{background-image:url("../../assets/img/variants/v3-hero.webp");opacity:.95;filter:saturate(1.02)}
+.gate::after{background:
+  radial-gradient(60% 48% at 50% 40%,rgba(255,255,255,.35),transparent 62%),
+  radial-gradient(80% 66% at 50% 45%,rgba(255,255,255,.15),rgba(255,255,255,.62) 62%,rgba(238,241,234,.9)),
+  linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,.05) 45%,rgba(238,241,234,.55))}
+.gate__eyebrow{color:#8E2B26;letter-spacing:.1em}
+.gate__hint{color:#3E5548}
+.gate__pulse{background:#B23A34;box-shadow:0 0 0 0 rgba(178,58,52,.5)}
+.gate__foot{color:rgba(62,85,72,.6)}
+.env__body{
+  border-radius:20px;
+  background:linear-gradient(165deg,#FFFFFF 0%,#FBFAF6 55%,#F4F2E9 100%);
+  box-shadow:0 2px 0 rgba(255,255,255,.9) inset,0 0 0 1px rgba(31,59,44,.12),0 50px 90px -50px rgba(31,59,44,.5)}
+.env__body::before{border:1.5px dashed rgba(178,58,52,.35);border-radius:14px;inset:11px}
+.env__kicker{color:#8E2B26;letter-spacing:.06em}
+.env__title{color:#1F3B2C;font-family:var(--display)}
+.env__names{color:#3E5548}
+.env__date{color:#3E5548}
+.env__date::before{background:#B23A34;width:36px;border-radius:2px}
+.env__flap{background:linear-gradient(180deg,#FFFFFF 0%,#F8F6EE 62%,#EFEDE2 100%)}
+.env__flap::after{background:linear-gradient(180deg,rgba(178,58,52,.08),transparent 62%)}
+.env__seal{background:radial-gradient(circle at 34% 28%,#D9584F,#B23A34 45%,#8E2B26);color:#FFF7F4;box-shadow:0 12px 24px -14px rgba(142,43,38,.9),0 0 0 4px rgba(255,255,255,.9)}
+.env__seal::before{border-color:rgba(255,247,244,.45)}
+.env__glow{background:radial-gradient(circle,rgba(217,88,79,.20),transparent 62%)}
+.gate.is-opening .env__body{box-shadow:0 0 0 1px rgba(178,58,52,.4),0 0 120px 40px rgba(217,88,79,.18)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  radial-gradient(90% 60% at 50% -6%,rgba(178,58,52,.10),transparent 62%),
+  linear-gradient(180deg,#FFFFFF 0%,var(--cream) 60%)}
+.hero__glow{background:radial-gradient(circle,rgba(31,59,44,.10),transparent 62%)}
+.hero__eyebrow,.eyebrow,.hero__place,.timeline__when,.field>span,.scroll-cue,.sec-head__side{color:#8E2B26}
+.hero__host{color:#1F3B2C}
+.hero__host b{color:#B23A34}
+.hero__title,.hero__title span{font-family:var(--display);font-weight:600;letter-spacing:-.005em}
+.foil{background-image:linear-gradient(100deg,#8E2B26 0%,#C94B44 26%,#DE6C64 44%,#A8352F 62%,#8E2B26 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero__date{color:#1F3B2C}
+.hero__date span{color:#B23A34}
+.rule{color:#B23A34}
+.rule i{border-radius:50%;transform:none;width:6px;height:6px;border-width:1.5px}
+.hero__media{background:#FFFFFF;border:1px solid rgba(31,59,44,.1);border-radius:22px;padding:12px;box-shadow:0 24px 60px -34px rgba(31,59,44,.45)}
+.hero__media img{border-radius:14px}
+.hero__media figcaption{color:#5E6B60}
+
+/* ---------- letter ---------- */
+.letter{background:linear-gradient(170deg,#254734 0%,#1F3B2C 72%);color:#EAF0E9}
+.letter::before{background:radial-gradient(70% 50% at 85% 8%,rgba(178,58,52,.22),transparent 60%)}
+.letter .eyebrow{color:#F0908A}
+.letter .eyebrow::before{background:#F0908A}
+.letter h2{color:#FFFFFF;font-family:var(--display)}
+.letter p{color:#D3DED4}
+.letter__sign{color:#F0908A!important}
+.letter__photo{transform:rotate(1.2deg)}
+.letter__photo img{border:6px solid #FFFFFF;border-radius:18px;box-shadow:0 30px 60px -34px rgba(0,0,0,.7)}
+.letter__photo figcaption{color:#BFCDC0}
+
+/* ---------- moments ---------- */
+.moments{background:var(--cream)}
+.timeline{border-top:1px solid rgba(31,59,44,.1)}
+.timeline li{border-bottom:1px dashed rgba(31,59,44,.16)}
+.timeline__n{color:#B23A34;opacity:1;font-family:var(--display)}
+.timeline__t{color:#1F3B2C;font-family:var(--display)}
+.timeline__d{color:var(--muted)}
+.timeline__ic{color:#B23A34}
+
+/* ---------- gallery ---------- */
+.gallery{background:linear-gradient(180deg,#254734 0%,#1B3327 100%);color:#EAF0E9}
+.gallery .eyebrow{color:#F0908A}
+.gallery .eyebrow::before{background:#F0908A}
+.gallery .h2{color:#FFFFFF;font-family:var(--display)}
+.gal{gap:clamp(10px,1.4vw,16px)}
+.gal__i{background:#FFFFFF;border-radius:18px;padding:7px;box-shadow:0 24px 50px -34px rgba(0,0,0,.6)}
+.gal__i img{border-radius:12px;filter:saturate(1.02)}
+.gal__i::after{border:0}
+.gal__i:hover img{transform:scale(1.03)}
+.gal__hint{color:rgba(234,240,233,.7)}
+
+/* ---------- details ---------- */
+.details{background:var(--cream)}
+.card{background:#FFFFFF;border:1px solid rgba(31,59,44,.1);border-radius:18px;box-shadow:0 18px 40px -34px rgba(31,59,44,.4)}
+.card::before{display:none}
+.card__t{color:#1F3B2C;font-family:var(--display)}
+.card__d{color:var(--muted)}
+.link-arrow{color:#B23A34;border-bottom-color:rgba(178,58,52,.3)}
+.details__photo img{border:6px solid #FFFFFF;border-radius:18px;box-shadow:0 26px 60px -38px rgba(31,59,44,.55)}
+.details__photo figcaption{color:#5E6B60}
+
+/* ---------- wishes ---------- */
+.wishes{background:radial-gradient(80% 50% at 50% 0%,rgba(178,58,52,.08),transparent 60%),var(--cream-2);border-top:0}
+.wishes__head .lede{color:#4A554C}
+.wform{background:#FFFFFF;border:1px solid rgba(31,59,44,.1);border-radius:20px;box-shadow:0 24px 50px -40px rgba(31,59,44,.45)}
+.field input,.field textarea{color:#1C2620;border-bottom-color:rgba(31,59,44,.2);border-radius:0}
+.field input:focus,.field textarea:focus{border-bottom-color:#B23A34}
+.wishes__bar{border-bottom-color:rgba(31,59,44,.12)}
+.wishes__count{color:#1F3B2C;font-family:var(--display)}
+.wish{background:#FFFFFF;border:1px solid rgba(31,59,44,.1);border-radius:16px;box-shadow:0 14px 34px -30px rgba(31,59,44,.4)}
+.wish::before{color:rgba(178,58,52,.3)}
+.wish__t{color:#1C2620}
+.wish__by{color:#B23A34;font-family:var(--display)}
+.wish__when{color:#8A968C}
+
+/* ---------- buttons ---------- */
+.btn{border-radius:999px;padding-inline:1.5em}
+.btn--gold{background:#B23A34;color:#FFFFFF;border-color:#B23A34;box-shadow:0 16px 30px -18px rgba(178,58,52,.9)}
+.btn--gold:hover{background:#8E2B26;border-color:#8E2B26}
+.btn--ghost{border-color:rgba(31,59,44,.25);color:#1F3B2C}
+.btn--ghost:hover{background:rgba(31,59,44,.05)}
+
+/* ---------- closing ---------- */
+.closing{background:linear-gradient(180deg,#1F3B2C 0%,#152A1F 100%);color:#EAF0E9}
+.closing .eyebrow{color:#F0908A}
+.closing .eyebrow::before{background:#F0908A}
+.closing__t,.closing__t span{font-family:var(--display)}
+.closing__d{color:#C3D1C5}
+.closing__foot{border-top-color:rgba(255,255,255,.16);color:rgba(234,240,233,.65)}
+.closing__back{color:rgba(234,240,233,.85)}
+.top-pill{background:rgba(255,255,255,.85);color:#1F3B2C;border-color:rgba(31,59,44,.15);border-radius:999px;backdrop-filter:blur(10px)}
+.lb{background:rgba(20,40,30,.94)}
+.lb__fig img{border-radius:14px}
+.lb__fig figcaption{color:#F0908A}
+.lb__close,.lb__nav{border-radius:50%;border-color:rgba(255,255,255,.35);color:#FFFFFF;background:rgba(255,255,255,.1)}
+
+/* ---------- fit the display face inside the hero / closing ---------- */
+.hero__title{font-size:clamp(2.05rem,7.8vw,5.4rem);line-height:1.18;overflow-wrap:break-word}
+.closing__t{font-size:clamp(1.9rem,7vw,3.6rem)}
+
+/* gate contrast on a white ground */
+.gate::after{background:
+  radial-gradient(48% 38% at 50% 47%,rgba(31,59,44,.20),transparent 66%),
+  radial-gradient(62% 50% at 50% 40%,rgba(255,255,255,.28),transparent 62%),
+  linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,.04) 45%,rgba(238,241,234,.6))}
+.env__body{box-shadow:0 2px 0 rgba(255,255,255,.95) inset,0 0 0 1px rgba(31,59,44,.18),0 34px 74px -34px rgba(31,59,44,.62)}
+
+/* عنوان أطول جوه الظرف */
+.env__title{font-size:clamp(1rem,3.5vw,1.34rem);line-height:1.5}
+.env__names{font-size:.94rem}

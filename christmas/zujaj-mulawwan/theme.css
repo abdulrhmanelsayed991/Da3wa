@@ -1,0 +1,145 @@
+/* ============================================================
+   نسخة ٠٥ · زجاج ملوّن — زمرد، ياقوت، وذهب
+   ============================================================ */
+:root{
+  --cream:#0B1512;--cream-2:#0F1E19;--cream-3:#132621;
+  --pine:#060E0B;--pine-2:#0A1712;--pine-3:#122A22;
+  --gold:#D4A94E;--gold-2:#EFCB7E;--gold-3:#B08A34;
+  --ink:#F2E8D2;--muted:#A9BBAE;--wine:#A3232F;--berry:#A3232F;
+  --display:'Aref Ruqaa',serif;--ui:'Cairo',sans-serif;--serif:var(--display);
+}
+body{background:var(--cream);color:var(--ink);font-family:var(--ui)}
+img{background:#0F1E19}
+
+/* ---------- gate ---------- */
+.gate{background:#040A08}
+.gate__bg{background-image:url("../../assets/img/variants/v5-hero.webp");opacity:.9;filter:saturate(1.15) contrast(1.04)}
+.gate::after{background:
+  radial-gradient(58% 46% at 50% 40%,rgba(212,169,78,.22),transparent 58%),
+  radial-gradient(80% 66% at 50% 45%,rgba(4,10,8,.18),rgba(4,10,8,.62) 62%,rgba(2,6,5,.92)),
+  linear-gradient(180deg,rgba(2,6,5,.5),rgba(2,6,5,.05) 45%,rgba(2,6,5,.65))}
+.gate__eyebrow{color:#EFCB7E;letter-spacing:.22em;font-size:.68rem}
+.gate__hint{color:#DCCFAE}
+.gate__pulse{background:#EFCB7E}
+.gate__foot{color:rgba(239,203,126,.55)}
+.env__body{
+  border-radius:6px;
+  background:linear-gradient(165deg,#122A22 0%,#0A1712 55%,#06100D 100%);
+  box-shadow:0 0 0 1px rgba(212,169,78,.6),0 0 0 6px rgba(163,35,47,.16),0 50px 90px -50px #000,0 0 80px -18px rgba(212,169,78,.3)}
+.env__body::before{border:1px solid rgba(212,169,78,.4);border-radius:3px;inset:9px}
+.env__kicker{color:#EFCB7E;letter-spacing:.24em;font-size:.6rem}
+.env__title{color:#FBF3DF;font-family:var(--display);line-height:1.5}
+.env__names{color:#CBBFA1}
+.env__date{color:#D4A94E}
+.env__date::before{background:#D4A94E;width:40px}
+.env__flap{background:linear-gradient(180deg,#16332A,#0E211B 62%,#08150F)}
+.env__flap::after{background:linear-gradient(180deg,rgba(212,169,78,.2),transparent 62%)}
+.env__seal{background:radial-gradient(circle at 34% 28%,#E05A62,#A3232F 48%,#6E1219);color:#FBEBD2;box-shadow:0 12px 24px -12px #000,0 0 0 1px rgba(239,203,126,.4) inset}
+.env__seal::before{border-color:rgba(251,235,210,.4)}
+.env__glow{background:radial-gradient(circle,rgba(239,203,126,.28),transparent 62%)}
+.gate.is-opening .env__body{box-shadow:0 0 0 1px rgba(239,203,126,.8),0 0 140px 50px rgba(212,169,78,.3)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  radial-gradient(92% 62% at 50% -8%,rgba(212,169,78,.18),transparent 62%),
+  radial-gradient(50% 40% at 88% 12%,rgba(163,35,47,.18),transparent 60%),
+  linear-gradient(180deg,#0F1E19 0%,var(--cream) 65%)}
+.hero__glow{background:radial-gradient(circle,rgba(212,169,78,.24),transparent 62%)}
+.hero__eyebrow,.eyebrow,.hero__place,.timeline__when,.field>span,.scroll-cue,.sec-head__side{color:#C9AE74;letter-spacing:.12em}
+.hero__host{color:#EFE3C8}
+.hero__host b{color:#EFCB7E}
+.hero__title,.hero__title span{font-family:var(--display);font-weight:700;line-height:1.45}
+.foil{background-image:linear-gradient(100deg,#A3232F 0%,#EFCB7E 26%,#FFF6DC 44%,#D4A94E 62%,#8E2A22 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero__date{color:#EFE3C8}
+.hero__date span{color:#D4A94E}
+.rule{color:#D4A94E}
+.rule i{border-radius:50%;transform:none;width:5px;height:5px;border-width:1px}
+.hero__media{background:#0A1712;border:1px solid rgba(212,169,78,.55);border-radius:150px 150px 8px 8px;padding:10px;box-shadow:0 0 0 1px rgba(163,35,47,.3),0 50px 90px -50px #000,0 0 70px -30px rgba(212,169,78,.35)}
+.hero__media img{border-radius:144px 144px 4px 4px;filter:saturate(1.08)}
+.hero__media figcaption{color:#C9AE74;font-family:var(--ui)}
+
+/* ---------- letter ---------- */
+.letter{background:linear-gradient(170deg,#0A1712 0%,#060E0B 72%);color:#E4D8BE}
+.letter::before{background:radial-gradient(70% 50% at 85% 8%,rgba(163,35,47,.22),transparent 60%)}
+.letter .eyebrow{color:#EFCB7E}
+.letter .eyebrow::before{background:#EFCB7E}
+.letter h2{color:#FBF3DF;font-family:var(--display);line-height:1.5}
+.letter p{color:#CFC3A6}
+.letter__sign{color:#EFCB7E!important;font-family:var(--display)}
+.letter__photo{transform:none}
+.letter__photo img{border:1px solid rgba(212,169,78,.6);border-radius:110px 110px 6px 6px;box-shadow:0 0 0 1px rgba(163,35,47,.25),0 40px 70px -40px #000}
+.letter__photo figcaption{color:#C9AE74;font-family:var(--ui)}
+
+/* ---------- moments ---------- */
+.moments{background:var(--cream)}
+.timeline{border-top:1px solid rgba(212,169,78,.35)}
+.timeline li{border-bottom:1px solid rgba(212,169,78,.18)}
+.timeline__n{color:#D4A94E;opacity:1;font-family:var(--display)}
+.timeline__t{color:#F2E8D2;font-family:var(--display);line-height:1.5}
+.timeline__d{color:var(--muted)}
+.timeline__ic{color:#D4A94E}
+
+/* ---------- gallery ---------- */
+.gallery{background:linear-gradient(180deg,#0A1712 0%,#050B09 100%);color:#E4D8BE}
+.gallery .eyebrow{color:#EFCB7E}
+.gallery .eyebrow::before{background:#EFCB7E}
+.gallery .h2{color:#FBF3DF;font-family:var(--display)}
+.gal__i{background:#06100D;border-radius:4px;box-shadow:0 30px 60px -40px #000,0 0 0 1px rgba(163,35,47,.2)}
+.gal__i img{filter:saturate(1.12) contrast(1.04)}
+.gal__i::after{border:1px solid rgba(212,169,78,.4)}
+.gal__i:hover::after{border-color:rgba(255,246,220,.9)}
+.gal__hint{color:rgba(239,203,126,.6);letter-spacing:.08em}
+
+/* ---------- details ---------- */
+.details{background:var(--cream)}
+.card{background:#0F1E19;border:1px solid rgba(212,169,78,.4);border-radius:6px}
+.card::before{border-color:rgba(212,169,78,.18);border-radius:3px}
+.card__t{color:#F2E8D2;font-family:var(--display);line-height:1.5}
+.card__d{color:var(--muted)}
+.link-arrow{color:#EFCB7E;border-bottom-color:rgba(239,203,126,.35)}
+.details__photo img{border:1px solid rgba(212,169,78,.5);border-radius:110px 110px 6px 6px;box-shadow:0 0 0 1px rgba(163,35,47,.22),0 40px 70px -46px #000}
+.details__photo figcaption{color:#C9AE74;font-family:var(--ui)}
+
+/* ---------- wishes ---------- */
+.wishes{background:radial-gradient(80% 50% at 50% 0%,rgba(212,169,78,.16),transparent 60%),var(--cream-2);border-top:1px solid rgba(212,169,78,.35)}
+.wishes__head .lede{color:#C4B99E}
+.wform{background:#0F1E19;border:1px solid rgba(212,169,78,.4);border-radius:6px;box-shadow:0 30px 60px -50px #000}
+.field input,.field textarea{color:#F2E8D2;border-bottom-color:rgba(212,169,78,.3)}
+.field input::placeholder,.field textarea::placeholder{color:#7E8C82}
+.field input:focus,.field textarea:focus{border-bottom-color:#EFCB7E}
+.wishes__bar{border-bottom-color:rgba(212,169,78,.24)}
+.wishes__count{color:#F2E8D2;font-family:var(--display)}
+.wishes__sort{color:#8E9C90}
+.wish{background:#0F1E19;border:1px solid rgba(212,169,78,.3);border-radius:6px}
+.wish::before{color:rgba(212,169,78,.4);font-family:var(--display)}
+.wish__t{color:#E9DFC7}
+.wish__by{color:#EFCB7E;font-family:var(--display)}
+.wish__when{color:#8E9C90}
+
+/* ---------- buttons ---------- */
+.btn{border-radius:3px;letter-spacing:.06em}
+.btn--gold{background:#D4A94E;color:#08130F;border-color:#D4A94E;box-shadow:0 16px 34px -20px rgba(212,169,78,.9)}
+.btn--gold:hover{background:#EFCB7E;border-color:#EFCB7E}
+.btn--ghost{border-color:rgba(239,203,126,.45);color:#EFCB7E}
+.btn--ghost:hover{background:rgba(239,203,126,.1)}
+
+/* ---------- closing ---------- */
+.closing{background:linear-gradient(180deg,#0A1712 0%,#030807 100%);color:#E4D8BE}
+.closing .eyebrow{color:#EFCB7E}
+.closing .eyebrow::before{background:#EFCB7E}
+.closing__t,.closing__t span{font-family:var(--display);line-height:1.45}
+.closing__d{color:#CBBFA1}
+.closing__foot{border-top-color:rgba(239,203,126,.22);color:rgba(228,216,190,.6)}
+.closing__back{color:rgba(228,216,190,.85)}
+.top-pill{background:rgba(6,14,11,.85);color:#FBF3DF;border-color:rgba(212,169,78,.45);border-radius:3px}
+.lb{background:rgba(2,6,5,.96)}
+.lb__fig figcaption{color:#EFCB7E}
+.lb__close,.lb__nav{border-color:rgba(212,169,78,.45);border-radius:3px;color:#FBF3DF}
+
+/* ---------- fit the display face inside the hero / closing ---------- */
+.hero__title{font-size:clamp(2.05rem,7.8vw,4.7rem);line-height:1.18;overflow-wrap:break-word}
+.closing__t{font-size:clamp(1.9rem,7vw,3.6rem)}
+
+/* عنوان أطول جوه الظرف */
+.env__title{font-size:clamp(1rem,3.5vw,1.34rem);line-height:1.5}
+.env__names{font-size:.94rem}

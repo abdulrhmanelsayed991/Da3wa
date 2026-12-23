@@ -1,0 +1,140 @@
+/* ============================================================
+   نسخة ٠١ · ليل الشمال — كحلي ليلي، فضة، وثلج
+   ============================================================ */
+:root{
+  --cream:#F2F5FA;--cream-2:#E6EDF7;--cream-3:#FBFDFF;
+  --pine:#0A1428;--pine-2:#0E1B33;--pine-3:#152743;
+  --gold:#9FB3CE;--gold-2:#CFE0F2;--gold-3:#6E86A6;
+  --ink:#111C2E;--muted:#5A6B82;--wine:#2F4E7A;--berry:#3B6EA5;
+  --display:'Reem Kufi',serif;--ui:'Almarai',sans-serif;--serif:var(--display);
+}
+body{background:var(--cream);color:var(--ink);font-family:var(--ui)}
+img{background:#DCE5F1}
+
+/* ---------- gate ---------- */
+.gate{background:#060D1B}
+.gate__bg{background-image:url("../../assets/img/variants/v1-hero.webp");opacity:.86;filter:saturate(.82) brightness(.92)}
+.gate::after{background:
+  radial-gradient(58% 46% at 50% 38%,rgba(159,179,206,.20),transparent 58%),
+  radial-gradient(80% 66% at 50% 45%,rgba(6,13,27,.16),rgba(6,13,27,.66) 62%,rgba(3,8,18,.92)),
+  linear-gradient(180deg,rgba(3,8,18,.55),rgba(3,8,18,.08) 45%,rgba(3,8,18,.62))}
+.gate__eyebrow{color:#CFE0F2;letter-spacing:.18em;font-size:.7rem}
+.gate__hint{color:#C6D6EA}
+.gate__pulse{background:#CFE0F2;animation-name:pulse}
+.gate__foot{color:rgba(198,214,234,.55);letter-spacing:.06em}
+.env__body{
+  border-radius:2px;
+  background:linear-gradient(165deg,#16294A 0%,#0E1B33 55%,#0A1428 100%);
+  box-shadow:0 0 0 1px rgba(159,179,206,.5),0 50px 90px -50px #000,0 0 70px -16px rgba(140,180,235,.35)}
+.env__body::before{border-color:rgba(159,179,206,.32);border-radius:0}
+.env__kicker{color:#9FB3CE;letter-spacing:.2em;font-size:.62rem}
+.env__title{color:#EAF2FB}
+.env__names{color:#B7CADF}
+.env__date{color:#9FB3CE}
+.env__date::before{background:rgba(159,179,206,.8)}
+.env__flap{background:linear-gradient(180deg,#1E3559,#16294A 62%,#0F1D36)}
+.env__flap::after{background:linear-gradient(180deg,rgba(214,232,255,.14),transparent 60%)}
+.env__seal{background:radial-gradient(circle at 34% 28%,#F1F7FF,#BFD2E7 45%,#7F97B8);color:#0A1428;box-shadow:0 10px 22px -12px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.4) inset}
+.env__seal::before{border-color:rgba(10,20,40,.4)}
+.env__glow{background:radial-gradient(circle,rgba(180,210,245,.30),transparent 62%)}
+.gate.is-opening .env__body{box-shadow:0 0 0 1px rgba(210,232,255,.65),0 0 130px 46px rgba(150,190,235,.32)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  radial-gradient(92% 62% at 50% -8%,rgba(159,179,206,.30),transparent 62%),
+  radial-gradient(38% 26% at 10% 6%,rgba(255,255,255,.7),transparent 60%),
+  var(--cream)}
+.hero__glow{background:radial-gradient(circle,rgba(159,179,206,.30),transparent 62%)}
+.hero__eyebrow,.eyebrow,.hero__place,.timeline__when,.field>span,.scroll-cue,.sec-head__side{color:#5A6B82}
+.hero__host{color:#1B2A40}
+.hero__host b{color:#2F4E7A}
+.hero__title,.hero__title span{font-family:var(--display);font-weight:700;letter-spacing:-.01em}
+.foil{background-image:linear-gradient(100deg,#41597A 0%,#7E97B6 26%,#AFC4DA 44%,#6D87A8 62%,#41597A 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero__date span{color:#6E86A6}
+.hero__date{color:#1B2A40}
+.rule{color:#9FB3CE}
+.rule i{border-radius:50%;transform:none;width:5px;height:5px}
+.hero__media{background:#FFFFFF;border:1px solid rgba(159,179,206,.7);border-radius:2px;padding:8px;box-shadow:0 50px 90px -60px rgba(10,20,40,.8)}
+.hero__media figcaption{color:#5A6B82}
+
+/* ---------- letter ---------- */
+.letter{background:linear-gradient(170deg,#152743 0%,#0A1428 72%);color:#D8E4F1}
+.letter::before{background:radial-gradient(70% 50% at 85% 8%,rgba(159,179,206,.22),transparent 60%)}
+.letter .eyebrow{color:#CFE0F2}
+.letter .eyebrow::before{background:#CFE0F2}
+.letter h2{color:#F2F7FD}
+.letter p{color:#C3D3E6}
+.letter__sign{color:#CFE0F2!important}
+.letter__photo{transform:rotate(0deg)}
+.letter__photo img{border:1px solid rgba(159,179,206,.55);border-radius:2px;box-shadow:0 40px 70px -40px #000}
+.letter__photo figcaption{color:#9FB3CE}
+
+/* ---------- moments ---------- */
+.moments{background:var(--cream)}
+.timeline{border-top:1px solid rgba(17,28,46,.14)}
+.timeline li{border-bottom:1px solid rgba(17,28,46,.14)}
+.timeline__n{color:#9FB3CE;opacity:1;font-family:var(--ui);font-weight:500}
+.timeline__t{color:#0F1D33}
+.timeline__d{color:var(--muted)}
+.timeline__ic{color:#7E97B5}
+
+/* ---------- gallery ---------- */
+.gallery{background:linear-gradient(180deg,#0E1B33 0%,#0A1428 100%);color:#D8E4F1}
+.gallery .eyebrow{color:#CFE0F2}
+.gallery .eyebrow::before{background:#CFE0F2}
+.gallery .h2{color:#F2F7FD}
+.gal__i{background:#060D1B;box-shadow:0 30px 60px -40px #000}
+.gal__i img{filter:saturate(.9) contrast(1.02)}
+.gal__i::after{border:1px solid rgba(159,179,206,.32)}
+.gal__i:hover::after{border-color:rgba(214,232,255,.8)}
+.gal__hint{color:rgba(207,224,242,.6)}
+
+/* ---------- details ---------- */
+.details{background:var(--cream)}
+.card{background:#FFFFFF;border:1px solid rgba(159,179,206,.6);border-radius:2px}
+.card::before{border-color:rgba(159,179,206,.28);border-radius:0}
+.card__t{color:#0F1D33}
+.card__d{color:var(--muted)}
+.link-arrow{color:#2F4E7A;border-bottom-color:rgba(47,78,122,.3)}
+.details__photo img{border:1px solid rgba(159,179,206,.6);border-radius:2px;box-shadow:0 40px 70px -46px rgba(10,20,40,.6)}
+.details__photo figcaption{color:#5A6B82}
+
+/* ---------- wishes ---------- */
+.wishes{background:radial-gradient(80% 50% at 50% 0%,rgba(159,179,206,.24),transparent 60%),var(--cream-2);border-top:1px solid rgba(159,179,206,.5)}
+.wishes__head .lede{color:#42566F}
+.wform{background:#FFFFFF;border:1px solid rgba(159,179,206,.6);border-radius:2px;box-shadow:0 30px 60px -50px rgba(10,20,40,.6)}
+.field input,.field textarea{color:#111C2E;border-bottom-color:rgba(17,28,46,.2)}
+.field input:focus,.field textarea:focus{border-bottom-color:#6E86A6}
+.wishes__bar{border-bottom-color:rgba(17,28,46,.14)}
+.wishes__count{color:#1B2A40}
+.wish{background:#FFFFFF;border:1px solid rgba(159,179,206,.45);border-radius:2px}
+.wish::before{color:rgba(159,179,206,.45)}
+.wish__t{color:#1B2A40}
+.wish__by{color:#2F4E7A}
+.wish__when{color:#7E90A6}
+
+/* ---------- buttons ---------- */
+.btn{border-radius:2px;letter-spacing:.02em}
+.btn--gold{background:#152743;color:#EAF2FB;border-color:#152743}
+.btn--gold:hover{background:#0A1428;border-color:#0A1428}
+.btn--ghost{border-color:rgba(47,78,122,.4);color:#2F4E7A}
+
+/* ---------- closing ---------- */
+.closing{background:linear-gradient(180deg,#0E1B33 0%,#050B16 100%);color:#D8E4F1}
+.closing .eyebrow{color:#CFE0F2}
+.closing .eyebrow::before{background:#CFE0F2}
+.closing__d{color:#AFC4DC}
+.closing__foot{border-top-color:rgba(207,224,242,.18);color:rgba(216,228,241,.6)}
+.closing__back{color:rgba(216,228,241,.8)}
+.top-pill{background:rgba(6,13,27,.78);color:#EAF2FB;border-color:rgba(159,179,206,.4);border-radius:2px}
+.lb{background:rgba(4,9,19,.95)}
+.lb__fig figcaption{color:#CFE0F2}
+.lb__close,.lb__nav{border-color:rgba(159,179,206,.4);border-radius:2px;color:#EAF2FB}
+
+/* ---------- fit the display face inside the hero / closing ---------- */
+.hero__title{font-size:clamp(2.05rem,7.8vw,5.2rem);line-height:1.18;overflow-wrap:break-word}
+.closing__t{font-size:clamp(1.9rem,7vw,3.6rem)}
+
+/* عنوان أطول جوه الظرف */
+.env__title{font-size:clamp(1rem,3.5vw,1.34rem);line-height:1.5}
+.env__names{font-size:.94rem}

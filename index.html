@@ -3,191 +3,448 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f7f2e9">
-<title>دعوة · الموقع تحت التعديل</title>
-<meta name="description" content="الموقع تحت التعديل حاليًا.">
-<meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
-<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
-<link rel="shortcut icon" href="/favicon.ico?v=2">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<style>
-  :root{
-    --paper:#f7f2e9;
-    --paper-2:#efe7d8;
-    --cream:#f4e8d3;
-    --wine:#3d1a1f;
-    --wine-2:#4a1f24;
-    --wine-3:#2f1317;
-    --gold:#a97c37;
-    --gold-soft:#e3c78b;
-    --muted:#7c7162;
-    --display:"Amiri", "Times New Roman", serif;
-    --ui:"Tajawal", system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  *,*::before,*::after{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0;
-    min-height:100svh;
-    font-family:var(--ui);
-    color:var(--wine);
-    background:
-      radial-gradient(120% 70% at 50% -15%, #fffdf7 0%, rgba(255,253,247,0) 62%),
-      radial-gradient(90% 60% at 50% 120%, rgba(169,124,55,.10) 0%, rgba(169,124,55,0) 70%),
-      var(--paper);
-    -webkit-font-smoothing:antialiased;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:clamp(18px,5vw,48px);
-    overflow-x:hidden;
-  }
-  /* خيط كتان خفيف في الخلفية */
-  body::before{
-    content:"";
-    position:fixed;
-    inset:0;
-    pointer-events:none;
-    background-image:
-      repeating-linear-gradient(45deg, rgba(61,26,31,.028) 0 1px, transparent 1px 4px),
-      repeating-linear-gradient(-45deg, rgba(61,26,31,.022) 0 1px, transparent 1px 5px);
-    opacity:.9;
-  }
+<title>DA3WA · دعوة — لكل لحظة حكاية تستحق أن تُروى.</title>
+<meta name="description" content="استوديو دعوات وكروت معايدة. بنصمّم، بنخصّص، وبنوصّل الدعوة لضيوفك في لينك واحد.">
+<meta name="theme-color" content="#172A35">
+<link rel="canonical" href="https://www.congratulations.site/">
+<link rel="alternate" hreflang="ar" href="https://www.congratulations.site/">
+<link rel="alternate" hreflang="en" href="https://www.congratulations.site/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.congratulations.site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DA3WA · دعوة">
+<meta property="og:title" content="DA3WA · دعوة — لكل لحظة حكاية تستحق أن تُروى.">
+<meta property="og:description" content="استوديو دعوات وكروت معايدة. بنصمّم، بنخصّص، وبنوصّل الدعوة لضيوفك في لينك واحد.">
+<meta property="og:url" content="https://www.congratulations.site/">
+<meta property="og:image" content="https://www.congratulations.site/assets/da3wa/img/og-da3wa.jpg">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
 
-  .stage{width:100%;max-width:540px;position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:clamp(20px,4vw,30px)}
+<link rel="icon" href="/assets/da3wa/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/da3wa/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/da3wa/img/favicon-192.png">
+<link rel="stylesheet" href="/assets/da3wa/css/site.css">
 
-  .card{
-    position:relative;
-    width:100%;
-    padding:clamp(34px,7vw,60px) clamp(24px,6vw,54px) clamp(30px,6vw,52px);
-    border-radius:26px;
-    text-align:center;
-    color:var(--cream);
-    background:
-      radial-gradient(120% 80% at 50% 0%, rgba(227,199,139,.13) 0%, rgba(227,199,139,0) 58%),
-      linear-gradient(165deg, var(--wine-2) 0%, var(--wine) 52%, var(--wine-3) 100%);
-    border:1px solid rgba(227,199,139,.42);
-    box-shadow:
-      0 1px 0 rgba(255,255,255,.30) inset,
-      0 24px 60px -34px rgba(47,19,23,.85),
-      0 2px 8px rgba(47,19,23,.10);
-    animation:rise .9s cubic-bezier(.2,.7,.2,1) both;
-  }
-  /* خط ذهبي داخلي */
-  .card::before{
-    content:"";
-    position:absolute;
-    inset:9px;
-    border-radius:19px;
-    border:1px solid rgba(227,199,139,.20);
-    pointer-events:none;
-  }
-  .monogram{
-    width:60px;height:60px;
-    margin:0 auto clamp(16px,3.4vw,22px);
-    display:grid;place-items:center;
-    border-radius:50%;
-    border:1px solid rgba(227,199,139,.55);
-    box-shadow:0 0 0 6px rgba(227,199,139,.07), 0 0 26px -8px rgba(227,199,139,.55);
-    font-family:var(--display);
-    font-size:2rem;
-    line-height:1;
-    color:var(--gold-soft);
-    padding-bottom:6px;
-  }
-
-  .eyebrow{
-    margin:0 0 clamp(10px,2.4vw,14px);
-    font-family:var(--display);
-    font-size:clamp(1rem,2.7vw,1.18rem);
-    color:var(--gold-soft);
-    opacity:.92;
-  }
-
-  h1{
-    margin:0;
-    font-family:var(--display);
-    font-weight:700;
-    font-size:clamp(1.95rem,7.6vw,3.05rem);
-    line-height:1.32;
-    color:#f8efe0;
-    text-shadow:0 1px 0 rgba(0,0,0,.18);
-    overflow:visible;
-  }
-
-  .rule{
-    display:flex;align-items:center;justify-content:center;gap:12px;
-    margin:clamp(18px,3.6vw,24px) auto clamp(16px,3.4vw,22px);
-    max-width:230px;
-  }
-  .rule span{
-    height:1px;flex:1;
-    background:linear-gradient(90deg, rgba(227,199,139,0), rgba(227,199,139,.75));
-  }
-  .rule span:last-child{background:linear-gradient(90deg, rgba(227,199,139,.75), rgba(227,199,139,0))}
-  .rule i{
-    width:7px;height:7px;
-    transform:rotate(45deg);
-    border:1px solid rgba(227,199,139,.85);
-    background:rgba(227,199,139,.18);
-    box-shadow:0 0 12px rgba(227,199,139,.45);
-  }
-
-  .lede{
-    margin:0 auto;
-    max-width:34ch;
-    font-family:var(--ui);
-    font-weight:300;
-    font-size:clamp(.98rem,3.1vw,1.1rem);
-    line-height:2;
-    color:#e6d5bd;
-  }
-  .lede strong{font-weight:500;color:#f0dfc6}
-
-  .foot{
-    text-align:center;
-    color:var(--muted);
-    font-size:.78rem;
-    line-height:1.9;
-  }
-  .foot .name{
-    display:block;
-    font-family:var(--display);
-    font-size:1rem;
-    color:var(--wine);
-    opacity:.8;
-    margin-bottom:2px;
-  }
-
-  @keyframes rise{
-    from{opacity:0;transform:translateY(14px)}
-    to{opacity:1;transform:none}
-  }
-
-  @media (prefers-reduced-motion: reduce){
-    .card{animation:none}
-  }
-</style>
 </head>
 <body>
-<main class="stage">
-  <section class="card" role="status">
-    <div class="monogram" aria-hidden="true">د</div>
-    <p class="eyebrow">دعوة</p>
-    <h1>الموقع تحت التعديل</h1>
-    <div class="rule" aria-hidden="true"><span></span><i></i><span></span></div>
-    <p class="lede">بنعمل تعديلات على الموقع حاليًا.<br>شكرًا لتفهّمك.</p>
-  </section>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand " href="/" aria-label="DA3WA"><span class="brand-en">DA3WA</span><span class="brand-ar">دعوة</span></a>
+    <nav class="nav" aria-label="القائمة">
+      <a href="/" aria-current="page">الرئيسية</a>
+      <a href="/occasions/">المناسبات</a>
+      <a href="/templates/">الدعوات</a>
+      <a href="/greeting-cards/">كروت المعايدة</a>
+      <a href="/how-it-works/">إزاي بنشتغل</a>
+      <a href="/about/">عننا</a>
+    </nav>
+    <div class="head-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <span class="is-on">AR</span>
+        <a href="/en/" hreflang="en" rel="alternate">EN</a>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="/account/">دخول</a>
+      <a class="btn btn--gold btn--sm btn--nav" href="/templates/">اعمل دعوتك</a>
+      <button class="burger" type="button" aria-label="القائمة"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" role="dialog" aria-modal="true">
+  <div class="drawer-top">
+    <a class="brand " href="/" aria-label="DA3WA"><span class="brand-en">DA3WA</span><span class="brand-ar">دعوة</span></a>
+    <button class="burger" type="button" data-close aria-label="إغلاق"><span></span></button>
+  </div>
+  <nav>
+    <a href="/">الرئيسية</a>
+    <a href="/occasions/">المناسبات</a>
+    <a href="/templates/">الدعوات</a>
+    <a href="/greeting-cards/">كروت المعايدة</a>
+    <a href="/how-it-works/">إزاي بنشتغل</a>
+    <a href="/about/">عننا</a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn btn--gold btn--block" href="/templates/">اعمل دعوتك</a>
+    <a class="btn btn--ghost btn--block" href="/account/">دخول</a>
+    <a class="btn btn--ghost btn--block" href="/en/" hreflang="en">English</a>
+  </div>
+</div>
+<main id="main">
 
-  <footer class="foot">
-    <span class="name">دعوة</span>
-    إهداء عبد الرحمن العطار
-  </footer>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow" data-reveal>استوديو دعوات ومناسبات</span>
+      <h1 class="h1" data-reveal style="--d:40ms">خلّي لكل مناسبة دعوة تليق بيها.</h1>
+      <p class="lede" data-reveal style="--d:80ms">دعوات وكروت معايدة بتصميم مدروس، تتخصّص على مناسبتك، وتوصل لضيوفك في ثانية على واتساب.</p>
+      <div class="hero-cta" data-reveal style="--d:120ms">
+        <a class="btn btn--gold" href="/templates/">استكشف القوالب <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="/how-it-works/">إزاي بنشتغل</a>
+      </div>
+      <div class="hero-meta" data-reveal style="--d:160ms">
+        <span><i></i>37 تصميم جاهز</span>
+        <span><i></i>معاينة لايف قبل الطلب</span>
+        <span><i></i>تخصيص على مقاس مناسبتك</span>
+      </div>
+    </div>
+    <div class="hero-art" data-reveal style="--d:100ms">
+      <div class="frame" aria-hidden="true"></div>
+      <div class="hero-card hero-card--a"><img src="/assets/da3wa/img/t-25.jpg" alt="" width="760" height="950"></div>
+      <div class="hero-card hero-card--b"><img src="/assets/da3wa/img/x-northern-night.jpg" alt="" width="760" height="950"></div>
+      <div class="hero-card hero-card--c"><img src="/assets/da3wa/img/t-9.jpg" alt="" width="760" height="950"></div>
+      <a class="hero-tag" href="/collections/christmas/">
+        <b>مجموعة الكريسمس</b>٧ تصاميم · جاهزة الآن
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="occasions">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-head__t">
+        <span class="eyebrow">المناسبات</span>
+        <h2 class="h2">لكل مناسبة، اختيارها.</h2>
+        <p class="lede">ابدأ من المناسبة اللي في دماغك، وشوف كل التصاميم اللي تناسبها.</p>
+      </div>
+      <a class="link-arrow" href="/occasions/">شوف الكل <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="occ-grid">
+      <a class="occ occ--wide" href="/occasions/weddings/">
+  <img src="/assets/da3wa/img/cov-weddings.jpg" alt="الزفاف" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count">30 تصميم</span>
+  <div class="occ-body">
+    <h3>الزفاف</h3>
+    <p>دعوة الفرح، الحنة، عقد القران.</p>
+  </div>
+</a>
+      <a class="occ occ--wide" href="/occasions/christmas/">
+  <img src="/assets/da3wa/img/cov-christmas.jpg" alt="الكريسمس" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count">7 تصميم</span>
+  <div class="occ-body">
+    <h3>الكريسمس</h3>
+    <p>عشاء، شموع، هدايا، وتهاني.</p>
+  </div>
+</a>
+      <a class="occ" href="/occasions/engagements/">
+  <img src="/assets/da3wa/img/cov-engagements.jpg" alt="الخطوبة" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count occ-count--soon">قريبًا</span>
+  <div class="occ-body">
+    <h3>الخطوبة</h3>
+    <p>لحظة السؤال، والقبول، والحلقة.</p>
+  </div>
+</a><a class="occ" href="/occasions/new-year/">
+  <img src="/assets/da3wa/img/cov-newyear.jpg" alt="رأس السنة" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count occ-count--soon">قريبًا</span>
+  <div class="occ-body">
+    <h3>رأس السنة</h3>
+    <p>ليلة واحدة، بداية سنة.</p>
+  </div>
+</a><a class="occ" href="/occasions/birthdays/">
+  <img src="/assets/da3wa/img/cov-birthday.jpg" alt="أعياد الميلاد" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count occ-count--soon">قريبًا</span>
+  <div class="occ-body">
+    <h3>أعياد الميلاد</h3>
+    <p>كيكة، شمع، وناس بتحبك.</p>
+  </div>
+</a><a class="occ" href="/occasions/graduation/">
+  <img src="/assets/da3wa/img/cov-graduation.jpg" alt="التخرج" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count occ-count--soon">قريبًا</span>
+  <div class="occ-body">
+    <h3>التخرج</h3>
+    <p>سنين تعب، ولحظة واحدة.</p>
+  </div>
+</a><a class="occ" href="/occasions/baby-shower/">
+  <img src="/assets/da3wa/img/cov-babyshower.jpg" alt="استقبال مولود" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count occ-count--soon">قريبًا</span>
+  <div class="occ-body">
+    <h3>استقبال مولود</h3>
+    <p>قبل ما نوصل، بنحتفل.</p>
+  </div>
+</a><a class="occ" href="/occasions/anniversaries/">
+  <img src="/assets/da3wa/img/cov-anniversary.jpg" alt="الذكريات" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count occ-count--soon">قريبًا</span>
+  <div class="occ-body">
+    <h3>الذكريات</h3>
+    <p>كل سنة وانتوا مع بعض.</p>
+  </div>
+</a><a class="occ" href="/occasions/special/">
+  <img src="/assets/da3wa/img/cov-special.jpg" alt="مناسبات خاصة" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count occ-count--soon">قريبًا</span>
+  <div class="occ-body">
+    <h3>مناسبات خاصة</h3>
+    <p>أي حاجة تستحق تجمع الناس.</p>
+  </div>
+</a><a class="occ" href="/occasions/greeting-cards/">
+  <img src="/assets/da3wa/img/cov-greetingcards.jpg" alt="كروت المعايدة" loading="lazy" decoding="async" width="900" height="1125">
+  <span class="occ-count occ-count--soon">قريبًا</span>
+  <div class="occ-body">
+    <h3>كروت المعايدة</h3>
+    <p>كلمة صغيرة توصل بدل رسالة طويلة.</p>
+  </div>
+</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-head__t">
+        <span class="eyebrow">مختارات</span>
+        <h2 class="h2">قوالب مختارة بعناية.</h2>
+        <p class="lede">كل تصميم بيتفتح بتفاعل صغير، وبعدها الأسماء والمواعيد وسجل تهاني الضيوف.</p>
+      </div>
+      <a class="link-arrow" href="/templates/">شوف الكل <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="tgrid tgrid--3">
+      <a class="tcard" href="/template/amany-5/" data-tpl
+   data-name="الأخضر والذهب" data-desc="أخضر غامق وذهبي، زخرفة محفورة، وزرار «فتح» بينفجر ورق." data-style="luxury"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="5">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/t-5.jpg" alt="الأخضر والذهب" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>الأخضر والذهب</h3>
+    <div class="tcard__meta">
+      <span>الزفاف</span><i></i><span>فاخر</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a><a class="tcard" href="/template/amany-7/" data-tpl
+   data-name="ليلة الفانوس" data-desc="سما ليل ونجوم وفانوس مطفّي؛ تلمسه يولّع والأسماء تطلع دهبي." data-style="festive"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="7">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/t-7.jpg" alt="ليلة الفانوس" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>ليلة الفانوس</h3>
+    <div class="tcard__meta">
+      <span>الزفاف</span><i></i><span>احتفالي</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a><a class="tcard" href="/template/amany-9/" data-tpl
+   data-name="خطاب الفرح" data-desc="ظرف مقفول بختم شمع، وخطاب بيطلع، وطوابع بريد على كل حاجة." data-style="classic"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="9">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/t-9.jpg" alt="خطاب الفرح" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>خطاب الفرح</h3>
+    <div class="tcard__meta">
+      <span>الزفاف</span><i></i><span>كلاسيكي</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a><a class="tcard" href="/template/amany-25/" data-tpl
+   data-name="كحلي كريمي" data-desc="كحلي غامق وكريمي، وحروف دهبية رفيعة." data-style="luxury"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="25">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/t-25.jpg" alt="كحلي كريمي" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>كحلي كريمي</h3>
+    <div class="tcard__meta">
+      <span>الزفاف</span><i></i><span>فاخر</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a><a class="tcard" href="/template/christmas-eve/" data-tpl
+   data-name="ليلة الميلاد" data-desc="قالب دعوة حفلة: ظرف مشمّع، برنامج الليلة، وألبوم صور." data-style="classic"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="100">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/x-christmas-eve.jpg" alt="ليلة الميلاد" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>ليلة الميلاد</h3>
+    <div class="tcard__meta">
+      <span>الكريسمس</span><i></i><span>كلاسيكي</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a><a class="tcard" href="/template/gift-box/" data-tpl
+   data-name="هدية · A gift for you" data-desc="صندوق هدية يتفتح، شجرة بصور الشهور الاثني عشر، أغنيتكما، ورسالة رأس السنة." data-style="festive"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="100">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/x-gift.jpg" alt="هدية · A gift for you" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>هدية · A gift for you</h3>
+    <div class="tcard__meta">
+      <span>الكريسمس</span><i></i><span>احتفالي</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a>
+    </div>
+  </div>
+</section>
+
+<section class="band band__grain section">
+  <div class="wrap" style="position:relative;z-index:1">
+    <div class="sec-head">
+      <div class="sec-head__t">
+        <span class="eyebrow">مجموعة الموسم</span>
+        <h2 class="h2">مجموعة الكريسمس.</h2>
+        <p class="lede">خمس كروت معايدة شخصية وصفحة هدية وقالب دعوة حفلة — كلهم بنفس البنية: ظرف مشمّع يتفتح، رسالة من القلب، صور وذكريات، وكلمة «كل سنة واحنا سوا». اللي بيتغيّر هو التصميم.</p>
+      </div>
+      <a class="btn btn--light btn--sm" href="/collections/christmas/">شوف الكل</a>
+    </div>
+    <div class="tgrid tgrid--4">
+      <a class="tcard" href="/template/christmas-eve/" data-tpl
+   data-name="ليلة الميلاد" data-desc="قالب دعوة حفلة: ظرف مشمّع، برنامج الليلة، وألبوم صور." data-style="classic"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="100">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/x-christmas-eve.jpg" alt="ليلة الميلاد" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>ليلة الميلاد</h3>
+    <div class="tcard__meta">
+      <span>الكريسمس</span><i></i><span>كلاسيكي</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a><a class="tcard" href="/template/gift-box/" data-tpl
+   data-name="هدية · A gift for you" data-desc="صندوق هدية يتفتح، شجرة بصور الشهور الاثني عشر، أغنيتكما، ورسالة رأس السنة." data-style="festive"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="100">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/x-gift.jpg" alt="هدية · A gift for you" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>هدية · A gift for you</h3>
+    <div class="tcard__meta">
+      <span>الكريسمس</span><i></i><span>احتفالي</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a><a class="tcard" href="/template/northern-night/" data-tpl
+   data-name="ليل الشمال" data-desc="كحلي ليلي وفضة — رسالة وصور من قلبك لقلبه." data-style="modern"
+   data-langs="ar" data-custom="request"
+   data-featured="1" data-order="100">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/x-northern-night.jpg" alt="ليل الشمال" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>ليل الشمال</h3>
+    <div class="tcard__meta">
+      <span>الكريسمس</span><i></i><span>عصري</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a><a class="tcard" href="/template/ink-and-gold/" data-tpl
+   data-name="حبر وذهب" data-desc="ورق عاجي وخط عربي ذهبي — كارت معايدة شخصي." data-style="luxury"
+   data-langs="ar" data-custom="request"
+   data-featured="0" data-order="100">
+  <div class="tcard__media">
+    <img src="/assets/da3wa/img/x-ink-and-gold.jpg" alt="حبر وذهب" loading="lazy" decoding="async" width="760" height="950">
+    
+    <span class="tcard__go"><svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+  </div>
+  <div class="tcard__body">
+    <h3>حبر وذهب</h3>
+    <div class="tcard__meta">
+      <span>الكريسمس</span><i></i><span>فاخر</span><i></i><span>عربي</span>
+    </div>
+  </div>
+</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-head__t">
+        <span class="eyebrow">إزاي بنشتغل</span>
+        <h2 class="h2">ثلاث خطوات، ودعوتك جاهزة.</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal><div class="step__n">01</div><h3>اختار المناسبة</h3><p>ابدأ من المناسبة، وشوف كل التصاميم اللي تناسبها — من الفرح للكريسمس لعيد الميلاد.</p></div><div class="step" data-reveal><div class="step__n">02</div><h3>اختار التصميم</h3><p>افتح القالب وشوفه لايف على الموبايل والديسكتوب، واقرأ تفاصيله قبل ما تقرر.</p></div><div class="step" data-reveal><div class="step__n">03</div><h3>خصّصه أو خلّينا نعملهولك</h3><p>عدّل بياناتك بنفسك لما التخصيص الذاتي يفتح، أو ابعتلنا التفاصيل ونجهزلك معاينة كاملة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--ivory-2);border-block:1px solid var(--line-soft)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-head__t">
+        <span class="eyebrow">ليه دعوة</span>
+        <h2 class="h2">شغل استوديو، مش قوالب جاهزة.</h2>
+      </div>
+    </div>
+    <div class="why">
+      <div class="why__i"><div class="why__g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z"/></svg></div><h3>تصاميم أصلية</h3><p>كل تصميم مرسوم ومكتوب من الأول، مش قالب متكرر.</p></div><div class="why__i"><div class="why__g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 6.5L9.5 17 4 11.5"/></svg></div><h3>معاينة حقيقية</h3><p>تشوف الدعوة شغالة قبل ما تطلب، على الموبايل والديسكتوب.</p></div><div class="why__i"><div class="why__g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 20l1-4.5L16.5 4a2.1 2.1 0 013 3L8 18.5 4 20Z"/></svg></div><h3>عربي من الأساس</h3><p>RTL مظبوط من أول سطر، مش ترجمة على قالب إنجليزي.</p></div><div class="why__i"><div class="why__g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M10 13.5a3.5 3.5 0 005 0l3-3a3.5 3.5 0 00-5-5l-1 1"/><path d="M14 10.5a3.5 3.5 0 00-5 0l-3 3a3.5 3.5 0 005 5l1-1"/></svg></div><h3>تخصيص كامل</h3><p>الأسماء، المواعيد، المكان، الصور، وسجل التهاني — كله على مناسبتك.</p></div><div class="why__i"><div class="why__g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></div><h3>مشاركة تليق</h3><p>لينك واحد، ومعاينة صح على واتساب قبل ما حد يفتح.</p></div><div class="why__i"><div class="why__g"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="24" cy="24" r="21" opacity=".45"/><path d="M24 11c3.9 3.4 3.9 9 0 12.4C20.1 20 20.1 14.4 24 11Z"/><path d="M24 37c-3.9-3.4-3.9-9 0-12.4 3.9 3.4 3.9 9 0 12.4Z"/><path d="M11 24c3.4-3.9 9-3.9 12.4 0-3.4 3.9-9 3.9-12.4 0Z"/><path d="M37 24c-3.4 3.9-9 3.9-12.4 0 3.4-3.9 9-3.9 12.4 0Z"/></svg></div><h3>تسليم في وقته</h3><p>بنشتغل على ميعاد، وبنبعت المعاينة قبل النشر.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap cta">
+    <span class="eyebrow">دعوة — استوديو دعوات ومناسبات.</span>
+    <h2 class="h1">لحظتك الجاية تبدأ من هنا.</h2>
+    <p class="lede" style="text-align:center">قول لنا المناسبة، وإحنا نوصلك للتصميم اللي يليق بيها.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+      <a class="btn btn--gold" href="/templates/">استكشف كل التصاميم <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--ghost" href="mailto:info@congratulations.site?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AF%D8%B9%D9%88%D8%A9">الإيميل</a>
+    </div>
+  </div>
+</section>
+
 </main>
-<script defer src="/_vercel/insights/script.js"></script>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand " href="/" aria-label="DA3WA"><span class="brand-en">DA3WA</span><span class="brand-ar">دعوة</span></a>
+        <p>استوديو دعوات وكروت معايدة. بنصمّم، بنخصّص، وبنوصّل الدعوة لضيوفك في لينك واحد.</p>
+        <p style="margin-top:10px;color:var(--gold-soft);font-family:var(--display-ar)">لكل لحظة حكاية تستحق أن تُروى.</p>
+      </div>
+      <div class="foot-col">
+        <h4>استكشف</h4>
+        <a href="/occasions/">المناسبات</a>
+        <a href="/occasions/weddings/">الزفاف</a><a href="/occasions/engagements/">الخطوبة</a><a href="/occasions/christmas/">الكريسمس</a><a href="/occasions/new-year/">رأس السنة</a><a href="/occasions/birthdays/">أعياد الميلاد</a>
+        <a href="/templates/">الدعوات</a>
+      </div>
+      <div class="foot-col">
+        <h4>المنصة</h4>
+        <a href="/how-it-works/">إزاي بنشتغل</a>
+        <a href="/about/">عننا</a>
+        <a href="/greeting-cards/">كروت المعايدة</a>
+        <a href="/account/">حسابي</a>
+      </div>
+      <div class="foot-col">
+        <h4>تواصل</h4>
+        <a href="mailto:info@congratulations.site">info@congratulations.site</a>
+        <h4 style="margin-top:18px">قانوني</h4>
+        <a href="/terms/">الشروط والأحكام</a>
+        <a href="/privacy/">الخصوصية</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 DA3WA · دعوة — كل الحقوق محفوظة.</span>
+      <span>دعوة — استوديو دعوات ومناسبات.</span>
+    </div>
+  </div>
+</footer>
+<div class="toast" aria-live="polite"><div class="toast__in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20 6.5L9.5 17 4 11.5"/></svg><span data-toast-msg></span></div></div>
+<script src="/assets/da3wa/js/site.js" defer></script>
 </body>
 </html>

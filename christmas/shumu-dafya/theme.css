@@ -1,0 +1,144 @@
+/* ============================================================
+   نسخة ٠٤ · شموع دافئة — طين، كريم، ونحاس
+   ============================================================ */
+:root{
+  --cream:#FBF3E7;--cream-2:#F4E7D5;--cream-3:#FEF9F1;
+  --pine:#7A3B24;--pine-2:#8C4A2E;--pine-3:#9E5836;
+  --gold:#C1743F;--gold-2:#E0A06A;--gold-3:#9C5527;
+  --ink:#2E2118;--muted:#7A6455;--wine:#8E3B2A;--berry:#A24A32;
+  --display:'Rakkas',serif;--ui:'Almarai',sans-serif;--serif:var(--display);
+}
+body{background:var(--cream);color:var(--ink);font-family:var(--ui)}
+img{background:#EADBC6}
+
+/* ---------- gate ---------- */
+.gate{background:#2A1A12}
+.gate__bg{background-image:url("../../assets/img/variants/v4-hero.webp");opacity:.82;filter:saturate(1.02) brightness(.95)}
+.gate::after{background:
+  radial-gradient(58% 46% at 50% 40%,rgba(224,160,106,.26),transparent 60%),
+  radial-gradient(78% 64% at 50% 45%,rgba(42,26,18,.14),rgba(42,26,18,.6) 62%,rgba(30,18,12,.9)),
+  linear-gradient(180deg,rgba(30,18,12,.5),rgba(30,18,12,.06) 45%,rgba(30,18,12,.6))}
+.gate__eyebrow{color:#F3D2AC;letter-spacing:.1em}
+.gate__hint{color:#EBD3B7}
+.gate__pulse{background:#E0A06A;box-shadow:0 0 0 0 rgba(224,160,106,.6)}
+.gate__foot{color:rgba(235,211,183,.6)}
+.env__body{
+  border-radius:18px;
+  background:linear-gradient(165deg,#FFFBF3 0%,#FBEFDD 55%,#F2E0C8 100%);
+  box-shadow:0 2px 0 rgba(255,255,255,.8) inset,0 0 0 1px rgba(193,116,63,.4),0 50px 90px -50px rgba(42,26,18,.85)}
+.env__body::before{border:1px solid rgba(193,116,63,.32);border-radius:12px;inset:11px}
+.env__kicker{color:#9C5527;letter-spacing:.04em}
+.env__title{color:#4A2A1B;font-family:var(--display);line-height:1.35}
+.env__names{color:#7A4A30}
+.env__date{color:#8C4A2E}
+.env__date::before{background:#C1743F;width:36px;border-radius:2px}
+.env__flap{background:linear-gradient(180deg,#FFFCF5 0%,#F9EEDC 62%,#EEDCC2 100%)}
+.env__flap::after{background:linear-gradient(180deg,rgba(193,116,63,.16),transparent 62%)}
+.env__seal{background:radial-gradient(circle at 34% 28%,#E0A06A,#C1743F 45%,#8E4E23);color:#FFF6EA;box-shadow:0 12px 24px -14px rgba(142,78,35,.9),0 0 0 1px rgba(255,240,220,.35) inset}
+.env__seal::before{border-color:rgba(255,246,234,.45)}
+.env__glow{background:radial-gradient(circle,rgba(224,160,106,.32),transparent 62%)}
+.gate.is-opening .env__body{box-shadow:0 0 0 1px rgba(224,160,106,.6),0 0 130px 46px rgba(224,160,106,.28)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  radial-gradient(92% 62% at 50% -8%,rgba(224,160,106,.30),transparent 62%),
+  var(--cream)}
+.hero__glow{background:radial-gradient(circle,rgba(193,116,63,.24),transparent 62%)}
+.hero__eyebrow,.eyebrow,.hero__place,.timeline__when,.field>span,.scroll-cue,.sec-head__side{color:#9C5527}
+.hero__host{color:#4A2A1B}
+.hero__host b{color:#8E3B2A}
+.hero__title,.hero__title span{font-family:var(--display);font-weight:400;line-height:1.28;letter-spacing:.01em}
+.foil{background-image:linear-gradient(100deg,#8E4E23 0%,#C1743F 26%,#D08A55 44%,#A85E2D 62%,#8E4E23 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero__date{color:#4A2A1B}
+.hero__date span{color:#C1743F}
+.rule{color:#C1743F}
+.rule i{border-radius:50%;transform:none;width:6px;height:6px}
+.hero__media{background:#FFF9EF;border:1px solid rgba(193,116,63,.45);border-radius:24px;padding:14px;box-shadow:0 30px 70px -40px rgba(74,42,27,.6)}
+.hero__media img{border-radius:16px}
+.hero__media figcaption{color:#8C4A2E}
+
+/* ---------- letter ---------- */
+.letter{background:linear-gradient(170deg,#9E5836 0%,#7A3B24 72%);color:#FBEFDD}
+.letter::before{background:radial-gradient(70% 50% at 85% 8%,rgba(224,160,106,.28),transparent 60%)}
+.letter .eyebrow{color:#F7D6B0}
+.letter .eyebrow::before{background:#F7D6B0}
+.letter h2{color:#FFF6EA;font-family:var(--display);line-height:1.35}
+.letter p{color:#F2DEC6}
+.letter__sign{color:#F7D6B0!important;font-family:var(--display)}
+.letter__photo{transform:rotate(-2deg)}
+.letter__photo img{border:8px solid #FBF3E7;border-radius:20px;box-shadow:0 30px 60px -34px rgba(30,18,12,.8)}
+.letter__photo figcaption{color:#EFD6B8}
+
+/* ---------- moments ---------- */
+.moments{background:var(--cream)}
+.timeline{border-top:1px solid rgba(122,59,36,.16)}
+.timeline li{border-bottom:1px solid rgba(122,59,36,.14)}
+.timeline__n{color:#C1743F;opacity:1;font-family:var(--display);font-size:clamp(1.3rem,2.6vw,1.6rem)}
+.timeline__t{color:#4A2A1B;font-family:var(--display);font-weight:400;font-size:clamp(1.3rem,3.2vw,1.7rem)}
+.timeline__d{color:var(--muted)}
+.timeline__ic{color:#C1743F}
+
+/* ---------- gallery ---------- */
+.gallery{background:linear-gradient(180deg,#8C4A2E 0%,#6B3320 100%);color:#FBEFDD}
+.gallery .eyebrow{color:#F7D6B0}
+.gallery .eyebrow::before{background:#F7D6B0}
+.gallery .h2{color:#FFF6EA;font-family:var(--display)}
+.gal{gap:clamp(10px,1.4vw,16px)}
+.gal__i{background:#FBF3E7;border-radius:20px;padding:7px;box-shadow:0 26px 50px -34px rgba(30,18,12,.8)}
+.gal__i img{border-radius:14px;filter:saturate(1.04) sepia(.04)}
+.gal__i::after{border:0}
+.gal__i:hover img{transform:scale(1.03)}
+.gal__hint{color:rgba(251,239,221,.7)}
+
+/* ---------- details ---------- */
+.details{background:var(--cream)}
+.card{background:#FFF9EF;border:1px solid rgba(193,116,63,.35);border-radius:20px}
+.card::before{display:none}
+.card__t{color:#4A2A1B;font-family:var(--display);font-weight:400;font-size:1.25rem}
+.card__d{color:var(--muted)}
+.link-arrow{color:#8E3B2A;border-bottom-color:rgba(142,59,42,.3)}
+.details__photo img{border:8px solid #FFF9EF;border-radius:20px;box-shadow:0 30px 60px -40px rgba(74,42,27,.6)}
+.details__photo figcaption{color:#8C4A2E}
+
+/* ---------- wishes ---------- */
+.wishes{background:radial-gradient(80% 50% at 50% 0%,rgba(224,160,106,.28),transparent 60%),var(--cream-2);border-top:1px solid rgba(193,116,63,.35)}
+.wishes__head .lede{color:#6B4A38}
+.wform{background:#FFF9EF;border:1px solid rgba(193,116,63,.35);border-radius:20px;box-shadow:0 30px 60px -50px rgba(74,42,27,.6)}
+.field input,.field textarea{color:#2E2118;border-bottom-color:rgba(122,59,36,.24)}
+.field input:focus,.field textarea:focus{border-bottom-color:#C1743F}
+.wishes__bar{border-bottom-color:rgba(122,59,36,.16)}
+.wishes__count{color:#4A2A1B;font-family:var(--display)}
+.wish{background:#FFF9EF;border:1px solid rgba(193,116,63,.3);border-radius:18px}
+.wish::before{color:rgba(193,116,63,.35);font-family:var(--display)}
+.wish__t{color:#3A2A20}
+.wish__by{color:#8E3B2A;font-family:var(--display)}
+.wish__when{color:#9C8570}
+
+/* ---------- buttons ---------- */
+.btn{border-radius:999px;padding-inline:1.5em;font-family:var(--ui)}
+.btn--gold{background:#C1743F;color:#FFF6EA;border-color:#C1743F;box-shadow:0 16px 30px -18px rgba(193,116,63,.9)}
+.btn--gold:hover{background:#8E4E23;border-color:#8E4E23}
+.btn--ghost{border-color:rgba(122,59,36,.3);color:#8C4A2E}
+.btn--ghost:hover{background:rgba(193,116,63,.08)}
+
+/* ---------- closing ---------- */
+.closing{background:linear-gradient(180deg,#7A3B24 0%,#4E2415 100%);color:#FBEFDD}
+.closing .eyebrow{color:#F7D6B0}
+.closing .eyebrow::before{background:#F7D6B0}
+.closing__t,.closing__t span{font-family:var(--display);line-height:1.3}
+.closing__d{color:#EFD6B8}
+.closing__foot{border-top-color:rgba(251,239,221,.2);color:rgba(251,239,221,.65)}
+.closing__back{color:rgba(251,239,221,.85)}
+.top-pill{background:rgba(251,243,231,.9);color:#4A2A1B;border-color:rgba(193,116,63,.35);border-radius:999px;backdrop-filter:blur(10px)}
+.lb{background:rgba(42,26,18,.95)}
+.lb__fig img{border-radius:16px}
+.lb__fig figcaption{color:#F7D6B0}
+.lb__close,.lb__nav{border-color:rgba(247,214,176,.4);color:#FFF6EA;background:rgba(255,255,255,.06)}
+
+/* ---------- fit the display face inside the hero / closing ---------- */
+.hero__title{font-size:clamp(2.05rem,7.8vw,5.2rem);line-height:1.18;overflow-wrap:break-word}
+.closing__t{font-size:clamp(1.9rem,7vw,3.6rem)}
+
+/* عنوان أطول جوه الظرف */
+.env__title{font-size:clamp(1rem,3.5vw,1.34rem);line-height:1.5}
+.env__names{font-size:.94rem}

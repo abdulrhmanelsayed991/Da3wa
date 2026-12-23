@@ -1,0 +1,30 @@
+/* دعوة — category pages + template cards */
+.cat-hero{padding-block:clamp(38px,7vw,78px) clamp(26px,4vw,46px)}
+.cat-hero .h1{margin-block:.6rem .8rem;font-size:clamp(2.4rem,6.4vw,4.6rem)}
+.cat-hero .lede{max-width:60ch}
+.cat-hero__meta{margin-top:1.1rem;color:var(--gold-3);letter-spacing:.02em}
+
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:clamp(16px,2.4vw,30px)}
+.tcard{
+  display:flex;flex-direction:column;background:var(--paper-3);
+  border:1px solid rgba(173,131,60,.28);border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow-1);
+  transition:transform .6s var(--ease),box-shadow .6s var(--ease),border-color .4s ease;
+}
+.tcard:hover{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:rgba(173,131,60,.6)}
+.tcard__media{position:relative;aspect-ratio:4/3;overflow:hidden;background:#E7DCC8}
+.tcard__media img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.tcard:hover .tcard__media img{transform:scale(1.05)}
+.tcard__body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.3rem}
+.tcard__tag{font-family:var(--latin);font-size:.72rem;letter-spacing:.18em;color:var(--gold-3)}
+.tcard__t{font-family:var(--display);font-weight:700;font-size:1.4rem;line-height:1.3}
+.tcard__d{font-size:.86rem;color:var(--muted);line-height:1.8;min-height:2.6em}
+.tcard__cta{margin-top:.6rem;display:inline-flex;align-items:center;gap:.4rem;font-size:.84rem;color:var(--wine);font-weight:500}
+.tcard__cta svg{width:13px;height:13px;transition:transform .4s var(--ease)}
+.tcard:hover .tcard__cta svg{transform:translate(2px,-2px)}
+
+.tcard--soon{cursor:default;background:repeating-linear-gradient(135deg,rgba(239,228,210,.5) 0 10px,rgba(252,248,240,.9) 10px 20px)}
+.tcard--soon:hover{transform:none;box-shadow:var(--shadow-1)}
+.tcard__media--soon{display:grid;place-items:center;background:linear-gradient(160deg,#F3EAD9,#E7DAC2);color:var(--gold)}
+.tcard__media--soon svg{width:96px;height:96px;opacity:.75}
+.tcard__media--soon span{position:absolute;bottom:12px;font-family:var(--display);font-size:.9rem;color:var(--gold-3);letter-spacing:.06em}
