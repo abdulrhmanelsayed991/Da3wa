@@ -2,62 +2,132 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#17242E">
-<title>الشباك ده عليه اسمك · كارت معايدة كريسمس — دعوة</title>
-<meta name="description" content="الدنيا برّه ساكتة والثلج بينزل على خفيف.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="الشباك ده عليه اسمك">
-<meta property="og:description" content="الدنيا برّه ساكتة والثلج بينزل على خفيف.">
-<meta property="og:image" content="https://www.congratulations.site/assets/img/x15-snow-window.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شتوي هادي · كارت كريسمس مقفول · دعوة</title>
+<meta name="description" content="كارت كريسمس مقفول بكلمة سر — افتحه تلاقي رسالة، مزيكا، خمس صور وذكريات، ورسالة سرية. شتوي هادي.">
+<meta name="theme-color" content="#101A22">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/christmas/_kit/kit.css">
-<style>
-body{--bg:#17242E;--ink:#EAF1F5;--accent:#9FC3D6;--soft:rgba(243,231,211,.62);--display:"Tajawal";--backdrop:url('/assets/img/x15-snow-window.jpg')}
-[data-open="wipe"] .cover__veil::after{content:"";position:absolute;inset:0;
-  background:radial-gradient(45% 30% at 50% 62%,rgba(255,255,255,.10),transparent 70%)}
+<link rel="stylesheet" href="/christmas/_kit/x15.css">
+<style>:root{--bg:#101A22;--ink:#EAF0F3;--accent:#9CB8C9;--paper:#FBF6EE;--paperink:#22303A;--soft:rgba(234,240,243,.68)}
+.gate{--hero:url('/assets/img/x15-snow-window.jpg')}
+.card__bow{color:#9CB8C9}
 </style>
 </head>
-<body data-open="wipe">
-<a class="back" href="/christmas/cards/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="15" height="15"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>الكروت</span></a>
+<body data-slug="snow-window" data-deco="snow" class="is-locked">
 
-<section class="cover" id="cover">
-  <img class="cover__img" src="/assets/img/x15-snow-window.jpg" alt="" width="1400" height="1750" fetchpriority="high">
-  <div class="cover__veil"></div>
-  <div class="cover__meta">
-    <span class="kicker">Quiet Window · شتوي هادي</span>
-    <h1 class="display">الشباك ده <em>عليه اسمك</em></h1>
-    <p>كارت معايدة شخصي — افتحه على مهلك</p>
-    <button class="openbtn" id="openBtn" aria-label="افتح الكارت">افتح</button>
+<section class="gate" id="gate">
+  <div class="gate__card">
+    <div class="gate__art"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
+<path d="M50 10v80M15 30l70 40M85 30L15 70"/>
+<path d="M50 26l-9-9M50 26l9-9M50 74l-9 9M50 74l9 9"/>
+<path d="M28 36l-12 3M28 36l3-12M72 64l12-3M72 64l-3 12"/>
+<path d="M72 36l12 3M72 36l-3-12M28 64l-12-3M28 64l3 12"/></svg></div>
+    <p class="kicker">كريسمس · شتوي هادي</p>
+    <h1>يا مريم</h1>
+    <p class="gate__sub">الكارت مقفول بكلمة سر. اكتبها تفتحه.</p>
+    <form id="gateForm" data-pw="1111" autocomplete="off">
+      <input id="pw" type="text" inputmode="numeric" placeholder="الباسورد" aria-label="كلمة السر" autocomplete="off" spellcheck="false">
+      <button class="btn btn--solid" type="submit">افتح الكارت</button>
+    </form>
+    <p class="gate__err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
+    <p class="gate__hint">باسورد التجربة: <b>1111</b></p>
   </div>
-  
 </section>
 
-<main class="letter" id="letter" hidden>
-  <div class="letter__inner">
-    <div class="letter__rule"></div>
-    <p class="letter__eyebrow">شتوي هادي</p>
-    <h2 class="letter__title display">الشباك ده <em>عليه اسمك</em></h2>
-    <p class="letter__body" id="typed" data-text="الدنيا برّه ساكتة والثلج بينزل على خفيف.
-وأنا قاعد جوه، بدفّي إيدي، وبفكر فيك.
-نفسي الشتا كلها تعدي وإحنا سوا."></p>
-    <div class="rest" id="rest">
-      <div class="photos"><img src="/assets/img/p-elderly-man.webp" alt="" loading="lazy" width="1100" height="1375"><img src="/assets/img/p-man.webp" alt="" loading="lazy" width="1100" height="1375"></div>
-      <p class="sign display">كل سنة وإحنا سوا</p>
-      <p class="from">من: <span>اسمك هنا</span> · إلى: <span>اللي بيحبك</span></p>
-      <div class="foot">
-        <button id="share">شارك الكارت</button>
-        <button id="again">افتحه تاني</button>
-        <a href="/christmas/cards/">باقي الكروت</a>
+<main id="invite" hidden>
+  <div class="wrap">
+
+    <section class="card reveal">
+      <svg class="card__bow" viewBox="0 0 160 90" aria-hidden="true">
+<path d="M80 44C62 16 22 14 22 34s38 26 58 10z" fill="currentColor"/>
+<path d="M80 44c18-28 58-30 58-10s-38 26-58 10z" fill="currentColor"/>
+<path d="M72 50 50 88l19-6 9-26z" fill="currentColor" opacity=".82"/>
+<path d="M88 50 110 88l-19-6-9-26z" fill="currentColor" opacity=".82"/>
+<ellipse cx="80" cy="45" rx="10" ry="9" fill="currentColor"/>
+<ellipse cx="80" cy="45" rx="4" ry="3.4" fill="rgba(0,0,0,.22)"/>
+</svg>
+      <p class="kicker">كريسمس · شتوي هادي</p>
+      <h1>يا مريم</h1>
+      <p class="card__names">كل سنة واحنا سوا</p>
+      <div class="card__body">
+        <p>الشباك عليه تلج، وجوّا في دفا.</p>
+        <p>بحب اللحظة اللي بتقعدي فيها جانبّي وانتِ ساكتة.</p>
+        <p>السنة دي عدّت بسرعة، بس كل يوم فيها كان أحلى بسببك.</p>
+        <p>كل سنة وانتي أجمل حاجة في الشتا.</p>
       </div>
-    </div>
+    </section>
+
+    <section class="music reveal">
+      <h2>مزيكا الكارت</h2>
+      <button class="vinyl" id="vinyl" type="button" aria-label="تشغيل المزيكا">
+        <span class="vinyl__label"><span>لـ مريم</span></span>
+      </button>
+      <p class="music__hint">دوس على الأسطوانة تشغّل أو توقف</p>
+      <audio id="audio" src="/assets/audio/x15-snow-window.mp3" loop preload="metadata"></audio>
+    </section>
+
+    <section class="album">
+      <h2 class="reveal">صور وذكريات</h2>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">الشباك</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-snow-window-1.jpg" alt="الشباك" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">كاكاو</figcaption>
+        <div class="memory__frame" style="--tilt:1.2deg">
+          <img src="/assets/img/x15p-snow-window-2.jpg" alt="كاكاو" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">بطانية</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-snow-window-3.jpg" alt="بطانية" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">خطوة في التلج</figcaption>
+        <div class="memory__frame" style="--tilt:1.2deg">
+          <img src="/assets/img/x15p-snow-window-4.jpg" alt="خطوة في التلج" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">نور بعيد</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-snow-window-5.jpg" alt="نور بعيد" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+    </section>
+
+    <section class="secret reveal">
+      <h2>رسالة سرية</h2>
+      <button class="gift" id="gift" type="button" aria-expanded="false">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+<rect x="30" y="76" width="140" height="106" rx="8" fill="currentColor" opacity=".9"/>
+<rect x="22" y="56" width="156" height="26" rx="6" fill="currentColor"/>
+<rect x="90" y="56" width="20" height="126" fill="#F6E9D2" opacity=".85"/>
+<rect x="30" y="116" width="140" height="14" fill="#F6E9D2" opacity=".35"/>
+<path d="M100 56C70 22 46 44 82 56c-36 10-16 26 18 4 34 22 54 6 18-4 36-12 12-34-18 0z" fill="#F6E9D2" opacity=".9"/>
+<circle cx="100" cy="56" r="8" fill="#F6E9D2"/></svg>
+        <span class="gift__hint">دوس تفتح</span>
+      </button>
+      <div class="letter" id="letter" hidden>
+        <span class="letter__seal">♥</span>
+          <p>«في أهدى ليلة، انتِ أعلى صوت في قلبي.»</p>
+          <p>بحبك في الهدوء اللي بينا أكتر من أي حاجة.</p>
+        <div class="letter__sign">بحبك 🤍</div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <a href="/christmas/">كل الكروت</a>
+      <a href="/christmas/snow-globe/">شوف كمان: مرح وخفيف</a>
+    </footer>
   </div>
 </main>
 
-<button class="sound has-audio" id="soundBtn" aria-label="الصوت" hidden></button>
-<script src="/christmas/_kit/kit.js"></script>
+<script src="/christmas/_kit/x15.js" defer></script>
 </body>
 </html>

@@ -2,65 +2,129 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#F7F1E7">
-<title>كورة الثلج دي بتاعك · كارت معايدة كريسمس — دعوة</title>
-<meta name="description" content="حرّكها كده… شوف الثلج بيرقص.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="كورة الثلج دي بتاعك">
-<meta property="og:description" content="حرّكها كده… شوف الثلج بيرقص.">
-<meta property="og:image" content="https://www.congratulations.site/assets/img/x15-snow-globe.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مرح وخفيف · كارت كريسمس مقفول · دعوة</title>
+<meta name="description" content="كارت كريسمس مقفول بكلمة سر — افتحه تلاقي رسالة، مزيكا، خمس صور وذكريات، ورسالة سرية. مرح وخفيف.">
+<meta name="theme-color" content="#0F1F1B">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/christmas/_kit/kit.css">
-<style>
-body{--bg:#F7F1E7;--ink:#2A2118;--accent:#D0574B;--soft:rgba(42,33,24,.72);--display:"Alexandria";--backdrop:url('/assets/img/x15-snow-globe.jpg')}
-[data-open="drag"] .cover__meta{background:rgba(255,255,255,.55);color:#2A2118;
-  border-radius:20px;padding:26px 22px;box-shadow:0 20px 50px rgba(0,0,0,.12)}
-[data-open="drag"] .cover__veil{background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,.75))}
-[data-open="drag"] .cover h1,[data-open="drag"] .cover p{color:#2A2118}
-[data-open="drag"] .kicker{background:rgba(255,255,255,.7);border-color:rgba(0,0,0,.12);color:#B4462F}
+<link rel="stylesheet" href="/christmas/_kit/x15.css">
+<style>:root{--bg:#0F1F1B;--ink:#EAF4EC;--accent:#8FC7A6;--paper:#FBFDF8;--paperink:#1F332B;--soft:rgba(234,244,236,.68)}
+.gate{--hero:url('/assets/img/x15-snow-globe.jpg')}
+.card__bow{color:#8FC7A6}
 </style>
 </head>
-<body data-open="drag">
-<a class="back" href="/christmas/cards/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="15" height="15"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>الكروت</span></a>
+<body data-slug="snow-globe" data-deco="snow" class="is-locked">
 
-<section class="cover" id="cover">
-  <img class="cover__img" src="/assets/img/x15-snow-globe.jpg" alt="" width="1400" height="1750" fetchpriority="high">
-  <div class="cover__veil"></div>
-  <div class="cover__meta">
-    <span class="kicker">Shake It · مرح وخفيف</span>
-    <h1 class="display">كورة الثلج دي <em>بتاعك</em></h1>
-    <p>كارت معايدة شخصي — افتحه على مهلك</p>
-    <button class="openbtn" id="openBtn" aria-label="افتح الكارت">افتح</button>
+<section class="gate" id="gate">
+  <div class="gate__card">
+    <div class="gate__art"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
+<path d="M50 12l9 24 25 2-19 17 6 25-21-13-21 13 6-25-19-17 25-2z"/></svg></div>
+    <p class="kicker">كريسمس · مرح وخفيف</p>
+    <h1>يا نور</h1>
+    <p class="gate__sub">الكارت مقفول بكلمة سر. اكتبها تفتحه.</p>
+    <form id="gateForm" data-pw="1111" autocomplete="off">
+      <input id="pw" type="text" inputmode="numeric" placeholder="الباسورد" aria-label="كلمة السر" autocomplete="off" spellcheck="false">
+      <button class="btn btn--solid" type="submit">افتح الكارت</button>
+    </form>
+    <p class="gate__err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
+    <p class="gate__hint">باسورد التجربة: <b>1111</b></p>
   </div>
-  
 </section>
 
-<main class="letter" id="letter" hidden>
-  <div class="letter__inner">
-    <div class="letter__rule"></div>
-    <p class="letter__eyebrow">مرح وخفيف</p>
-    <h2 class="letter__title display">كورة الثلج دي <em>بتاعك</em></h2>
-    <p class="letter__body" id="typed" data-text="حرّكها كده… شوف الثلج بيرقص.
-ده بالظبط اللي بيحصل فيا لما بتضحك.
-كل سنة وإنت أحلى حاجة في السنة."></p>
-    <div class="rest" id="rest">
-      <div class="photos"><img src="/assets/img/p-boy.webp" alt="" loading="lazy" width="1100" height="1375"><img src="/assets/img/p-couple-gift.webp" alt="" loading="lazy" width="1100" height="1375"></div>
-      <p class="sign display">كل سنة وإحنا سوا</p>
-      <p class="from">من: <span>اسمك هنا</span> · إلى: <span>اللي بيحبك</span></p>
-      <div class="foot">
-        <button id="share">شارك الكارت</button>
-        <button id="again">افتحه تاني</button>
-        <a href="/christmas/cards/">باقي الكروت</a>
+<main id="invite" hidden>
+  <div class="wrap">
+
+    <section class="card reveal">
+      <svg class="card__bow" viewBox="0 0 160 90" aria-hidden="true">
+<path d="M80 44C62 16 22 14 22 34s38 26 58 10z" fill="currentColor"/>
+<path d="M80 44c18-28 58-30 58-10s-38 26-58 10z" fill="currentColor"/>
+<path d="M72 50 50 88l19-6 9-26z" fill="currentColor" opacity=".82"/>
+<path d="M88 50 110 88l-19-6-9-26z" fill="currentColor" opacity=".82"/>
+<ellipse cx="80" cy="45" rx="10" ry="9" fill="currentColor"/>
+<ellipse cx="80" cy="45" rx="4" ry="3.4" fill="rgba(0,0,0,.22)"/>
+</svg>
+      <p class="kicker">كريسمس · مرح وخفيف</p>
+      <h1>يا نور</h1>
+      <p class="card__names">كل سنة واحنا سوا</p>
+      <div class="card__body">
+        <p>عملتلك كرة تلج صغيرة، بس فيها دنيا كاملة.</p>
+        <p>كل ما تزعلي، اقلبيها واتفرجي على التلج بيرقص.</p>
+        <p>انتِ أحلى حاجة بتحصل في يومي من غير ترتيب.</p>
+        <p>كل سنة وانتي بتضحكي أكتر من اللي قبله.</p>
       </div>
-    </div>
+    </section>
+
+    <section class="music reveal">
+      <h2>مزيكا الكارت</h2>
+      <button class="vinyl" id="vinyl" type="button" aria-label="تشغيل المزيكا">
+        <span class="vinyl__label"><span>لـ نور</span></span>
+      </button>
+      <p class="music__hint">دوس على الأسطوانة تشغّل أو توقف</p>
+      <audio id="audio" src="/assets/audio/x15-snow-globe.mp3" loop preload="metadata"></audio>
+    </section>
+
+    <section class="album">
+      <h2 class="reveal">صور وذكريات</h2>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">الكرة</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-snow-globe-1.jpg" alt="الكرة" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">هدية</figcaption>
+        <div class="memory__frame" style="--tilt:1.2deg">
+          <img src="/assets/img/x15p-snow-globe-2.jpg" alt="هدية" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">تلج</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-snow-globe-3.jpg" alt="تلج" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">ضحك</figcaption>
+        <div class="memory__frame" style="--tilt:1.2deg">
+          <img src="/assets/img/x15p-snow-globe-4.jpg" alt="ضحك" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">شجرة صغيرة</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-snow-globe-5.jpg" alt="شجرة صغيرة" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+    </section>
+
+    <section class="secret reveal">
+      <h2>رسالة سرية</h2>
+      <button class="gift" id="gift" type="button" aria-expanded="false">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+<rect x="30" y="76" width="140" height="106" rx="8" fill="currentColor" opacity=".9"/>
+<rect x="22" y="56" width="156" height="26" rx="6" fill="currentColor"/>
+<rect x="90" y="56" width="20" height="126" fill="#F6E9D2" opacity=".85"/>
+<rect x="30" y="116" width="140" height="14" fill="#F6E9D2" opacity=".35"/>
+<path d="M100 56C70 22 46 44 82 56c-36 10-16 26 18 4 34 22 54 6 18-4 36-12 12-34-18 0z" fill="#F6E9D2" opacity=".9"/>
+<circle cx="100" cy="56" r="8" fill="#F6E9D2"/></svg>
+        <span class="gift__hint">دوس تفتح</span>
+      </button>
+      <div class="letter" id="letter" hidden>
+        <span class="letter__seal">♥</span>
+          <p>«ضحكتك أحلى من كل زينة الكريسمس.»</p>
+          <p>اطلبي أمنية، وأنا هحاول أحققها كلها.</p>
+        <div class="letter__sign">بحبك 🎈</div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <a href="/christmas/">كل الكروت</a>
+      <a href="/christmas/film-memories/">شوف كمان: حنين</a>
+    </footer>
   </div>
 </main>
 
-<button class="sound has-audio" id="soundBtn" aria-label="الصوت" hidden></button>
-<script src="/christmas/_kit/kit.js"></script>
+<script src="/christmas/_kit/x15.js" defer></script>
 </body>
 </html>

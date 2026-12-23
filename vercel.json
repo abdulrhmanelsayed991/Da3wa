@@ -149,6 +149,21 @@
       "source": "/christmas-invitations/index.html",
       "destination": "/occasions/weddings/",
       "statusCode": 301
+    },
+    {
+      "source": "/christmas/cards",
+      "destination": "/christmas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/christmas/cards/",
+      "destination": "/christmas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/christmas/cards/index.html",
+      "destination": "/christmas/",
+      "statusCode": 301
     }
   ]
 }

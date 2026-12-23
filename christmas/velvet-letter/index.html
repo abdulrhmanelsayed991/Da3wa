@@ -2,62 +2,130 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#17231C">
-<title>إلى اللي بيخلي الشتا دافي · كارت معايدة كريسمس — دعوة</title>
-<meta name="description" content="في ليلة زي دي، مش عايز أقول كلام كبير.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="إلى اللي بيخلي الشتا دافي">
-<meta property="og:description" content="في ليلة زي دي، مش عايز أقول كلام كبير.">
-<meta property="og:image" content="https://www.congratulations.site/assets/img/x15-velvet-letter.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رومانسي دافي · كارت كريسمس مقفول · دعوة</title>
+<meta name="description" content="كارت كريسمس مقفول بكلمة سر — افتحه تلاقي رسالة، مزيكا، خمس صور وذكريات، ورسالة سرية. رومانسي دافي.">
+<meta name="theme-color" content="#1A1013">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/christmas/_kit/kit.css">
-<style>
-body{--bg:#17231C;--ink:#F3E7D3;--accent:#C9A05C;--soft:rgba(243,231,211,.62);--display:"Amiri";--backdrop:url('/assets/img/x15-velvet-letter.jpg')}
-[data-open="seal"] .cover::after{content:"";position:absolute;inset:0;
-  background:radial-gradient(60% 45% at 50% 78%,rgba(201,160,92,.16),transparent 70%);pointer-events:none}
+<link rel="stylesheet" href="/christmas/_kit/x15.css">
+<style>:root{--bg:#1A1013;--ink:#F3E3D6;--accent:#C98A8A;--paper:#FBF1E7;--paperink:#33201F;--soft:rgba(243,227,214,.66)}
+.gate{--hero:url('/assets/img/x15-velvet-letter.jpg')}
+.card__bow{color:#C98A8A}
 </style>
 </head>
-<body data-open="seal">
-<a class="back" href="/christmas/cards/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="15" height="15"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>الكروت</span></a>
+<body data-slug="velvet-letter" data-deco="snow" class="is-locked">
 
-<section class="cover" id="cover">
-  <img class="cover__img" src="/assets/img/x15-velvet-letter.jpg" alt="" width="1400" height="1750" fetchpriority="high">
-  <div class="cover__veil"></div>
-  <div class="cover__meta">
-    <span class="kicker">Velvet & Wax · رومانسي دافي</span>
-    <h1 class="display">إلى اللي <em>بيخلي الشتا دافي</em></h1>
-    <p>كارت معايدة شخصي — افتحه على مهلك</p>
-    <button class="openbtn" id="openBtn" aria-label="افتح الكارت">افتح</button>
+<section class="gate" id="gate">
+  <div class="gate__card">
+    <div class="gate__art"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
+<path d="M50 12v8"/><circle cx="50" cy="52" r="26"/><path d="M50 26c-6 6-6 12 0 18 6-6 6-12 0-18z"/>
+<path d="M28 40h44" opacity=".5"/><path d="M30 62h40" opacity=".5"/></svg></div>
+    <p class="kicker">كريسمس · رومانسي دافي</p>
+    <h1>يا سارة</h1>
+    <p class="gate__sub">الكارت مقفول بكلمة سر. اكتبها تفتحه.</p>
+    <form id="gateForm" data-pw="1111" autocomplete="off">
+      <input id="pw" type="text" inputmode="numeric" placeholder="الباسورد" aria-label="كلمة السر" autocomplete="off" spellcheck="false">
+      <button class="btn btn--solid" type="submit">افتح الكارت</button>
+    </form>
+    <p class="gate__err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
+    <p class="gate__hint">باسورد التجربة: <b>1111</b></p>
   </div>
-  
 </section>
 
-<main class="letter" id="letter" hidden>
-  <div class="letter__inner">
-    <div class="letter__rule"></div>
-    <p class="letter__eyebrow">رومانسي دافي</p>
-    <h2 class="letter__title display">إلى اللي <em>بيخلي الشتا دافي</em></h2>
-    <p class="letter__body" id="typed" data-text="في ليلة زي دي، مش عايز أقول كلام كبير.
-عايز أقول إن وجودك جنبي بيخلي أبرد يوم في السنة يبقى دافي.
-كل سنة وإنت السبب."></p>
-    <div class="rest" id="rest">
-      <div class="photos"><img src="/assets/img/p-woman-cocoa.webp" alt="" loading="lazy" width="1100" height="1375"><img src="/assets/img/p-couple-gift.webp" alt="" loading="lazy" width="1100" height="1375"></div>
-      <p class="sign display">كل سنة وإحنا سوا</p>
-      <p class="from">من: <span>اسمك هنا</span> · إلى: <span>اللي بيحبك</span></p>
-      <div class="foot">
-        <button id="share">شارك الكارت</button>
-        <button id="again">افتحه تاني</button>
-        <a href="/christmas/cards/">باقي الكروت</a>
+<main id="invite" hidden>
+  <div class="wrap">
+
+    <section class="card reveal">
+      <svg class="card__bow" viewBox="0 0 160 90" aria-hidden="true">
+<path d="M80 44C62 16 22 14 22 34s38 26 58 10z" fill="currentColor"/>
+<path d="M80 44c18-28 58-30 58-10s-38 26-58 10z" fill="currentColor"/>
+<path d="M72 50 50 88l19-6 9-26z" fill="currentColor" opacity=".82"/>
+<path d="M88 50 110 88l-19-6-9-26z" fill="currentColor" opacity=".82"/>
+<ellipse cx="80" cy="45" rx="10" ry="9" fill="currentColor"/>
+<ellipse cx="80" cy="45" rx="4" ry="3.4" fill="rgba(0,0,0,.22)"/>
+</svg>
+      <p class="kicker">كريسمس · رومانسي دافي</p>
+      <h1>يا سارة</h1>
+      <p class="card__names">كل سنة واحنا سوا</p>
+      <div class="card__body">
+        <p>كل سنة وانتِ أحلى حاجة في سنتي.</p>
+        <p>الشتا بيبقى دافي لما بتبقى انتِ في الصورة.</p>
+        <p>كتبتلك الكارت ده وأنا فاكر أول مرة شوفتك فيها.</p>
+        <p>كل سنة واحنا سوا، وكل سنة بحبك أكتر.</p>
       </div>
-    </div>
+    </section>
+
+    <section class="music reveal">
+      <h2>مزيكا الكارت</h2>
+      <button class="vinyl" id="vinyl" type="button" aria-label="تشغيل المزيكا">
+        <span class="vinyl__label"><span>لـ سارة</span></span>
+      </button>
+      <p class="music__hint">دوس على الأسطوانة تشغّل أو توقف</p>
+      <audio id="audio" src="/assets/audio/x15-velvet-letter.mp3" loop preload="metadata"></audio>
+    </section>
+
+    <section class="album">
+      <h2 class="reveal">صور وذكريات</h2>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">أول رسالة</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-velvet-letter-1.jpg" alt="أول رسالة" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">الشمع</figcaption>
+        <div class="memory__frame" style="--tilt:1.2deg">
+          <img src="/assets/img/x15p-velvet-letter-2.jpg" alt="الشمع" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">وردة</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-velvet-letter-3.jpg" alt="وردة" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">خط إيدك</figcaption>
+        <div class="memory__frame" style="--tilt:1.2deg">
+          <img src="/assets/img/x15p-velvet-letter-4.jpg" alt="خط إيدك" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+      <figure class="memory reveal">
+        <figcaption class="memory__cap">الظرف</figcaption>
+        <div class="memory__frame" style="--tilt:-1.4deg">
+          <img src="/assets/img/x15p-velvet-letter-5.jpg" alt="الظرف" loading="lazy" width="1200" height="1500">
+        </div>
+      </figure>
+    </section>
+
+    <section class="secret reveal">
+      <h2>رسالة سرية</h2>
+      <button class="gift" id="gift" type="button" aria-expanded="false">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+<rect x="30" y="76" width="140" height="106" rx="8" fill="currentColor" opacity=".9"/>
+<rect x="22" y="56" width="156" height="26" rx="6" fill="currentColor"/>
+<rect x="90" y="56" width="20" height="126" fill="#F6E9D2" opacity=".85"/>
+<rect x="30" y="116" width="140" height="14" fill="#F6E9D2" opacity=".35"/>
+<path d="M100 56C70 22 46 44 82 56c-36 10-16 26 18 4 34 22 54 6 18-4 36-12 12-34-18 0z" fill="#F6E9D2" opacity=".9"/>
+<circle cx="100" cy="56" r="8" fill="#F6E9D2"/></svg>
+        <span class="gift__hint">دوس تفتح</span>
+      </button>
+      <div class="letter" id="letter" hidden>
+        <span class="letter__seal">♥</span>
+          <p>«لو الدنيا كلها برد، انتِ الدفا.»</p>
+          <p>مش عايز حاجة من السنة الجديدة غير إنك تفضلي جانبّي.</p>
+        <div class="letter__sign">دايمًا ليك ❤️</div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <a href="/christmas/">كل الكروت</a>
+      <a href="/christmas/snow-window/">شوف كمان: شتوي هادي</a>
+    </footer>
   </div>
 </main>
 
-<button class="sound has-audio" id="soundBtn" aria-label="الصوت" hidden></button>
-<script src="/christmas/_kit/kit.js"></script>
+<script src="/christmas/_kit/x15.js" defer></script>
 </body>
 </html>
