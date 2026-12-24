@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>كريم & نور — دعوة فرح</title>
+<meta name="description" content="دعوة فرح كريم ونور — الجمعة ١٢ فبراير ٢٠٢٧. التفاصيل، الموقع، ألبوم الصور، والتهاني.">
+<meta name="theme-color" content="#172A35">
+<meta property="og:type" content="website">
+<meta property="og:title" content="كريم & نور — دعوة فرح">
+<meta property="og:description" content="يسعدنا حضوركم. الجمعة ١٢ فبراير ٢٠٢٧.">
+<meta property="og:image" content="/assets/img/wd-cover.jpg">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
+<style>
+:root{--ink:#172A35;--ink2:#0E1B22;--gold:#C6A46A;--gold2:#E7D3A4;--ivory:#F4E9D7;--paper:#FBF6EC;--sage:#A7B8AE;--line:rgba(198,164,106,.42);--body:#4a5c64}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#0A1319;color:var(--ink);font-family:'Alexandria',system-ui,sans-serif;direction:rtl;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+.stage{position:relative;max-width:480px;margin:0 auto;background:var(--paper);overflow:hidden;box-shadow:0 0 90px rgba(0,0,0,.6)}
+@media(min-width:560px){body{background:radial-gradient(circle at 50% 0,#1b2f3a,#070e12 70%) fixed}}
+.sec{padding:66px 26px;position:relative}
+.kick{font-size:11.5px;color:var(--gold2);margin:0}
+h2.h{font-family:'Amiri',serif;font-weight:400;font-size:32px;line-height:1.3;margin:6px 0 0;text-align:center}
+.h-latin{font-family:'Playfair Display',serif;font-size:15px;color:var(--gold);text-align:center;margin:0}
+.orn{display:block;margin:16px auto;width:132px;height:10px;color:var(--gold);opacity:.9}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* ---------- cover ---------- */
+.cover{position:relative;height:100svh;min-height:600px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;background:#0A1319}
+.cover__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;transform:scale(1.08);transition:transform 6s ease-out}
+.cover.in .cover__img{transform:scale(1)}
+.cover__scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,14,19,.66) 0%,rgba(7,14,19,.1) 30%,rgba(7,14,19,.5) 62%,rgba(7,14,19,.95) 100%)}
+.cover__in{position:relative;z-index:2;padding:0 26px calc(54px + env(safe-area-inset-bottom));text-align:center;color:var(--ivory)}
+.cover .kick{font-size:12px;opacity:.9}
+.names{font-family:'Amiri',serif;font-weight:400;font-size:50px;line-height:1.18;margin:8px 0 0;letter-spacing:0}
+.names i{font-style:normal;color:var(--gold2);font-size:34px;vertical-align:middle;margin:0 6px}
+.cover__date{font-family:'Playfair Display',serif;font-size:13.5px;color:var(--gold2);margin:10px 0 0}
+.guest{margin:22px 0 18px;font-size:12px;color:rgba(244,233,215,.75)}
+.guest b{display:block;font-family:'Amiri',serif;font-size:21px;font-weight:400;color:var(--ivory);margin-top:3px}
+.btn-open{appearance:none;border:1px solid var(--gold);background:rgba(198,164,106,.14);color:var(--ivory);font:inherit;font-size:14.5px;padding:14px 30px;border-radius:999px;display:inline-flex;align-items:center;gap:9px;cursor:pointer;backdrop-filter:blur(4px);transition:transform .2s,background .3s}
+.btn-open:active{transform:scale(.97)}
+.btn-open svg{width:17px;height:17px;stroke:var(--gold2)}
+.cue{width:20px;height:32px;border:1px solid rgba(244,233,215,.5);border-radius:12px;margin:18px auto 0;position:relative}
+.cue:after{content:"";position:absolute;left:50%;top:7px;width:3px;height:6px;border-radius:2px;background:var(--gold2);transform:translateX(-50%);animation:cue 1.7s infinite}
+@keyframes cue{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,12px)}}
+/* ---------- envelope ---------- */
+.envwrap{position:fixed;inset:0;z-index:140;display:none;place-items:center;background:rgba(6,11,15,.94);backdrop-filter:blur(3px)}
+.envwrap.on{display:grid}
+.envwrap.out{opacity:0;transition:opacity .55s ease}
+.env{width:min(336px,82vw);aspect-ratio:1.6/1;position:relative;perspective:1000px}
+.env__body{position:absolute;inset:0;border-radius:10px;background:linear-gradient(160deg,#fdf8ee,#efe2cc);box-shadow:0 34px 60px rgba(0,0,0,.55),inset 0 0 0 1px rgba(198,164,106,.55)}
+.env__card{position:absolute;left:13px;right:13px;top:15px;bottom:15px;border-radius:6px;background:#fffdf7;border:1px solid rgba(198,164,106,.5);display:grid;place-content:center;text-align:center;gap:2px;z-index:2;box-shadow:0 -2px 10px rgba(0,0,0,.06);transition:transform 1s cubic-bezier(.2,.8,.2,1) .25s}
+.env__card .k{font-size:10px;color:#a8802f;margin:0}
+.env__card .n{font-family:'Amiri',serif;font-size:30px;color:#2b2118;margin:0}
+.env__card .d{font-family:'Playfair Display',serif;font-size:11px;color:#8a7448;margin:2px 0 0}
+.env__flap{position:absolute;left:0;right:0;top:0;height:63%;background:linear-gradient(180deg,#f8eeda,#e6d3b1);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;border-radius:10px 10px 0 0;z-index:3;transition:transform .95s cubic-bezier(.4,0,.2,1);box-shadow:0 1px 0 rgba(198,164,106,.6)}
+.env__seal{position:absolute;left:50%;top:53%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#e2c389,#a17a2b);color:#3a2a0a;display:grid;place-items:center;font-family:'Amiri',serif;font-size:18px;z-index:4;box-shadow:0 8px 16px rgba(0,0,0,.4),inset 0 0 0 2px rgba(255,255,255,.18);transition:transform .45s ease,opacity .45s ease}
+.env.open .env__flap{transform:rotateX(-174deg)}
+.env.open .env__seal{transform:translate(-50%,-50%) scale(.15) rotate(-30deg);opacity:0}
+.env.open .env__card{transform:translateY(-62%) scale(1.04)}
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:86svh;display:grid;place-items:end center;overflow:hidden;background:var(--ink)}
+.hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero__veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,24,.35) 0%,rgba(10,18,24,.12) 35%,rgba(15,29,37,.86) 78%,#0F1D25 100%)}
+.hero__in{position:relative;z-index:2;padding:0 26px 56px;text-align:center;color:var(--ivory)}
+.hero .names{font-size:46px}
+/* ---------- verse ---------- */
+.verse{background:var(--ink2);color:var(--ivory);text-align:center;padding:74px 30px 68px}
+.verse p{margin:0;font-family:'Amiri',serif;font-size:20.5px;line-height:2.1;color:#F1E6D2}
+.verse .src{font-family:'Alexandria',sans-serif;font-size:11.5px;color:var(--gold2);margin-top:20px;opacity:.9}
+/* ---------- invite / couple ---------- */
+.invite{background:var(--paper);text-align:center}
+.lead{font-family:'Amiri',serif;font-size:19px;line-height:2.05;color:#2b3d47;margin:14px auto 0;max-width:340px}
+.lead b{font-weight:400;color:var(--ink)}
+.person{margin:30px auto 0;max-width:340px;text-align:center}
+.person__pic{width:76%;margin:0 auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:180px 180px 12px 12px;border:1px solid var(--line);box-shadow:0 20px 42px rgba(23,42,53,.18)}
+.person__name{font-family:'Amiri',serif;font-size:27px;margin:18px 0 5px;color:var(--ink)}
+.person__par{font-size:12.5px;line-height:1.95;color:var(--body);margin:0}
+.amp{font-family:'Playfair Display',serif;font-style:italic;font-size:32px;color:var(--gold);text-align:center;margin:16px 0 0}
+/* ---------- events ---------- */
+.events{background:linear-gradient(180deg,#F7EFE1,#FBF6EC)}
+.ev{background:#FFFDF8;border:1px solid var(--line);border-radius:20px;padding:28px 22px 24px;text-align:center;box-shadow:0 16px 36px rgba(23,42,53,.09);margin-top:20px}
+.ev h3{font-family:'Amiri',serif;font-weight:400;font-size:26px;margin:0 0 10px;color:var(--ink)}
+.ev__day{font-size:13.5px;color:#3c5058}
+.ev__time{font-family:'Playfair Display',serif;font-size:15px;color:var(--gold);margin:6px 0 0}
+.ev__place{font-size:13px;line-height:1.95;color:var(--body);margin:14px 0 18px}
+.ev__btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pill{appearance:none;font:inherit;font-size:12.5px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);display:inline-flex;align-items:center;gap:7px;cursor:pointer;text-decoration:none;transition:transform .2s,background .25s}
+.pill:active{transform:scale(.97)}
+.pill--solid{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.pill svg{width:14px;height:14px}
+/* ---------- countdown ---------- */
+.count{position:relative;min-height:62svh;display:grid;place-items:center;overflow:hidden;text-align:center;color:var(--ivory);background:#0E1B22}
+.count__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.count__veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,24,.75),rgba(10,18,24,.45) 45%,rgba(10,18,24,.9))}
+.count__in{position:relative;z-index:2;padding:58px 24px;width:100%}
+.count__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:22px}
+.cbox{border:1px solid rgba(244,233,215,.3);border-radius:14px;padding:13px 2px 10px;background:rgba(9,17,22,.34)}
+.cbox b{display:block;font-family:'Playfair Display',serif;font-weight:500;font-size:25px;color:var(--gold2);line-height:1}
+.cbox span{display:block;font-size:10px;margin-top:7px;color:rgba(244,233,215,.8)}
+/* ---------- story ---------- */
+.story{background:var(--paper)}
+.ch{position:relative;padding:0 0 0 0;margin:0 0 0 auto;max-width:352px}
+.ch__line{position:absolute;right:0;top:8px;bottom:-26px;width:1px;background:linear-gradient(180deg,var(--line),transparent)}
+.ch{padding-right:22px;margin-bottom:28px}
+.ch:last-child .ch__line{display:none}
+.ch__dot{position:absolute;right:-4px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.ch__yr{font-family:'Playfair Display',serif;font-size:12.5px;color:var(--gold)}
+.ch h4{font-family:'Amiri',serif;font-weight:400;font-size:22px;margin:3px 0 7px;color:var(--ink)}
+.ch p{margin:0;font-size:13.5px;line-height:2;color:var(--body)}
+/* ---------- gallery ---------- */
+.gallery{background:#F6EEE0;padding-bottom:56px}
+.gal__rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 26px 14px;scrollbar-width:none;-ms-overflow-style:none}
+.gal__rail::-webkit-scrollbar{display:none}
+.gal__rail img{flex:0 0 auto;scroll-snap-align:center;width:76%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:1px solid var(--line);box-shadow:0 12px 26px rgba(23,42,53,.14);cursor:zoom-in}
+.dots{display:flex;gap:6px;justify-content:center;margin:2px 0 24px}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(23,42,53,.18);transition:all .3s}
+.dots i.on{background:var(--gold);transform:scale(1.3)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 26px}
+.grid img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;border:1px solid rgba(198,164,106,.25);cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(5,10,13,.96);display:none;place-items:center;padding:18px}
+.lb.on{display:grid}
+.lb img{max-width:100%;max-height:88vh;border-radius:10px}
+/* ---------- wishes ---------- */
+.wishes{background:var(--paper)}
+.wcard{background:#FFFDF8;border:1px solid var(--line);border-radius:20px;padding:24px 20px;box-shadow:0 16px 36px rgba(23,42,53,.08);margin-top:18px}
+.wcard h3{font-family:'Amiri',serif;font-weight:400;font-size:23px;margin:0 0 4px;text-align:center}
+.wsub{font-size:12px;color:var(--body);text-align:center;margin:0 0 16px}
+.rsvp{display:flex;gap:10px;margin-bottom:12px}
+.rsvp button{flex:1;appearance:none;font:inherit;font-size:13px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:all .25s}
+.rsvp button.on{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.fld{display:block;width:100%;margin:0 0 10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:14px;outline:none}
+.fld:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(198,164,106,.18)}
+textarea.fld{resize:vertical;min-height:96px;line-height:1.8}
+.wbtn{display:block;width:100%;padding:14px;border:0;border-radius:999px;background:var(--ink);color:var(--ivory);font:inherit;font-size:14.5px;cursor:pointer}
+.wbtn:disabled{opacity:.6}
+.wst{min-height:18px;text-align:center;font-size:12.5px;color:var(--body);margin:8px 0 0}
+.wlist{margin-top:20px;display:flex;flex-direction:column;gap:10px}
+.wmsg{background:#F8F1E4;border:1px solid rgba(198,164,106,.3);border-right:3px solid var(--gold);border-radius:12px;padding:12px 14px}
+.wmsg b{display:block;font-family:'Amiri',serif;font-weight:400;font-size:16px;color:var(--ink)}
+.wmsg p{margin:3px 0 0;font-size:13px;line-height:1.85;color:var(--body);white-space:pre-wrap;overflow-wrap:anywhere}
+.wmsg .tag{font-size:10px;color:#8a7448;display:inline-block;margin-top:6px;border:1px solid rgba(198,164,106,.5);border-radius:6px;padding:1px 6px}
+.pager{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:16px;font-size:12.5px;color:var(--body)}
+.pager button{appearance:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:12px;cursor:pointer;color:var(--ink)}
+.pager button:disabled{opacity:.4}
+/* ---------- gift ---------- */
+.gift{background:linear-gradient(180deg,#FBF6EC,#F5EBD9);text-align:center}
+.gcard{background:#FFFDF8;border:1px solid var(--line);border-radius:20px;padding:26px 22px;margin-top:18px;box-shadow:0 16px 36px rgba(23,42,53,.08)}
+.gnum{font-family:'Playfair Display',serif;font-size:24px;color:var(--ink);direction:ltr;margin:8px 0 4px}
+.gnote{font-size:10.5px;color:#8a9099;margin:0}
+.pager[hidden]{display:none!important}
+
+/* ---------- end ---------- */
+.end{position:relative;min-height:80svh;display:grid;place-items:end center;overflow:hidden;background:#0A1319;color:var(--ivory)}
+.end__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.end__veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,14,19,.55),rgba(7,14,19,.42) 38%,rgba(7,14,19,.97))}
+.end__in{position:relative;z-index:2;padding:0 28px calc(42px + env(safe-area-inset-bottom));text-align:center}
+.end .names{font-size:38px}
+.end p.thx{font-family:'Amiri',serif;font-size:17px;line-height:2;margin:0 0 18px;color:#EFE3CE}
+.foot{text-align:center;font-size:10.5px;color:rgba(244,233,215,.55);padding:22px 20px 30px;background:#0A1319}
+/* ---------- audio ---------- */
+.audio{position:fixed;top:14px;left:14px;z-index:90;width:42px;height:42px;border-radius:50%;background:rgba(9,17,22,.55);border:1px solid rgba(198,164,106,.65);color:var(--gold2);display:none;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+@media(min-width:560px){.audio{left:calc(50% - 240px + 14px)}}
+.audio.on{display:grid}
+.audio svg{width:17px;height:17px}
+.audio.playing svg{animation:spin 4.5s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body class="lock">
+<button class="audio" id="audioBtn" aria-label="المزيكا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/></svg></button>
+<div class="stage">
+
+<!-- 1 · الغلاف -->
+<section class="cover" id="cover">
+  <img class="cover__img" src="/assets/img/wd-cover.jpg" alt="">
+  <div class="cover__scrim"></div>
+  <div class="cover__in">
+    <p class="kick">دعوة فرح</p>
+    <h1 class="names">كريم <i>&amp;</i> نور</h1>
+    <p class="cover__date">12 · 02 · 2027</p>
+    <p class="guest">إلى<b id="guestName">حضرة السيد/ة الكريم</b></p>
+    <button class="btn-open" id="openBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 8l9 6 9-6"/></svg>
+      افتح الدعوة
+    </button>
+    <div class="cue"></div>
+  </div>
+</section>
+
+<!-- envelope -->
+<div class="envwrap" id="envwrap">
+  <div class="env" id="env">
+    <div class="env__body"></div>
+    <div class="env__card">
+      <p class="k">دعوة فرح</p>
+      <p class="n">كريم &amp; نور</p>
+      <p class="d">12 · 02 · 2027</p>
+    </div>
+    <div class="env__flap"></div>
+    <div class="env__seal">ك&amp;ن</div>
+  </div>
+</div>
+
+<!-- 2 · الأسماء -->
+<section class="hero" id="hero">
+  <img class="hero__img" src="/assets/img/wd-hero.jpg" alt="">
+  <div class="hero__veil"></div>
+  <div class="hero__in rv">
+    <p class="kick">بسم الله نبدأ</p>
+    <h2 class="names">كريم <i>&amp;</i> نور</h2>
+    <p class="cover__date">الجمعة ١٢ فبراير ٢٠٢٧</p>
+  </div>
+</section>
+
+<!-- 3 · آية -->
+<section class="verse">
+  <svg class="orn" viewBox="0 0 132 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h46"/><path d="M86 5h46"/><path d="M66 1.5 70 5l-4 3.5L62 5z" fill="currentColor" stroke="none"/><circle cx="54" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="78" cy="5" r="1.6" fill="currentColor" stroke="none"/></svg>
+  <p class="rv">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+  <p class="src rv">سورة الروم · الآية ٢١</p>
+</section>
+
+<!-- 4 · الدعوة -->
+<section class="sec invite">
+  <p class="h-latin rv">THE WEDDING OF</p>
+  <h2 class="h rv">يتشرف آل عبد الرحمن وآل السيد</h2>
+  <p class="lead rv">بدعوتكم لحضور حفل زفاف ابنهم <b>كريم</b> وابنتهم <b>نور</b>، سائلين الله أن يجعله زواجًا مباركًا، وأن يجمع بينهما في خير.</p>
+  <div class="person rv">
+    <img class="person__pic" src="/assets/img/wd-groom.jpg" alt="العريس">
+    <h3 class="person__name">كريم محمد عبد الرحمن</h3>
+    <p class="person__par">ابن الأستاذ محمد عبد الرحمن<br>والسيدة هدى فتحي</p>
+  </div>
+  <p class="amp rv">&amp;</p>
+  <div class="person rv">
+    <img class="person__pic" src="/assets/img/wd-bride.jpg" alt="العروسة">
+    <h3 class="person__name">نور أحمد السيد</h3>
+    <p class="person__par">ابنة الأستاذ أحمد السيد<br>والسيدة منى إبراهيم</p>
+  </div>
+</section>
+
+<!-- 5 · التفاصيل -->
+<section class="sec events">
+  <p class="h-latin rv">SAVE THE DATE</p>
+  <h2 class="h rv">التفاصيل</h2>
+  <svg class="orn rv" viewBox="0 0 132 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h46"/><path d="M86 5h46"/><path d="M66 1.5 70 5l-4 3.5L62 5z" fill="currentColor" stroke="none"/><circle cx="54" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="78" cy="5" r="1.6" fill="currentColor" stroke="none"/></svg>
+  <div class="ev rv">
+    <h3>كتب الكتاب</h3>
+    <p class="ev__day">الجمعة ١٢ فبراير ٢٠٢٧ · ٥ رمضان ١٤٤٨</p>
+    <p class="ev__time">٦:٣٠ مساءً</p>
+    <p class="ev__place">مسجد مصطفى محمود<br>المهندسين، الجيزة</p>
+    <div class="ev__btns">
+      <button class="pill" data-ics="akd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>أضف للتقويم</button>
+      <a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=%D9%85%D8%B3%D8%AC%D8%AF%20%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>الموقع</a>
+    </div>
+  </div>
+  <div class="ev rv">
+    <h3>حفل الزفاف</h3>
+    <p class="ev__day">الجمعة ١٢ فبراير ٢٠٢٧ · ٥ رمضان ١٤٤٨</p>
+    <p class="ev__time">٩:٠٠ مساءً</p>
+    <p class="ev__place">قصر المروة<br>طريق النصر، مدينة نصر، القاهرة</p>
+    <div class="ev__btns">
+      <button class="pill" data-ics="party"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>أضف للتقويم</button>
+      <a class="pill pill--solid" href="https://www.google.com/maps/search/?api=1&amp;query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%A9%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>الموقع</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · العد التنازلي -->
+<section class="count">
+  <img class="count__img" src="/assets/img/wd-count.jpg" alt="">
+  <div class="count__veil"></div>
+  <div class="count__in rv">
+    <p class="h-latin" style="color:var(--gold2)">COUNTDOWN</p>
+    <h2 class="h" style="color:var(--ivory)">باقي على الفرح</h2>
+    <div class="count__grid">
+      <div class="cbox"><b id="cd-d">—</b><span>يوم</span></div>
+      <div class="cbox"><b id="cd-h">—</b><span>ساعة</span></div>
+      <div class="cbox"><b id="cd-m">—</b><span>دقيقة</span></div>
+      <div class="cbox"><b id="cd-s">—</b><span>ثانية</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · الحكاية -->
+<section class="sec story">
+  <p class="h-latin rv">OUR STORY</p>
+  <h2 class="h rv">حكايتنا</h2>
+  <svg class="orn rv" viewBox="0 0 132 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h46"/><path d="M86 5h46"/><path d="M66 1.5 70 5l-4 3.5L62 5z" fill="currentColor" stroke="none"/><circle cx="54" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="78" cy="5" r="1.6" fill="currentColor" stroke="none"/></svg>
+  <div class="ch rv"><span class="ch__line"></span><span class="ch__dot"></span><p class="ch__yr">٢٠٢١</p><h4>أول مرة</h4><p>اتقابلنا في قاعة محاضرات، وكل واحد كان قاعد في آخر صف. أول كلمة كانت سؤال عن مذكرة، وآخر كلمة كانت «نشوفك بكرة».</p></div>
+  <div class="ch rv"><span class="ch__line"></span><span class="ch__dot"></span><p class="ch__yr">٢٠٢٣</p><h4>البيت اللي بقى بيتنا</h4><p>سنة كاملة من القهوة على النيل، ومشاوير مشوارها طويل على الفاضي، ولحظات عرفنا فيها إن الحكاية دي مش هتخلص.</p></div>
+  <div class="ch rv"><span class="ch__line"></span><span class="ch__dot"></span><p class="ch__yr">٢٠٢٤</p><h4>الخطوبة</h4><p>في بيت العيلة، على سجادة حمرا وشاي بالنعناع، اتقالت الكلمة اللي غيرت كل حاجة: «اتفقنا».</p></div>
+  <div class="ch rv"><span class="ch__line"></span><span class="ch__dot"></span><p class="ch__yr">٢٠٢٧</p><h4>الفرح</h4><p>والنهارده بنكمل الحكاية معاكم، ونتمنى إنكم تكونوا جزء منها.</p></div>
+</section>
+
+<!-- 8 · الألبوم -->
+<section class="sec gallery">
+  <p class="h-latin rv">GALLERY</p>
+  <h2 class="h rv">ألبوم الصور</h2>
+  <svg class="orn rv" viewBox="0 0 132 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 5h46"/><path d="M86 5h46"/><path d="M66 1.5 70 5l-4 3.5L62 5z" fill="currentColor" stroke="none"/><circle cx="54" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="78" cy="5" r="1.6" fill="currentColor" stroke="none"/></svg>
+  <div class="gal__rail" id="rail">
+    <img src="/assets/img/wd-cover.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-g1.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-g2.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-g3.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-g4.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-g6.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-end.jpg" alt="" loading="lazy">
+  </div>
+  <div class="dots" id="dots"></div>
+  <div class="grid" id="grid">
+    <img src="/assets/img/wd-g2.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-g3.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-g6.jpg" alt="" loading="lazy">
+    <img src="/assets/img/wd-g1.jpg" alt="" loading="lazy">
+  </div>
+</section>
+
+<!-- 9 · التهاني -->
+<section class="sec wishes">
+  <p class="h-latin rv">WISHES</p>
+  <h2 class="h rv">التهاني</h2>
+  <p class="wsub rv">اكتبلنا كلمة، وقلّنا لو هتقدر تيجي.</p>
+  <div class="wcard rv">
+    <h3>تأكيد الحضور</h3>
+    <div class="rsvp" id="rsvp">
+      <button type="button" data-v="حاضر">هحضر</button>
+      <button type="button" data-v="معتذر">مش هقدر</button>
+    </div>
+    <input class="fld" id="wName" type="text" placeholder="اسمك" maxlength="40" autocomplete="name">
+    <textarea class="fld" id="wText" placeholder="اكتب تهنئتك…" maxlength="300"></textarea>
+    <button class="wbtn" id="wSend" type="button">ابعت التهنئة</button>
+    <p class="wst" id="wStatus"></p>
+  </div>
+  <div class="wlist" id="wList"></div>
+  <div class="pager" id="wPager" hidden>
+    <button type="button" id="wPrev">السابق</button>
+    <span id="wPage">١ / ١</span>
+    <button type="button" id="wNext">التالي</button>
+  </div>
+</section>
+
+<!-- 10 · الهدية -->
+<section class="sec gift">
+  <p class="h-latin rv">GIFT</p>
+  <h2 class="h rv">الهدية</h2>
+  <p class="lead rv" style="font-size:16px">وجودكم معانا هو أحلى هدية. ولو حابين تهدوا، تقدر تهدي على الرقم ده.</p>
+  <div class="gcard rv">
+    <p class="gnum" id="gNum">0100 000 0000</p>
+    <p class="gnote">رقم تجريبي — بيتغير من لوحة الاستوديو</p>
+    <div class="ev__btns" style="margin-top:16px">
+      <button class="pill" id="copyNum" type="button">انسخ الرقم</button>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · الختام -->
+<section class="end">
+  <img class="end__img" src="/assets/img/wd-end.jpg" alt="">
+  <div class="end__veil"></div>
+  <div class="end__in rv">
+    <p class="thx">وجودكم هو الفرح الحقيقي.<br>شكراً إنكم جزء من حكايتنا.</p>
+    <h2 class="names">كريم <i>&amp;</i> نور</h2>
+    <p class="cover__date" style="margin-top:8px">١٢ فبراير ٢٠٢٧</p>
+    <div class="ev__btns" style="margin-top:22px">
+      <button class="pill" id="shareBtn" type="button" style="background:rgba(244,233,215,.1);color:var(--ivory);border-color:rgba(244,233,215,.35)">شارك الدعوة</button>
+    </div>
+  </div>
+</section>
+<p class="foot">صُنعت بمحبة · congratulations.site</p>
+</div>
+<div class="lb" id="lb"><img id="lbImg" alt=""></div>
+<audio id="bgm" src="/audio/inv-wedding-night.mp3" loop preload="none"></audio>
+<script>
+(function(){
+  "use strict";
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+
+  /* guest name */
+  var q=new URLSearchParams(location.search);
+  var g=(q.get('to')||q.get('guest')||'').trim();
+  if(g){ g=g.replace(/\+/g,' '); $('#guestName').textContent=g; document.title=g+' — دعوة فرح كريم ونور'; }
+
+  /* reveal */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  $$('.rv').forEach(function(el){io.observe(el)});
+  $('#cover').classList.add('in');
+
+  /* opening */
+  var bgm=$('#bgm'), audioBtn=$('#audioBtn'), envwrap=$('#envwrap'), env=$('#env'), opened=false;
+  function playMusic(){ bgm.volume=.45; var p=bgm.play(); if(p&&p.catch)p.catch(function(){}); audioBtn.classList.add('playing'); }
+  audioBtn.addEventListener('click',function(){ if(bgm.paused){playMusic()}else{bgm.pause();audioBtn.classList.remove('playing')} });
+  $('#openBtn').addEventListener('click',function(){
+    if(opened) return; opened=true;
+    envwrap.classList.add('on');
+    document.body.classList.remove('lock');
+    playMusic();
+    setTimeout(function(){ env.classList.add('open'); },60);
+    setTimeout(function(){ envwrap.classList.add('out'); },1150);
+    setTimeout(function(){ envwrap.classList.remove('on','out'); env.classList.remove('open'); audioBtn.classList.add('on'); document.getElementById('hero').scrollIntoView({behavior:'smooth',block:'start'}); },1750);
+  });
+
+  /* countdown */
+  var T=new Date('2027-02-12T21:00:00+02:00').getTime();
+  function pad(n){return (n<10?'0':'')+n}
+  function tick(){
+    var d=T-Date.now(); if(d<0) d=0;
+    var s=Math.floor(d/1000), days=Math.floor(s/86400), h=Math.floor(s%86400/3600), m=Math.floor(s%3600/60), sec=s%60;
+    $('#cd-d').textContent=days; $('#cd-h').textContent=pad(h); $('#cd-m').textContent=pad(m); $('#cd-s').textContent=pad(sec);
+  }
+  tick(); setInterval(tick,1000);
+
+  /* rail dots */
+  var rail=$('#rail'), dots=$('#dots');
+  $$('#rail img').forEach(function(_,i){ var b=document.createElement('i'); if(!i)b.className='on'; dots.appendChild(b); });
+  rail.addEventListener('scroll',function(){
+    var w=rail.firstElementChild.getBoundingClientRect().width+12;
+    var idx=Math.round(rail.scrollLeft/w);
+    $$('i',dots).forEach(function(el,i){ el.className = i===idx?'on':''; });
+  },{passive:true});
+
+  /* lightbox */
+  var lb=$('#lb'), lbImg=$('#lbImg');
+  $$('#rail img, #grid img').forEach(function(img){ img.addEventListener('click',function(){ lbImg.src=img.src; lb.classList.add('on'); }); });
+  lb.addEventListener('click',function(){ lb.classList.remove('on'); });
+
+  /* rsvp */
+  var attending='';
+  $$('#rsvp button').forEach(function(b){ b.addEventListener('click',function(){ attending=b.dataset.v; $$('#rsvp button').forEach(function(x){x.classList.toggle('on',x===b)}); }); });
+
+  /* wishes */
+  var SB='https://czwtwqoqdoskrbpxrqsm.supabase.co', KEY='sb_publishable_gW0_i5hy6fMAaTMOK_e4kQ_oxz8y11J';
+  var H={'apikey':KEY,'Authorization':'Bearer '+KEY,'Content-Type':'application/json'};
+  var rows=[], page=0, PER=4, last=0, DESIGN='karim-nour';
+  function arNum(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}); }
+  function render(){
+    var list=$('#wList'); list.innerHTML='';
+    var start=page*PER, slice=rows.slice(start,start+PER);
+    slice.forEach(function(w){
+      var el=document.createElement('div'); el.className='wmsg';
+      var b=document.createElement('b'); b.textContent=w.name||'ضيف';
+      var p=document.createElement('p'); p.textContent=w.message||'';
+      el.appendChild(b); el.appendChild(p);
+      if(w.attending){ var t=document.createElement('span'); t.className='tag'; t.textContent=w.attending; el.appendChild(t); }
+      list.appendChild(el);
+    });
+    if(!rows.length){ var e=document.createElement('p'); e.className='wsub'; e.textContent='كن أول من يهنئ 🤍'; list.appendChild(e); }
+    var pages=Math.max(1,Math.ceil(rows.length/PER));
+    $('#wPager').hidden = rows.length<=PER;
+    $('#wPage').textContent=arNum(page+1)+' / '+arNum(pages);
+    $('#wPrev').disabled=page<=0; $('#wNext').disabled=page>=pages-1;
+  }
+  function load(){
+    fetch(SB+'/rest/v1/rpc/list_wishes_by_design',{method:'POST',headers:H,body:JSON.stringify({p_design:DESIGN})})
+      .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+      .then(function(d){ rows=(d||[]); render(); })
+      .catch(function(){ rows=[]; render(); });
+  }
+  load();
+  $('#wPrev').addEventListener('click',function(){ if(page>0){page--;render()} });
+  $('#wNext').addEventListener('click',function(){ page++; render(); });
+  $('#wSend').addEventListener('click',function(){
+    var n=$('#wName').value.trim(), t=$('#wText').value.trim(), st=$('#wStatus');
+    if(!n||!t){ st.textContent='اكتب اسمك وتهنئتك الأول'; return; }
+    if(Date.now()-last<8000){ st.textContent='استنى ثواني وابعت تاني'; return; }
+    var btn=this; btn.disabled=true; st.textContent='بنبعت…';
+    fetch(SB+'/rest/v1/wishes',{method:'POST',headers:Object.assign({},H,{'Prefer':'return=minimal'}),body:JSON.stringify({design:DESIGN,name:n.slice(0,40),message:t.slice(0,300)})})
+      .then(function(r){ if(!r.ok) throw 0;
+        last=Date.now(); st.textContent='وصلت تهنئتك، شكراً ليك 🤍';
+        rows.unshift({name:n,message:t,attending:attending}); page=0; render();
+        $('#wText').value='';
+      })
+      .catch(function(){ st.textContent='مقدرناش نبعت، جرّب تاني'; })
+      .then(function(){ btn.disabled=false; });
+  });
+
+  /* copy gift number */
+  $('#copyNum').addEventListener('click',function(){
+    var t=$('#gNum').textContent.trim(), b=this;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){ b.textContent='اتنسخ ✓'; setTimeout(function(){b.textContent='انسخ الرقم'},1600); }).catch(function(){ b.textContent='اضغط مطولاً للنسخ'; });
+  });
+
+  /* share */
+  $('#shareBtn').addEventListener('click',function(){
+    var url=location.href, b=this;
+    if(navigator.share){ navigator.share({title:'دعوة فرح كريم ونور',url:url}).catch(function(){}); return; }
+    (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){ b.textContent='اتنسخ اللينك ✓'; setTimeout(function(){b.textContent='شارك الدعوة'},1600); }).catch(function(){ b.textContent='انسخ اللينك من فوق'; });
+  });
+
+  /* calendar */
+  function ics(kind){
+    var ev = kind==='akd'
+      ? {t:'كتب الكتاب — كريم ونور',s:'20270212T163000Z',e:'20270212T183000Z',l:'مسجد مصطفى محمود، المهندسين، الجيزة'}
+      : {t:'حفل زفاف كريم ونور',s:'20270212T190000Z',e:'20270212T220000Z',l:'قصر المروة، مدينة نصر، القاهرة'};
+    var body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//congratulations.site//wedding//AR','CALSCALE:GREGORIAN','BEGIN:VEVENT',
+      'UID:'+kind+'-karim-nour@congratulations.site','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z',
+      'DTSTART:'+ev.s,'DTEND:'+ev.e,'SUMMARY:'+ev.t,'LOCATION:'+ev.l,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+    var blob=new Blob([body],{type:'text/calendar;charset=utf-8'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='karim-nour.ics'; document.body.appendChild(a); a.click(); a.remove();
+  }
+  $$('[data-ics]').forEach(function(b){ b.addEventListener('click',function(){ ics(b.dataset.ics); }); });
+})();
+</script>
+</body>
+</html>
