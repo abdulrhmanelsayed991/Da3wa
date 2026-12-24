@@ -7324,7 +7324,7 @@
     const [loadErr, setLoadErr] = (0, import_react.useState)(false);
     const lastSend = (0, import_react.useRef)(0);
     const load = () => {
-      fetch(SB_URL + "/rest/v1/rpc/list_all_wishes", { method: "POST", headers, body: "{}" }).then((r) => {
+      fetch(SB_URL + "/rest/v1/rpc/list_wishes_by_design", { method: "POST", headers, body: JSON.stringify({ p_design: design }) }).then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json();
       }).then((rows) => {
