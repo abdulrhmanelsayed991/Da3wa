@@ -25,12 +25,24 @@
 <link rel="stylesheet" href="./fonts.css?v=44">
 <link rel="stylesheet" href="./style.css?v=44">
 </head>
-<body>
+<body class="is-locked">
 <a class="giftback" href="../index.html" aria-label="Back to Christmas templates">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
   <span>كريسمس</span>
 </a>
 <div class="bg" aria-hidden="true"></div>
+
+<!-- 1. THE GIFT (intro) -->
+<section class="gate" id="gate" role="button" tabindex="0" aria-label="Open the gift">
+  <span class="gate__label">A gift for you</span>
+  <div class="gift" id="gift">
+    <img class="gift__base" src="assets/gate-base.png" alt="">
+    <span class="gift__glow" aria-hidden="true"></span>
+    <img class="gift__lid" src="assets/gate-lid.png" alt="">
+  </div>
+  <p class="gate__sub">Tap the gift to open</p>
+  <div class="burst" id="burst" aria-hidden="true"></div>
+</section>
 
 <!-- SITE -->
 <main id="site" class="site">
@@ -87,6 +99,6 @@
 </div>
 
 <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false"><filter id="velvetEdge" x="-8%" y="-12%" width="116%" height="124%"><feTurbulence type="fractalNoise" baseFrequency="0.015 0.03" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
-<script src="./app.js?v=44"></script>
+<script src="./app.js?v=45"></script>
 </body>
 </html>

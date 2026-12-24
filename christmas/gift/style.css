@@ -129,3 +129,14 @@ img{display:block;max-width:100%}
   font:600 14px/1 var(--serif);text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .2s}
 .giftback:hover{background:rgba(248,240,224,.22)}
 @media (max-width:520px){.giftback{padding:8px 12px;font-size:13px}}
+
+/* intro without a password: tap anywhere to open */
+.gate{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gate__sub{position:relative;z-index:6;margin:10px 24px 0;font:600 14.5px/1.4 var(--serif);
+  color:rgba(248,240,224,.86);letter-spacing:.06em;text-align:center;
+  text-shadow:0 2px 8px rgba(0,0,0,.7);animation:subPulse 2.6s ease-in-out infinite}
+@keyframes subPulse{0%,100%{opacity:.7}50%{opacity:1}}
+.gate.is-opening .gate__sub{opacity:0;transition:opacity .3s}
+body.is-locked{overflow:hidden}
+body.is-locked .site{display:none}
+@media (prefers-reduced-motion:reduce){.gate__sub{animation:none}}

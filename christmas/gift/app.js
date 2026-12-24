@@ -131,4 +131,24 @@
   audio.addEventListener('play',function(){setPlaying(true)});
   audio.addEventListener('pause',function(){setPlaying(false)});
   audio.addEventListener('ended',function(){setPlaying(false)});
+  // intro: tap anywhere to open the gift (no password)
+  var gateEl=$('gate');
+  if(gateEl){
+    var opened=false;
+    var openGift=function(){
+      if(opened)return; opened=true;
+      gateEl.classList.add('is-opening');
+      burst();
+      window.setTimeout(function(){gateEl.classList.add('leave');},1000);
+      window.setTimeout(function(){
+        gateEl.style.display='none';
+        document.body.classList.remove('is-locked');
+        window.scrollTo(0,0);
+      },1620);
+    };
+    gateEl.addEventListener('click',openGift);
+    gateEl.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift();}
+    });
+  }
 })();
