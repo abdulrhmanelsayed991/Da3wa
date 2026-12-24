@@ -111,6 +111,107 @@ body{background:radial-gradient(70% 50% at 50% 0,#241A18,#080606 70%)}
 .letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
 .letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
  font-size:12.5px;color:#6C4A42}
+
+
+.xs-scene{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.xs-scene__i{position:absolute;inset:-4%;background-size:cover;background-position:center 42%;
+ transform:scale(1.06);animation:xs-scn 30s ease-in-out infinite alternate;
+ filter:saturate(1.04) brightness(.62) contrast(1.02)}
+@keyframes xs-scn{to{transform:scale(1.14) translateY(-2.2%)}}
+.xs-scene__v{position:absolute;inset:0;
+ background:linear-gradient(180deg,rgba(4,7,9,.62) 0%,rgba(4,7,9,.42) 26%,rgba(4,7,9,.74) 62%,var(--bg) 96%)}
+#invite{position:relative;z-index:2}
+.xs{position:relative;z-index:2;padding:36px 0 4px;width:100%}
+.xs .k{margin-bottom:4px}
+.xs .h{font-size:24px;margin-bottom:4px}
+.xs .s{line-height:1.8}
+
+/* ---- 3 message in a santa + gifts template ---- */
+.xs-slip{position:relative;margin-top:16px;padding:26px 18px 18px;border-radius:10px;
+ background:var(--paper);color:var(--paperink);
+ box-shadow:0 22px 46px rgba(0,0,0,.45),inset 0 0 0 1px rgba(0,0,0,.06);
+ background-image:radial-gradient(circle at 12% 8%,rgba(176,53,53,.07),transparent 42%),
+  radial-gradient(circle at 88% 92%,rgba(176,53,53,.07),transparent 42%)}
+.xs-slip:before{content:"";position:absolute;inset:7px;border-radius:6px;
+ border:1px dashed rgba(120,90,70,.34);pointer-events:none}
+.xs-slip svg.xs-santa{position:absolute;top:-30px;left:12px;width:64px;height:auto;
+ filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.xs-slip__to{font-size:12px;opacity:.66;margin-bottom:10px;padding-left:70px}
+.xs-slip p{font-size:15px;line-height:2;margin:0 0 9px}
+.xs-slip .xs-sg{margin-top:16px;font-weight:700;font-size:14px;color:#B03535}
+.xs-slip__gifts{position:relative;height:36px;margin-top:16px}
+.xs-gift{position:absolute;bottom:0;width:26px;height:22px;border-radius:2px;
+ background:linear-gradient(160deg,#C64A4A,#8E2A2A);box-shadow:0 6px 12px rgba(0,0,0,.28)}
+.xs-gift:before{content:"";position:absolute;left:50%;top:-4px;transform:translateX(-50%);
+ width:5px;height:30px;background:#E8CF9A}
+.xs-gift:after{content:"";position:absolute;left:50%;top:-7px;transform:translateX(-50%);
+ width:13px;height:9px;border:2px solid #E8CF9A;border-radius:50% 50% 0 0;border-bottom:0}
+.xs-gift--1{left:0;width:30px;height:26px;background:linear-gradient(160deg,#3E6B5A,#25473B)}
+.xs-gift--2{left:34px}
+.xs-gift--3{left:64px;width:22px;height:18px;background:linear-gradient(160deg,#E8CF9A,#C9A970)}
+
+/* ---- 4 song ---- */
+.xs-disc{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px;
+ border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+ backdrop-filter:blur(8px)}
+.xs-disc__art{position:relative;flex:0 0 auto;width:62px;height:62px;border-radius:50%;
+ background:repeating-radial-gradient(circle at 50% 50%,#1B1B1F 0 2px,#2A2A30 2px 4px);
+ display:grid;place-items:center;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+.xs-disc__art:after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;
+ background:var(--accent);opacity:.9}
+body.is-playing .xs-disc__art{animation:xs-spin 3.2s linear infinite}
+@keyframes xs-spin{to{transform:rotate(360deg)}}
+.xs-disc__b{position:relative;z-index:2;font-size:15px;color:#12161A}
+.xs-disc__meta{flex:1 1 auto;min-width:0}
+.xs-disc__meta b{display:block;font-size:15px;color:var(--ink);margin-bottom:2px}
+.xs-disc__meta span{font-size:11.5px;color:var(--soft)}
+.xs-bars{display:flex;align-items:flex-end;gap:3px;height:22px;flex:0 0 auto}
+.xs-bars i{width:3px;background:var(--accent);border-radius:2px;height:30%;opacity:.45}
+body.is-playing .xs-bars i{animation:xs-eq .9s ease-in-out infinite alternate;opacity:1}
+.xs-bars i:nth-child(2){animation-delay:.15s}.xs-bars i:nth-child(3){animation-delay:.3s}
+.xs-bars i:nth-child(4){animation-delay:.45s}
+@keyframes xs-eq{to{height:100%}}
+
+/* ---- 5 twelve months ---- */
+.xs-mo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.xs-mo__t{position:relative;margin:0;border-radius:9px;overflow:hidden;cursor:pointer;
+ box-shadow:0 10px 22px rgba(0,0,0,.38);transition:transform .25s ease}
+.xs-mo__t:active{transform:scale(.97)}
+.xs-mo__i{position:relative;aspect-ratio:4/5;background-size:cover;background-position:center}
+.xs-mo__i:after{content:"";position:absolute;inset:0;
+ background:linear-gradient(180deg,transparent 42%,rgba(0,0,0,.8))}
+.xs-mo__t figcaption{position:absolute;inset:auto 0 0 0;padding:7px 7px 8px;color:#fff}
+.xs-mo__t b{display:block;font-size:11.5px;line-height:1.3}
+.xs-mo__t span{display:block;font-size:9.5px;opacity:.84;line-height:1.4;outline:0}
+.xs-mo__t span:focus{background:rgba(255,255,255,.18);border-radius:4px}
+.xs-mo__hint{font-size:10.5px;color:var(--soft);margin-top:10px;text-align:center;opacity:.85}
+
+/* ---- 6 closing snow globe ---- */
+.xs-close{text-align:center;padding-bottom:24px}
+.xs-globe{position:relative;width:min(66vw,244px);margin:20px auto 0}
+.xs-globe__g{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;
+ background:radial-gradient(ellipse at 50% 97%,rgba(255,255,255,.55),rgba(255,255,255,.1) 34%,transparent 52%),
+ radial-gradient(circle at 50% 58%,rgba(120,182,220,.46),rgba(30,70,100,.66) 56%,rgba(8,22,38,.92));
+ border:1px solid rgba(214,238,255,.72);
+ box-shadow:inset 0 0 34px rgba(190,226,255,.3),inset 0 -18px 34px rgba(0,12,24,.55),
+  inset 0 14px 26px rgba(190,226,255,.16),0 24px 44px rgba(0,0,0,.55)}
+.xs-globe__g:after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
+ box-shadow:inset 0 0 0 2px rgba(226,244,255,.4),inset 0 0 26px rgba(200,232,255,.22)}
+.xs-globe__g:before{content:"";position:absolute;left:15%;top:9%;width:24%;height:15%;
+ border-radius:50%;background:rgba(255,255,255,.7);filter:blur(5px);transform:rotate(-24deg)}
+.xs-globe__snow{position:absolute;inset:0;pointer-events:none}
+.xs-globe__snow i{position:absolute;top:-10%;width:4px;height:4px;border-radius:50%;
+ background:rgba(255,255,255,.95);box-shadow:0 0 6px rgba(255,255,255,.8);animation:xs-gl 9s linear infinite}
+@keyframes xs-gl{0%{transform:translateY(-12%) translateX(0);opacity:0}
+ 12%{opacity:1}100%{transform:translateY(320%) translateX(9px);opacity:0}}
+.xs-globe__t{position:absolute;inset:0;z-index:3;display:grid;place-items:center;padding:22% 17%;
+ font-size:13px;line-height:1.95;color:#FBFDFF;text-align:center;font-weight:600;
+ text-shadow:0 2px 10px rgba(0,0,0,.75),0 0 22px rgba(0,0,0,.4);margin:0}
+.xs-globe__b{position:relative;width:64%;height:28px;margin:-10px auto 0;border-radius:0 0 12px 12px;
+ background:linear-gradient(180deg,#D7B87E,#8A6E3F);box-shadow:0 16px 26px rgba(0,0,0,.45)}
+.xs-globe__b:before{content:"";position:absolute;left:7%;right:7%;top:-9px;height:14px;
+ border-radius:7px 7px 0 0;background:linear-gradient(180deg,#EFDDB4,#C6A46A)}
+.xs-close .xs-sg{margin-top:20px;font-size:13px;color:var(--accent);font-weight:700}
 </style>
 </head>
 <body data-slug="kahk-night" data-deco="none" class="is-locked">
@@ -129,6 +230,7 @@ body{background:radial-gradient(70% 50% at 50% 0,#241A18,#080606 70%)}
   <p class="hint">باسورد التجربة: 1111</p>
 </div></section>
 <div id="invite" hidden>
+<div class="xs-scene" aria-hidden="true"><div class="xs-scene__i" style="background-image:url(/assets/img/x15-kahk-night.jpg)"></div><div class="xs-scene__v"></div></div>
 
 <header class="hero wrap">
   <p class="k">كريسمس · لمسة مصرية</p>
@@ -140,13 +242,63 @@ body{background:radial-gradient(70% 50% at 50% 0,#241A18,#080606 70%)}
 </section>
 <p class="cap" id="sCap">دوس على أي قطعة</p>
 <section class="letterwrap wrap">
-  <div id="sLetter" hidden><div class="card letter">
+  <div id="sLetter"><div class="card letter">
   <p>«البيت مش مكان، البيت انتِ.»</p>
   <p style="margin-top:10px">يا رب كل سنة ألاقيكي قاعدة في نفس المكان.</p>
   <p class="sg">بحبك يا ماما 🤍</p>
   <p class="cl">كل سنة وانتي سندي، يا أغلى الناس.</p>
 </div></div>
 </section>
+<section class="xs xs--santa"><div class="wrap">
+  <p class="k">رسالة الكارت</p>
+  <h2 class="h">من سانتا، ومعاه هدايا</h2>
+  <div class="xs-slip">
+    <svg class="xs-santa" viewBox="0 0 120 128" aria-hidden="true">
+  <ellipse cx="60" cy="118" rx="30" ry="6" fill="rgba(0,0,0,.14)"/>
+  <path d="M92 34c10 3 15 11 15 19 0 6-4 10-9 10 3-9 1-20-6-29z" fill="#B03535"/>
+  <circle cx="106" cy="30" r="8" fill="#FBF3E6"/>
+  <path d="M28 62c0-20 14-35 32-35s32 15 32 35z" fill="#B03535"/>
+  <rect x="24" y="60" width="72" height="12" rx="6" fill="#FBF3E6"/>
+  <circle cx="60" cy="82" r="21" fill="#F4CFAE"/>
+  <path d="M39 90c4 18 12 26 21 26s17-8 21-26c-6 7-13 10-21 10s-15-3-21-10z" fill="#FFFDF8"/>
+  <path d="M50 76c2-1 4-1 6 0" stroke="#3A2A22" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  <path d="M64 76c2-1 4-1 6 0" stroke="#3A2A22" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  <ellipse cx="60" cy="84" rx="5" ry="4.4" fill="#E68E7B"/>
+  <path d="M55 95c3 2 7 2 10 0" stroke="#D98C7C" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+</svg>
+    <p class="xs-slip__to">يا ماما</p>
+    <p>ريحة الكحك في البيت معناها إن السنة خلصت.</p><p>كل حاجة حلوة في حياتي بدأت من إيديك.</p><p>كل سنة وانتي في وسطنا، ومعانا، وسالمة.</p><p>كل سنة وانتي أحلى لمة في الدنيا.</p>
+    <p class="xs-sg">بحبك يا ماما 🤍</p>
+    <div class="xs-slip__gifts"><span class="xs-gift xs-gift--1"><i></i></span>
+<span class="xs-gift xs-gift--2"><i></i></span>
+<span class="xs-gift xs-gift--3"><i></i></span></div>
+  </div>
+</div></section><section class="xs xs--song"><div class="wrap">
+  <p class="k">الأغنية</p>
+  <div class="xs-disc">
+    <button class="xs-disc__art" type="button" data-play aria-label="شغّل الأغنية">
+      <span class="xs-disc__b">♪</span>
+    </button>
+    <div class="xs-disc__meta"><b>شباك النور</b><span>كمان ونور · دوس تسمع</span></div>
+    <div class="xs-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</div></section><section class="xs xs--months"><div class="wrap">
+  <p class="k">١٢ شهر</p>
+  <h2 class="h">سنة كاملة في صور</h2>
+  <p class="s">شهر شهر، من أول السنة لآخرها.</p>
+  <div class="xs-mo"><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15p-kahk-night-1.jpg)"></div><figcaption><b>يناير</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15m-03.jpg)"></div><figcaption><b>فبراير</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15m-10.jpg)"></div><figcaption><b>مارس</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15p-kahk-night-4.jpg)"></div><figcaption><b>أبريل</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15m-06.jpg)"></div><figcaption><b>مايو</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15-kahk-night.jpg)"></div><figcaption><b>يونيو</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15m-02.jpg)"></div><figcaption><b>يوليو</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15m-09.jpg)"></div><figcaption><b>أغسطس</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15p-kahk-night-3.jpg)"></div><figcaption><b>سبتمبر</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15m-05.jpg)"></div><figcaption><b>أكتوبر</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg|/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15m-12.jpg)"></div><figcaption><b>نوفمبر</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure><figure class="xs-mo__t" data-i="0" data-pool="/assets/img/x15m-01.jpg|/assets/img/x15m-02.jpg|/assets/img/x15m-03.jpg|/assets/img/x15m-04.jpg|/assets/img/x15m-05.jpg|/assets/img/x15m-06.jpg|/assets/img/x15m-07.jpg|/assets/img/x15m-08.jpg|/assets/img/x15m-09.jpg|/assets/img/x15m-10.jpg|/assets/img/x15m-11.jpg|/assets/img/x15m-12.jpg|/assets/img/x15-kahk-night.jpg|/assets/img/x15p-kahk-night-1.jpg|/assets/img/x15p-kahk-night-2.jpg|/assets/img/x15p-kahk-night-3.jpg|/assets/img/x15p-kahk-night-4.jpg|/assets/img/x15p-kahk-night-5.jpg"><div class="xs-mo__i" style="background-image:url(/assets/img/x15m-01.jpg)"></div><figcaption><b>ديسمبر</b><span contenteditable="true" spellcheck="false">اكتب الذكرى</span></figcaption></figure></div>
+  <p class="xs-mo__hint">دوس على أي صورة تغيّرها · والكلام اللي تحت الصورة تقدر تكتبه</p>
+</div></section><section class="xs xs--close"><div class="wrap xs-close">
+  <p class="k">وفي الآخر</p>
+  <div class="xs-globe">
+    <div class="xs-globe__g">
+      <div class="xs-globe__snow" aria-hidden="true"><i style="left:6%;animation-duration:6.0s;animation-delay:-0.0s;width:3px;height:3px"></i><i style="left:19%;animation-duration:7.6s;animation-delay:-1.9s;width:4px;height:4px"></i><i style="left:32%;animation-duration:9.2s;animation-delay:-3.8s;width:5px;height:5px"></i><i style="left:45%;animation-duration:10.8s;animation-delay:-5.7s;width:3px;height:3px"></i><i style="left:58%;animation-duration:12.4s;animation-delay:-7.6s;width:4px;height:4px"></i><i style="left:71%;animation-duration:6.0s;animation-delay:-0.5s;width:5px;height:5px"></i><i style="left:84%;animation-duration:7.6s;animation-delay:-2.4s;width:3px;height:3px"></i><i style="left:8%;animation-duration:9.2s;animation-delay:-4.3s;width:4px;height:4px"></i><i style="left:21%;animation-duration:10.8s;animation-delay:-6.2s;width:5px;height:5px"></i><i style="left:34%;animation-duration:12.4s;animation-delay:-8.1s;width:3px;height:3px"></i><i style="left:47%;animation-duration:6.0s;animation-delay:-1.0s;width:4px;height:4px"></i><i style="left:60%;animation-duration:7.6s;animation-delay:-2.9s;width:5px;height:5px"></i><i style="left:73%;animation-duration:9.2s;animation-delay:-4.8s;width:3px;height:3px"></i><i style="left:86%;animation-duration:10.8s;animation-delay:-6.7s;width:4px;height:4px"></i><i style="left:10%;animation-duration:12.4s;animation-delay:-8.6s;width:5px;height:5px"></i><i style="left:23%;animation-duration:6.0s;animation-delay:-1.5s;width:3px;height:3px"></i><i style="left:36%;animation-duration:7.6s;animation-delay:-3.4s;width:4px;height:4px"></i><i style="left:49%;animation-duration:9.2s;animation-delay:-5.3s;width:5px;height:5px"></i><i style="left:62%;animation-duration:10.8s;animation-delay:-7.2s;width:3px;height:3px"></i><i style="left:75%;animation-duration:12.4s;animation-delay:-0.1s;width:4px;height:4px"></i><i style="left:88%;animation-duration:6.0s;animation-delay:-2.0s;width:5px;height:5px"></i><i style="left:12%;animation-duration:7.6s;animation-delay:-3.9s;width:3px;height:3px"></i><i style="left:25%;animation-duration:9.2s;animation-delay:-5.8s;width:4px;height:4px"></i><i style="left:38%;animation-duration:10.8s;animation-delay:-7.7s;width:5px;height:5px"></i><i style="left:51%;animation-duration:12.4s;animation-delay:-0.6s;width:3px;height:3px"></i><i style="left:64%;animation-duration:6.0s;animation-delay:-2.5s;width:4px;height:4px"></i></div>
+      <p class="xs-globe__t">كل سنة وانتي سندي، يا أغلى الناس.</p>
+    </div>
+    <div class="xs-globe__b"></div>
+  </div>
+  <p class="xs-sg">بحبك يا ماما 🤍</p>
+</div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -232,6 +384,24 @@ body{background:radial-gradient(70% 50% at 50% 0,#241A18,#080606 70%)}
     audio.addEventListener('pause',function(){body.classList.remove('is-playing');});
   }
 })();
+
+(function(){
+  var tiles=document.querySelectorAll('.xs-mo__t');
+  for(var i=0;i<tiles.length;i++){
+    (function(f){
+      f.addEventListener('click',function(ev){
+        if(ev.target && ev.target.isContentEditable) return;
+        var pool=(f.getAttribute('data-pool')||'').split('|').filter(Boolean);
+        if(!pool.length) return;
+        var n=(parseInt(f.getAttribute('data-i')||'0',10)+1)%pool.length;
+        f.setAttribute('data-i',n);
+        var img=f.querySelector('.xs-mo__i');
+        if(img) img.style.backgroundImage='url("'+pool[n]+'")';
+      });
+    })(tiles[i]);
+  }
+})();
+
 
 (function(){
   var panes=[].slice.call(document.querySelectorAll('.panes i')),
