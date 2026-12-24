@@ -2,130 +2,395 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>حنين · كارت كريسمس مقفول · دعوة</title>
-<meta name="description" content="كارت كريسمس مقفول بكلمة سر — افتحه تلاقي رسالة، مزيكا، خمس صور وذكريات، ورسالة سرية. حنين.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حنين · كارت كريسمس · دعوة</title>
+<meta name="description" content="كارت كريسمس مقفول بكلمة سر — سبع شاشات: رسالة، ذكريات، أسباب، أغنية ورسالة سرية. حنين.">
 <meta name="theme-color" content="#1B1610">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/christmas/_kit/x15.css">
-<style>:root{--bg:#1B1610;--ink:#F0E4CF;--accent:#C9A45F;--paper:#F8F1E2;--paperink:#33291B;--soft:rgba(240,228,207,.66)}
-.gate{--hero:url('/assets/img/x15-film-memories.jpg')}
-.card__bow{color:#C9A45F}
-</style>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,'Tajawal',sans-serif);
+ line-height:1.7;-webkit-font-smoothing:antialiased;overflow:hidden}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,figure{margin:0}
+[hidden]{display:none!important}
+.shake{animation:shk .42s cubic-bezier(.36,.07,.19,.97)}
+@keyframes shk{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}
+ 30%,50%,70%{transform:translateX(-7px)}40%,60%{transform:translateX(7px)}}
+.deco{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.deco span{position:absolute;top:-6vh;animation-name:fall;animation-timing-function:linear;
+ animation-iteration-count:infinite}
+@keyframes fall{0%{transform:translateY(-8vh) rotate(0)}100%{transform:translateY(112vh) rotate(300deg)}}
+
+/* ---------- lock ---------- */
+.gate{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px 18px;
+ background:var(--gate-bg,var(--bg));overflow-y:auto}
+.gate__in{width:100%;max-width:360px;text-align:center;position:relative}
+.gate h1{font-family:var(--display,var(--font));font-size:32px;line-height:1.35;margin:10px 0 6px}
+.gate__art{width:66px;height:66px;margin:0 auto 14px;display:block;color:var(--accent);opacity:.92}
+.gate .k{font-size:10.5px;letter-spacing:.24em;color:var(--accent);text-transform:uppercase}
+.gate .s{font-size:12.5px;color:var(--soft);margin-bottom:20px}
+#gateForm{display:grid;gap:9px}
+#pw{background:var(--field,var(--paper));border:1px solid var(--fieldline,rgba(0,0,0,.2));
+ border-radius:var(--r,3px);padding:13px;text-align:center;font:inherit;color:var(--fieldink,var(--paperink));
+ letter-spacing:.32em;width:100%}
+#pw:focus{outline:0;border-color:var(--accent)}
+.btn{background:var(--accent);color:var(--accentink,#1B1208);padding:13px;border-radius:var(--r,3px);
+ font-weight:600;font-size:14px}
+.pw-err{color:#E08C8C;font-size:12.5px;margin-top:10px}
+.hint{font-size:10px;color:var(--soft);margin-top:14px;opacity:.8}
+.gate.gone{opacity:0;transform:scale(1.02);transition:.55s ease;pointer-events:none}
+
+/* ---------- deck ---------- */
+.app{height:100svh;display:flex;flex-direction:column;position:relative}
+@media (min-width:540px){
+  body{background:color-mix(in srgb,var(--bg) 70%,#000)}
+  .app{max-width:460px;margin:0 auto;height:100svh;
+   box-shadow:0 0 0 1px rgba(255,255,255,.07),0 30px 90px rgba(0,0,0,.65);overflow:hidden}
+  .gate{max-width:460px;margin:0 auto}
+}
+.deck{position:relative;flex:1;overflow:hidden}
+.scr{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;
+ padding:calc(18px + env(safe-area-inset-top)) 18px 18px;
+ display:flex;flex-direction:column;opacity:0;transform:translateX(var(--off,26px));
+ transition:opacity .42s ease,transform .48s cubic-bezier(.2,.7,.2,1);
+ pointer-events:none;will-change:transform}
+.scr.is-on{opacity:1;transform:none;pointer-events:auto}
+.scr.is-past{transform:translateX(calc(var(--off,26px) * -1))}
+.scr--flip{transform:rotateY(-14deg) scale(.97);transform-origin:right center}
+.scr--flip.is-past{transform:rotateY(14deg) scale(.97);transform-origin:left center}
+.scr--zoom{transform:scale(.94)}
+.scr__in{margin:auto 0;width:100%}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;
+ padding:10px 18px calc(12px + env(safe-area-inset-bottom));
+ background:linear-gradient(0deg,var(--navbg,rgba(0,0,0,.35)),transparent)}
+.nav__btn{font-size:12.5px;padding:10px 18px;border-radius:999px;border:1px solid var(--navline,rgba(255,255,255,.28));
+ background:var(--navbtn,rgba(255,255,255,.07));color:var(--ink);min-width:84px}
+.nav__btn[disabled]{opacity:.28}
+.dots{display:flex;gap:6px}
+.dots i{width:5px;height:5px;border-radius:50%;background:var(--soft);opacity:.45}
+.dots i.on{background:var(--accent);opacity:1;width:14px;border-radius:3px}
+
+/* ---------- shared screen bits ---------- */
+.eyebrow{font-size:10px;letter-spacing:.26em;color:var(--accent);text-transform:uppercase;text-align:center}
+.h-title{font-family:var(--display,var(--font));font-size:27px;line-height:1.4;text-align:center}
+.h-sub{font-size:11.5px;color:var(--soft);text-align:center;margin-top:6px}
+.paper{background:var(--paper);color:var(--paperink);border-radius:var(--pr,2px);
+ box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.foot{display:flex;gap:8px;justify-content:center;font-size:11px;color:var(--soft);margin-top:18px}
+/* hardening: nothing may blow the column out */
+.deck,.scr{overflow-x:hidden}
+.scr__in{max-width:100%;min-width:0}
+figure,img{max-width:100%}
+img{height:auto}
+.mm,.gr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.mm figure,.gr figure,.fn figure,.st figure,.pg2 figure{min-width:0}
+.lt__pic img,.mm img,.gr img,.fn img,.st img,.pg2 img{width:100%}
+.hand{font-family:'Amiri',serif}
+:root{--bg:#1B1610;--ink:#F0E4CF;--accent:#C9A45F;--accentink:#1A1208;--paper:#F8F1E2;--paperink:#33291B;--soft:rgba(240,228,207,.66);--display:'Alexandria';--font:'IBM Plex Sans Arabic';--navline:rgba(255,255,255,.26);--navbtn:rgba(255,255,255,.07);--navbg:rgba(0,0,0,.28);--pr:3px;--r:3px}
+
+.gate--bottom{align-items:flex-end}
+.gate--bottom .gate__in{padding-bottom:8px}
+.gate--card .gate__in{background:var(--paper);color:var(--paperink);padding:26px 20px 22px;border-radius:var(--pr,3px);
+ box-shadow:0 24px 50px rgba(0,0,0,.5);text-align:center}
+.gate--card .gate__in h1,.gate--card .gate__in .k,.gate--card .gate__in .s{color:inherit}
+.gate--card .gate__in .k{color:var(--accent)}
+.gate--card .gate__in .s{color:color-mix(in srgb,var(--paperink) 62%,transparent)}
+.gate--card .gate__in .hint{color:color-mix(in srgb,var(--paperink) 50%,transparent)}
+.gate--card #pw{background:#FFFDF7;color:var(--paperink);border-color:rgba(0,0,0,.18)}
+.gate--card .pw-err{color:#B3402F}
+
+
+.cov{position:relative;overflow:hidden}
+.cov > *:not(.cov__photo){position:relative;z-index:1}
+.cov__photo{position:fixed!important;inset:0;width:100%;height:100%;z-index:0;
+ background-size:cover;background-position:center;filter:saturate(1.04) contrast(1.02)}
+.cov__photo:after{content:"";position:absolute;inset:0;
+ background:radial-gradient(120% 90% at 50% 12%,rgba(0,0,0,.30),rgba(0,0,0,.66) 70%),
+            linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.7))}
+
+
+.cov--film{text-align:center}
+.reel{display:flex;justify-content:center;gap:16px;margin-bottom:18px}
+.reel span{width:44px;height:44px;border-radius:50%;border:6px solid color-mix(in srgb,var(--soft) 45%,transparent);
+ position:relative;animation:spin 7s linear infinite}
+.reel span:after{content:"";position:absolute;inset:32%;border-radius:50%;background:color-mix(in srgb,var(--soft) 45%,transparent)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.clap{position:relative;width:100%;max-width:320px;margin:0 auto;text-align:right}
+.clap__top{display:block;height:22px;border-radius:3px 3px 0 0;
+ background:repeating-linear-gradient(115deg,#111 0 12px,#E9E2D2 12px 24px)}
+.clap__body{display:block;background:var(--paper);color:var(--paperink);border-radius:0 0 3px 3px;
+ padding:26px 18px;box-shadow:0 20px 44px rgba(0,0,0,.5)}
+.clap__body b{display:block;font-family:var(--display);font-size:26px}
+.clap__body small{font-size:9px;letter-spacing:.2em;color:color-mix(in srgb,var(--paperink) 55%,transparent)}
+.cov__tap{margin-top:22px;font-size:12px;padding:11px 28px;border-radius:999px;
+ background:var(--accent);color:var(--accentink,#1B1208);font-weight:600}
+
+
+.pg{background:linear-gradient(170deg,#F1E3C8,#E2CFA8);color:#3B2A14;padding:28px 20px;border-radius:2px;
+ box-shadow:0 22px 46px rgba(0,0,0,.5);position:relative;
+ clip-path:polygon(0 2%,4% 0,96% 1%,100% 4%,99% 96%,95% 100%,4% 99%,0 95%)}
+.pg h2{font-family:'Amiri',serif;font-size:25px;margin-bottom:12px}
+.pg p{font-family:'Amiri',serif;font-size:17px;line-height:2;margin:9px 0}
+.pg__wax{position:absolute;bottom:-16px;right:22px;width:44px;height:44px;border-radius:50%;
+ background:#8E2F2A;display:grid;place-items:center;color:#F3D9B0;font-size:15px;
+ box-shadow:0 6px 14px rgba(0,0,0,.4)}
+
+
+.fn{position:relative;margin-top:26px;height:min(62vh,430px);overflow:hidden}
+.fn figure{position:absolute;left:50%;top:0;width:72%;margin:0;transform-origin:bottom center;
+ background:#FDF8EE;padding:7px 7px 12px;box-shadow:0 14px 30px rgba(0,0,0,.45);
+ transition:transform .5s cubic-bezier(.2,.7,.2,1);cursor:pointer}
+.fn figure:nth-child(1){transform:translateX(-50%) rotate(-16deg)}
+.fn figure:nth-child(2){transform:translateX(-50%) rotate(-8deg)}
+.fn figure:nth-child(3){transform:translateX(-50%) rotate(0deg)}
+.fn figure:nth-child(4){transform:translateX(-50%) rotate(8deg)}
+.fn figure:nth-child(5){transform:translateX(-50%) rotate(16deg)}
+.fn figure.top{transform:translateX(-50%) rotate(0deg) translateY(-14px) scale(1.03);z-index:6}
+.fn img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.fn figcaption{font-size:10px;color:#3A2A1E;text-align:center;padding-top:6px;font-family:'Amiri',serif}
+.fn__hint{font-size:10.5px;color:var(--soft);text-align:center;margin-top:10px}
+
+
+.rc{margin-top:20px;display:grid;gap:12px}
+.rc div{background:var(--paper);color:var(--paperink);padding:14px 16px;border-radius:2px;
+ box-shadow:0 10px 22px rgba(0,0,0,.35);font-family:'Amiri',serif;font-size:15.5px;line-height:1.8}
+.rc div:nth-child(odd){transform:rotate(-.8deg)}
+.rc div:nth-child(even){transform:rotate(.7deg)}
+.rc b{display:block;font-size:9px;letter-spacing:.2em;color:var(--accent);margin-bottom:6px;font-weight:400}
+
+
+.gm{margin-top:16px;text-align:center}
+.gm__horn{width:min(60vw,200px);aspect-ratio:1;margin:0 auto;border-radius:50% 50% 50% 50%;
+ background:conic-gradient(from 200deg,color-mix(in srgb,var(--accent) 70%,#000),var(--accent),color-mix(in srgb,var(--accent) 40%,#000));
+ clip-path:polygon(50% 0,100% 32%,100% 100%,0 100%,0 32%);opacity:.9;
+ display:grid;place-items:center;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.gm__horn img{width:44%;border-radius:50%;border:3px solid rgba(0,0,0,.4)}
+.gm__arm{width:2px;height:44px;background:var(--soft);margin:6px auto 0;opacity:.7}
+.gm__base{width:min(46vw,150px);height:12px;border-radius:4px;margin:0 auto;
+ background:linear-gradient(180deg,#4A3524,#241811)}
+.gm__meta{margin-top:14px}
+.gm__meta b{display:block;font-family:var(--display);font-size:18px}
+.gm__meta small{font-size:10.5px;color:var(--soft)}
+.gm button.gm__btn{margin-top:12px;padding:10px 24px;border-radius:999px;background:var(--accent);
+ color:var(--accentink,#1B1208);font-size:13px;font-weight:600}
+body.is-playing .gm__horn img{animation:spin 5s linear infinite}
+
+
+.rb{margin-top:22px;background:var(--paper);color:var(--paperink);border-radius:2px;padding:24px 20px;
+ box-shadow:0 20px 44px rgba(0,0,0,.45);position:relative;overflow:hidden;cursor:pointer}
+.rb:before{content:"";position:absolute;top:-40px;bottom:-40px;left:50%;width:26px;transform:translateX(-50%);
+ background:var(--accent);opacity:.9}
+.rb:after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(0);
+ width:64px;height:64px;border-radius:50%;border:10px solid var(--accent)}
+.rb b{position:relative;display:block;text-align:center;font-size:12px;color:color-mix(in srgb,var(--paperink) 60%,transparent)}
+.rb.open:before,.rb.open:after{opacity:0;transition:.5s}
+.rb__body{margin-top:14px;background:var(--paper);color:var(--paperink);border-radius:2px;padding:24px 20px;
+ box-shadow:0 18px 40px rgba(0,0,0,.45);animation:up .6s ease both}
+.rb__body p{font-family:'Amiri',serif;font-size:16.5px;line-height:1.95;margin:8px 0}
+.rb__body .sign{margin-top:14px;color:var(--accent);font-family:'Amiri',serif}
+
+
+.cl{position:relative;border-radius:6px;overflow:hidden;margin-top:6px}
+.cl img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.cl:after{content:"";position:absolute;inset:0;
+ background:linear-gradient(0deg,rgba(0,0,0,.82) 6%,rgba(0,0,0,.18) 52%,transparent)}
+.cl__in{position:absolute;left:0;right:0;bottom:0;padding:22px 20px;text-align:center;z-index:2}
+.cl__in b{display:block;font-family:var(--display);font-size:23px;color:#FFF7EA;line-height:1.45}
+.cl__in small{display:block;font-size:11px;color:rgba(255,247,234,.75);margin-top:8px}
+.cl__in .sign{margin-top:12px;font-size:14px;color:var(--accent);font-family:'Amiri',serif}
+
+body{background:radial-gradient(80% 50% at 50% 0,#2A1F16,#0E0B08 70%)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.06;
+ background-image:repeating-linear-gradient(90deg,#fff 0 1px,transparent 1px 3px)}</style>
 </head>
-<body data-slug="film-memories" data-deco="snow" class="is-locked">
-
-<section class="gate" id="gate">
-  <div class="gate__card">
-    <div class="gate__art"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
+<body data-slug="film-memories" data-deco="bokeh">
+<section class="gate " id="gate"><div class="gate__in">
+  <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
 <path d="M42 18h16M50 18v8"/><circle cx="50" cy="56" r="28"/>
-<path d="M32 46c6-6 12-6 18 0s12 6 18 0" opacity=".7"/><path d="M32 66c6-6 12-6 18 0s12 6 18 0" opacity=".7"/></svg></div>
-    <p class="kicker">كريسمس · حنين</p>
-    <h1>يا يوسف</h1>
-    <p class="gate__sub">الكارت مقفول بكلمة سر. اكتبها تفتحه.</p>
-    <form id="gateForm" data-pw="1111" autocomplete="off">
-      <input id="pw" type="text" inputmode="numeric" placeholder="الباسورد" aria-label="كلمة السر" autocomplete="off" spellcheck="false">
-      <button class="btn btn--solid" type="submit">افتح الكارت</button>
-    </form>
-    <p class="gate__err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
-    <p class="gate__hint">باسورد التجربة: <b>1111</b></p>
+<path d="M32 46c6-6 12-6 18 0s12 6 18 0" opacity=".7"/><path d="M32 66c6-6 12-6 18 0s12 6 18 0" opacity=".7"/></svg>
+  <p class="k">كريسمس · حنين</p>
+  <h1>يا يوسف</h1>
+  <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
+  <form id="gateForm" data-pw="1111" autocomplete="off" novalidate>
+    <input id="pw" type="password" inputmode="numeric" placeholder="كلمة السر"
+           aria-label="كلمة السر" autocomplete="off" spellcheck="false">
+    <button class="btn" type="submit">افتح الكارت</button>
+  </form>
+  <p class="pw-err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
+  <p class="hint">باسورد التجربة: 1111</p>
+</div></section>
+<div class="app">
+  <div class="deck" id="deck">
+<section class="scr scr--flip" aria-label="الغلاف"><div class="scr__in"><div class="cov cov--film"><div class="cov__photo" aria-hidden="true" style="background-image:url(/assets/img/x15c-film-memories.jpg)"></div>
+  <div class="reel"><span></span><span></span></div>
+  <div class="clap">
+    <span class="clap__top"></span>
+    <span class="clap__body"><b>يا يوسف</b><small>SCENE 24 · TAKE 1</small></span>
   </div>
-</section>
-
-<main id="invite" hidden>
-  <div class="wrap">
-
-    <section class="card reveal">
-      <svg class="card__bow" viewBox="0 0 160 90" aria-hidden="true">
-<path d="M80 44C62 16 22 14 22 34s38 26 58 10z" fill="currentColor"/>
-<path d="M80 44c18-28 58-30 58-10s-38 26-58 10z" fill="currentColor"/>
-<path d="M72 50 50 88l19-6 9-26z" fill="currentColor" opacity=".82"/>
-<path d="M88 50 110 88l-19-6-9-26z" fill="currentColor" opacity=".82"/>
-<ellipse cx="80" cy="45" rx="10" ry="9" fill="currentColor"/>
-<ellipse cx="80" cy="45" rx="4" ry="3.4" fill="rgba(0,0,0,.22)"/>
-</svg>
-      <p class="kicker">كريسمس · حنين</p>
-      <h1>يا يوسف</h1>
-      <p class="card__names">كل سنة واحنا سوا</p>
-      <div class="card__body">
-        <p>لقيت رول فيلم قديم، وفيه صورنا من سنين.</p>
-        <p>كل صورة فيها حكاية، وكل حكاية فيها انت.</p>
-        <p>الحنين حاجة غريبة، بيوجع وبيفرّح في نفس الوقت.</p>
-        <p>كل سنة واحنا بنعمل ذكريات جديدة تستاهل تتحفظ.</p>
-      </div>
-    </section>
-
-    <section class="music reveal">
-      <h2>مزيكا الكارت</h2>
-      <button class="vinyl" id="vinyl" type="button" aria-label="تشغيل المزيكا">
-        <span class="vinyl__label"><span>لـ يوسف</span></span>
-      </button>
-      <p class="music__hint">دوس على الأسطوانة تشغّل أو توقف</p>
-      <audio id="audio" src="/assets/audio/x15-film-memories.mp3" loop preload="metadata"></audio>
-    </section>
-
-    <section class="album">
-      <h2 class="reveal">صور وذكريات</h2>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">الفيلم</figcaption>
-        <div class="memory__frame" style="--tilt:-1.4deg">
-          <img src="/assets/img/x15p-film-memories-1.jpg" alt="الفيلم" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">صورة قديمة</figcaption>
-        <div class="memory__frame" style="--tilt:1.2deg">
-          <img src="/assets/img/x15p-film-memories-2.jpg" alt="صورة قديمة" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">الكاميرا</figcaption>
-        <div class="memory__frame" style="--tilt:-1.4deg">
-          <img src="/assets/img/x15p-film-memories-3.jpg" alt="الكاميرا" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">ألبوم</figcaption>
-        <div class="memory__frame" style="--tilt:1.2deg">
-          <img src="/assets/img/x15p-film-memories-4.jpg" alt="ألبوم" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">لمعة</figcaption>
-        <div class="memory__frame" style="--tilt:-1.4deg">
-          <img src="/assets/img/x15p-film-memories-5.jpg" alt="لمعة" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-    </section>
-
-    <section class="secret reveal">
-      <h2>رسالة سرية</h2>
-      <button class="gift" id="gift" type="button" aria-expanded="false">
-        <svg viewBox="0 0 200 200" aria-hidden="true">
-<rect x="30" y="76" width="140" height="106" rx="8" fill="currentColor" opacity=".9"/>
-<rect x="22" y="56" width="156" height="26" rx="6" fill="currentColor"/>
-<rect x="90" y="56" width="20" height="126" fill="#F6E9D2" opacity=".85"/>
-<rect x="30" y="116" width="140" height="14" fill="#F6E9D2" opacity=".35"/>
-<path d="M100 56C70 22 46 44 82 56c-36 10-16 26 18 4 34 22 54 6 18-4 36-12 12-34-18 0z" fill="#F6E9D2" opacity=".9"/>
-<circle cx="100" cy="56" r="8" fill="#F6E9D2"/></svg>
-        <span class="gift__hint">دوس تفتح</span>
-      </button>
-      <div class="letter" id="letter" hidden>
-        <span class="letter__seal">♥</span>
-          <p>«أحلى صور عندي هي اللي مش موجودة في أي ألبوم.»</p>
-          <p>بحبك من أول صورة، ولحد آخر صورة.</p>
-        <div class="letter__sign">ذكرياتنا ❤️</div>
-      </div>
-    </section>
-
-    <footer class="foot">
-      <a href="/christmas/">كل الكروت</a>
-      <a href="/christmas/kahk-night/">شوف كمان: لمسة مصرية</a>
-    </footer>
+  <button class="cov__tap" data-open type="button">ابدأ الفيلم</button>
+</div></div></section>
+<section class="scr scr--flip" aria-label="الجواب"><div class="scr__in"><p class="eyebrow">رسالة قديمة</p>
+<h2 class="h-title">يا يوسف</h2>
+<div class="pg" style="margin-top:22px">
+  <h2>حنين</h2>
+  <p>لقيت رول فيلم قديم، وفيه صورنا من سنين.</p><p>كل صورة فيها حكاية، وكل حكاية فيها انت.</p><p>الحنين حاجة غريبة، بيوجع وبيفرّح في نفس الوقت.</p><p>كل سنة واحنا بنعمل ذكريات جديدة تستاهل تتحفظ.</p>
+  <span class="pg__wax">✦</span>
+</div>
+<p style="font-size:11px;color:var(--soft);margin-top:22px;text-align:center">الفيلم</p></div></section>
+<section class="scr scr--flip" aria-label="الذكريات"><div class="scr__in"><p class="eyebrow">مروحة ذكريات</p>
+<h2 class="h-title">حنين</h2>
+<div class="fn" id="fan"><figure><img src="/assets/img/x15p-film-memories-1.jpg" alt="الفيلم" loading="lazy" width="1200" height="1500"><figcaption>الفيلم</figcaption></figure><figure><img src="/assets/img/x15p-film-memories-2.jpg" alt="صورة قديمة" loading="lazy" width="1200" height="1500"><figcaption>صورة قديمة</figcaption></figure><figure><img src="/assets/img/x15p-film-memories-3.jpg" alt="الكاميرا" loading="lazy" width="1200" height="1500"><figcaption>الكاميرا</figcaption></figure><figure><img src="/assets/img/x15p-film-memories-4.jpg" alt="ألبوم" loading="lazy" width="1200" height="1500"><figcaption>ألبوم</figcaption></figure><figure><img src="/assets/img/x15p-film-memories-5.jpg" alt="لمعة" loading="lazy" width="1200" height="1500"><figcaption>لمعة</figcaption></figure></div>
+<p class="fn__hint">دوس على صورة تجيبها قدام</p></div></section>
+<section class="scr scr--flip" aria-label="الأسباب"><div class="scr__in"><p class="eyebrow">ورقات صغيرة</p>
+<h2 class="h-title">أسباب بحبك</h2>
+<div class="rc"><div><b>سبب ١</b>بتفكرني بأحلى أيام</div><div><b>سبب ٢</b>بتفضل صاحبي قبل أي حاجة</div><div><b>سبب ٣</b>بتفتكر تفاصيل أنا نسيتها</div><div><b>سبب ٤</b>بتخلي الذكرى الجديدة أحلى من القديمة</div></div></div></section>
+<section class="scr scr--flip" aria-label="الأغنية"><div class="scr__in"><p class="eyebrow">جرامافون</p>
+<h2 class="h-title">حنين</h2>
+<div class="gm">
+  <div class="gm__horn"><img src="/assets/img/x15p-film-memories-2.jpg" alt=""></div>
+  <div class="gm__arm"></div><div class="gm__base"></div>
+  <div class="gm__meta"><b>لـ يوسف</b><small>لـ يوسف</small></div>
+  <button class="gm__btn" data-play type="button">▶ شغّل / وقّف</button>
+</div></div></section>
+<section class="scr scr--flip" aria-label="الرسالة السرية"><div class="scr__in"><p class="eyebrow">مقفول بشريط</p>
+<h2 class="h-title">رسالة سرية</h2>
+<div class="rbwrap" id="secret">
+  <div class="rb" role="button" tabindex="0" data-secret><b>اسحب الشريط</b></div>
+  <div class="rb__body" hidden><p>«أحلى صور عندي هي اللي مش موجودة في أي ألبوم.»</p><p>بحبك من أول صورة، ولحد آخر صورة.</p><p class="sign">ذكرياتنا ❤️</p></div>
+</div></div></section>
+<section class="scr scr--flip" aria-label="الختام"><div class="scr__in"><div class="cl">
+  <img src="/assets/img/x15p-film-memories-5.jpg" alt="" loading="lazy" width="1200" height="1500">
+  <div class="cl__in">
+    <b>الفيلم لسه طويل، وأحلى مشاهده جاية.</b>
+    <small>كريسمس · حنين</small>
+    <p class="sign">ذكرياتنا ❤️</p>
   </div>
-</main>
+</div>
+<footer class="foot"><a href="/christmas/">كل الكروت</a><span>·</span><a href="/christmas/kahk-night/">لمسة مصرية</a></footer></div></section>
+  </div>
+  <nav class="nav" id="nav">
+    <button class="nav__btn" id="prevBtn" type="button">اللي فات</button>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <button class="nav__btn" id="nextBtn" type="button">التالي</button>
+  </nav>
+</div>
+<audio id="audio" src="/assets/audio/x15-film-memories.mp3" loop preload="metadata"></audio>
+<script>
+(function(){
+  var body=document.body, gate=document.getElementById('gate'),
+      form=document.getElementById('gateForm'), pw=document.getElementById('pw'),
+      err=document.getElementById('err'), audio=document.getElementById('audio'),
+      deck=document.getElementById('deck'), nav=document.getElementById('nav'),
+      next=document.getElementById('nextBtn'), prev=document.getElementById('prevBtn'),
+      dots=document.getElementById('dots'), slug=body.getAttribute('data-slug'),
+      scr=[].slice.call(document.querySelectorAll('.scr')), i=0, key='da3wa-x15-'+slug;
 
-<script src="/christmas/_kit/x15.js" defer></script>
+  function deco(){
+    var kind=body.getAttribute('data-deco')||'snow';
+    var sets={snow:['❄','✦','•','❅'],stars:['✦','·','✧','✩'],bokeh:['●','•','◦'],
+              confetti:['❄','✦','✧','·']};
+    var g=sets[kind]||sets.snow, box=document.createElement('div');
+    box.className='deco';box.setAttribute('aria-hidden','true');
+    for(var n=0;n<20;n++){
+      var s=document.createElement('span');
+      s.textContent=g[n%g.length];
+      s.style.left=(Math.random()*100).toFixed(2)+'vw';
+      s.style.fontSize=(9+Math.random()*12).toFixed(1)+'px';
+      s.style.animationDuration=(12+Math.random()*13).toFixed(2)+'s';
+      s.style.animationDelay=(-Math.random()*16).toFixed(2)+'s';
+      s.style.opacity=(.2+Math.random()*.5).toFixed(2);
+      box.appendChild(s);
+    }
+    body.appendChild(box);
+  }
+
+  function paint(){
+    scr.forEach(function(s,n){
+      s.classList.toggle('is-on',n===i);
+      s.classList.toggle('is-past',n<i);
+      if(n===i){s.scrollTop=0;}
+    });
+    [].forEach.call(dots.children,function(d,n){d.classList.toggle('on',n===i);});
+    prev.disabled=i===0; next.disabled=i===scr.length-1;
+    if(i===scr.length-1){next.textContent='خلص';}else{next.textContent='التالي';}
+    var ev=new CustomEvent('screen',{detail:{i:i}});
+    document.dispatchEvent(ev);
+  }
+  function go(n){ i=Math.max(0,Math.min(scr.length-1,n)); paint(); }
+
+  function start(remember){
+    if(remember){try{sessionStorage.setItem(key,'1');}catch(e){}}
+    gate.classList.add('gone'); setTimeout(function(){gate.style.display='none';},560);
+    deco(); paint();
+    window.scrollTo(0,0);
+  }
+
+  scr.forEach(function(){var d=document.createElement('i');dots.appendChild(d);});
+  [].forEach.call(dots.children,function(d,n){d.addEventListener('click',function(){go(n);});});
+  next.addEventListener('click',function(){go(i+1);});
+  prev.addEventListener('click',function(){go(i-1);});
+
+  document.addEventListener('click',function(e){
+    var o=e.target.closest('[data-open]');
+    if(o){go(i+1);return;}
+    var s=e.target.closest('[data-secret]');
+    if(s){
+      var box=s.closest('.sx,.rb,.bb,.fd')||s.parentElement;
+      var body=box.querySelector('.sx__body,.rb__body,.bb__body,.fd__body');
+      if(body){body.hidden=false;box.classList.add('open');s.classList.add('open');}
+      return;
+    }
+    var f=e.target.closest('.fn figure');
+    if(f){
+      [].forEach.call(f.parentElement.children,function(o){o.classList.remove('top');});
+      f.classList.add('top');
+    }
+    var p=e.target.closest('[data-play]');
+    if(p&&audio){
+      if(audio.paused){audio.play().then(function(){body.classList.add('is-playing');}).catch(function(){});}
+      else{audio.pause();}
+    }
+  });
+
+  /* swipe */
+  var sx=0, sy=0, tracking=false;
+  deck.addEventListener('touchstart',function(e){
+    if(e.touches.length!==1)return; tracking=true;
+    sx=e.touches[0].clientX; sy=e.touches[0].clientY;
+  },{passive:true});
+  deck.addEventListener('touchend',function(e){
+    if(!tracking)return; tracking=false;
+    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
+    if(Math.abs(dx)<52||Math.abs(dy)>Math.abs(dx)*1.4)return;
+    if(dx<0){go(i+1);}else{go(i-1);}
+  },{passive:true});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft')go(i+1);
+    if(e.key==='ArrowRight')go(i-1);
+  });
+
+  if(form){
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var want=form.getAttribute('data-pw')||'', got=(pw.value||'').trim();
+      if(got===want){ if(err)err.hidden=true; start(true); }
+      else{ if(err)err.hidden=false;
+        gate.classList.remove('shake'); void gate.offsetWidth; gate.classList.add('shake');
+        try{pw.select();}catch(e){} }
+    });
+  }
+  if(audio){
+    audio.addEventListener('play',function(){body.classList.add('is-playing');});
+    audio.addEventListener('pause',function(){body.classList.remove('is-playing');});
+  }
+  var done=false; try{done=sessionStorage.getItem(key)==='1';}catch(e){}
+  if(done){start(false);} else {if(pw)setTimeout(function(){pw.focus();},420);}
+})();
+</script>
 </body>
 </html>

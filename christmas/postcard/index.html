@@ -2,130 +2,396 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بريد قديم · كارت كريسمس مقفول · دعوة</title>
-<meta name="description" content="كارت كريسمس مقفول بكلمة سر — افتحه تلاقي رسالة، مزيكا، خمس صور وذكريات، ورسالة سرية. بريد قديم.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بريد قديم · كارت كريسمس · دعوة</title>
+<meta name="description" content="كارت كريسمس مقفول بكلمة سر — سبع شاشات: رسالة، ذكريات، أسباب، أغنية ورسالة سرية. بريد قديم.">
 <meta name="theme-color" content="#181410">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/christmas/_kit/x15.css">
-<style>:root{--bg:#181410;--ink:#F0E6D5;--accent:#B9986A;--paper:#FAF4E7;--paperink:#2E2519;--soft:rgba(240,230,213,.66)}
-.gate{--hero:url('/assets/img/x15-postcard.jpg')}
-.card__bow{color:#B9986A}
-</style>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font,'Tajawal',sans-serif);
+ line-height:1.7;-webkit-font-smoothing:antialiased;overflow:hidden}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,figure{margin:0}
+[hidden]{display:none!important}
+.shake{animation:shk .42s cubic-bezier(.36,.07,.19,.97)}
+@keyframes shk{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}
+ 30%,50%,70%{transform:translateX(-7px)}40%,60%{transform:translateX(7px)}}
+.deco{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.deco span{position:absolute;top:-6vh;animation-name:fall;animation-timing-function:linear;
+ animation-iteration-count:infinite}
+@keyframes fall{0%{transform:translateY(-8vh) rotate(0)}100%{transform:translateY(112vh) rotate(300deg)}}
+
+/* ---------- lock ---------- */
+.gate{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px 18px;
+ background:var(--gate-bg,var(--bg));overflow-y:auto}
+.gate__in{width:100%;max-width:360px;text-align:center;position:relative}
+.gate h1{font-family:var(--display,var(--font));font-size:32px;line-height:1.35;margin:10px 0 6px}
+.gate__art{width:66px;height:66px;margin:0 auto 14px;display:block;color:var(--accent);opacity:.92}
+.gate .k{font-size:10.5px;letter-spacing:.24em;color:var(--accent);text-transform:uppercase}
+.gate .s{font-size:12.5px;color:var(--soft);margin-bottom:20px}
+#gateForm{display:grid;gap:9px}
+#pw{background:var(--field,var(--paper));border:1px solid var(--fieldline,rgba(0,0,0,.2));
+ border-radius:var(--r,3px);padding:13px;text-align:center;font:inherit;color:var(--fieldink,var(--paperink));
+ letter-spacing:.32em;width:100%}
+#pw:focus{outline:0;border-color:var(--accent)}
+.btn{background:var(--accent);color:var(--accentink,#1B1208);padding:13px;border-radius:var(--r,3px);
+ font-weight:600;font-size:14px}
+.pw-err{color:#E08C8C;font-size:12.5px;margin-top:10px}
+.hint{font-size:10px;color:var(--soft);margin-top:14px;opacity:.8}
+.gate.gone{opacity:0;transform:scale(1.02);transition:.55s ease;pointer-events:none}
+
+/* ---------- deck ---------- */
+.app{height:100svh;display:flex;flex-direction:column;position:relative}
+@media (min-width:540px){
+  body{background:color-mix(in srgb,var(--bg) 70%,#000)}
+  .app{max-width:460px;margin:0 auto;height:100svh;
+   box-shadow:0 0 0 1px rgba(255,255,255,.07),0 30px 90px rgba(0,0,0,.65);overflow:hidden}
+  .gate{max-width:460px;margin:0 auto}
+}
+.deck{position:relative;flex:1;overflow:hidden}
+.scr{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;
+ padding:calc(18px + env(safe-area-inset-top)) 18px 18px;
+ display:flex;flex-direction:column;opacity:0;transform:translateX(var(--off,26px));
+ transition:opacity .42s ease,transform .48s cubic-bezier(.2,.7,.2,1);
+ pointer-events:none;will-change:transform}
+.scr.is-on{opacity:1;transform:none;pointer-events:auto}
+.scr.is-past{transform:translateX(calc(var(--off,26px) * -1))}
+.scr--flip{transform:rotateY(-14deg) scale(.97);transform-origin:right center}
+.scr--flip.is-past{transform:rotateY(14deg) scale(.97);transform-origin:left center}
+.scr--zoom{transform:scale(.94)}
+.scr__in{margin:auto 0;width:100%}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;
+ padding:10px 18px calc(12px + env(safe-area-inset-bottom));
+ background:linear-gradient(0deg,var(--navbg,rgba(0,0,0,.35)),transparent)}
+.nav__btn{font-size:12.5px;padding:10px 18px;border-radius:999px;border:1px solid var(--navline,rgba(255,255,255,.28));
+ background:var(--navbtn,rgba(255,255,255,.07));color:var(--ink);min-width:84px}
+.nav__btn[disabled]{opacity:.28}
+.dots{display:flex;gap:6px}
+.dots i{width:5px;height:5px;border-radius:50%;background:var(--soft);opacity:.45}
+.dots i.on{background:var(--accent);opacity:1;width:14px;border-radius:3px}
+
+/* ---------- shared screen bits ---------- */
+.eyebrow{font-size:10px;letter-spacing:.26em;color:var(--accent);text-transform:uppercase;text-align:center}
+.h-title{font-family:var(--display,var(--font));font-size:27px;line-height:1.4;text-align:center}
+.h-sub{font-size:11.5px;color:var(--soft);text-align:center;margin-top:6px}
+.paper{background:var(--paper);color:var(--paperink);border-radius:var(--pr,2px);
+ box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.foot{display:flex;gap:8px;justify-content:center;font-size:11px;color:var(--soft);margin-top:18px}
+/* hardening: nothing may blow the column out */
+.deck,.scr{overflow-x:hidden}
+.scr__in{max-width:100%;min-width:0}
+figure,img{max-width:100%}
+img{height:auto}
+.mm,.gr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.mm figure,.gr figure,.fn figure,.st figure,.pg2 figure{min-width:0}
+.lt__pic img,.mm img,.gr img,.fn img,.st img,.pg2 img{width:100%}
+.hand{font-family:'Amiri',serif}
+:root{--bg:#181410;--ink:#F0E6D5;--accent:#B9986A;--accentink:#1B2A31;--paper:#FAF4E7;--paperink:#2E2519;--soft:rgba(240,230,213,.66);--display:'Amiri';--font:'IBM Plex Sans Arabic';--navline:rgba(255,255,255,.26);--navbtn:rgba(255,255,255,.07);--navbg:rgba(0,0,0,.28);--pr:3px;--r:3px}
+
+.gate--bottom{align-items:flex-end}
+.gate--bottom .gate__in{padding-bottom:8px}
+.gate--card .gate__in{background:var(--paper);color:var(--paperink);padding:26px 20px 22px;border-radius:var(--pr,3px);
+ box-shadow:0 24px 50px rgba(0,0,0,.5);text-align:center}
+.gate--card .gate__in h1,.gate--card .gate__in .k,.gate--card .gate__in .s{color:inherit}
+.gate--card .gate__in .k{color:var(--accent)}
+.gate--card .gate__in .s{color:color-mix(in srgb,var(--paperink) 62%,transparent)}
+.gate--card .gate__in .hint{color:color-mix(in srgb,var(--paperink) 50%,transparent)}
+.gate--card #pw{background:#FFFDF7;color:var(--paperink);border-color:rgba(0,0,0,.18)}
+.gate--card .pw-err{color:#B3402F}
+
+
+.cov{position:relative;overflow:hidden}
+.cov > *:not(.cov__photo){position:relative;z-index:1}
+.cov__photo{position:fixed!important;inset:0;width:100%;height:100%;z-index:0;
+ background-size:cover;background-position:center;filter:saturate(1.04) contrast(1.02)}
+.cov__photo:after{content:"";position:absolute;inset:0;
+ background:radial-gradient(120% 90% at 50% 12%,rgba(0,0,0,.30),rgba(0,0,0,.66) 70%),
+            linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.7))}
+
+
+.cov--post{text-align:center}
+.pc{display:flex;background:var(--paper);color:var(--paperink);border-radius:2px;overflow:hidden;
+ box-shadow:0 20px 44px rgba(0,0,0,.5);transform:rotate(-1.4deg)}
+.pc__pic{position:relative;width:46%;min-height:170px;background:linear-gradient(180deg,#22303A,#101A22)}
+.pc__sky{position:absolute;inset:0;background:radial-gradient(circle at 60% 22%,rgba(255,235,200,.55),transparent 40%)}
+.pc__hill{position:absolute;left:-10%;right:-10%;bottom:0;height:52%;
+ background:radial-gradient(60% 100% at 40% 100%,#E8F1F6,#9FB6C4);border-radius:50% 50% 0 0}
+.pc__side{flex:1;padding:14px 12px;position:relative;text-align:right}
+.pc__stamp{display:inline-grid;place-items:center;width:34px;height:40px;
+ border:1px dashed color-mix(in srgb,var(--accent) 60%,transparent);color:var(--accent);font-size:12px}
+.pc__stamp small{font-size:7px;letter-spacing:.1em}
+.pc__lines{display:block;height:52px;margin:10px 0;background:repeating-linear-gradient(180deg,transparent 0 11px,rgba(0,0,0,.18) 11px 12px)}
+.pc__side b{font-family:var(--display);font-size:19px}
+.cov__tap{margin-top:20px;font-size:12px;padding:11px 28px;border-radius:999px;
+ background:var(--accent);color:var(--accentink,#1B1208);font-weight:600}
+
+
+.kr{background:linear-gradient(170deg,#C8A87C,#B08F63);color:#3A2A18;padding:26px 20px;
+ border-radius:2px;box-shadow:0 20px 40px rgba(0,0,0,.45);position:relative}
+.kr:before,.kr:after{content:"";position:absolute;width:64px;height:22px;background:rgba(255,255,255,.35);
+ box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.kr:before{top:-8px;right:18px;transform:rotate(-4deg)}
+.kr:after{bottom:-8px;left:18px;transform:rotate(3deg)}
+.kr h2{font-family:'Amiri',serif;font-size:24px;margin-bottom:12px}
+.kr p{font-family:'Amiri',serif;font-size:17px;line-height:2;margin:9px 0}
+.kr__stamp{position:absolute;top:12px;left:12px;width:44px;height:44px;border-radius:50%;
+ border:1.5px dashed rgba(58,42,24,.55);display:grid;place-items:center;font-size:8px;text-align:center;
+ line-height:1.1;transform:rotate(-12deg)}
+
+
+.st{margin-top:20px;background:#111;padding:10px;border-radius:3px;overflow-x:auto;
+ display:flex;gap:8px;scroll-snap-type:x mandatory;box-shadow:0 16px 34px rgba(0,0,0,.5)}
+.st figure{flex:0 0 62%;margin:0;scroll-snap-align:center;position:relative}
+.st img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.st figcaption{font-size:10px;color:#EDE6D6;padding-top:6px;text-align:center}
+.st:before,.st:after{content:"";position:absolute;top:0;bottom:0;width:12px;
+ background:repeating-linear-gradient(180deg,transparent 0 8px,#EDE6D6 8px 16px);opacity:.25}
+.st:before{left:2px}.st:after{right:2px}
+
+
+.rc{margin-top:20px;display:grid;gap:12px}
+.rc div{background:var(--paper);color:var(--paperink);padding:14px 16px;border-radius:2px;
+ box-shadow:0 10px 22px rgba(0,0,0,.35);font-family:'Amiri',serif;font-size:15.5px;line-height:1.8}
+.rc div:nth-child(odd){transform:rotate(-.8deg)}
+.rc div:nth-child(even){transform:rotate(.7deg)}
+.rc b{display:block;font-size:9px;letter-spacing:.2em;color:var(--accent);margin-bottom:6px;font-weight:400}
+
+
+.rd{margin-top:18px;background:linear-gradient(170deg,#2A1F17,#150F0A);border-radius:14px;padding:16px;
+ border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.rd__grill{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin-bottom:12px}
+.rd__grill i{height:26px;border-radius:2px;background:rgba(255,255,255,.07)}
+.rd__row{display:flex;align-items:center;gap:12px}
+.rd__row img{width:64px;height:64px;object-fit:cover;border-radius:4px}
+.rd__meta{flex:1;text-align:right}
+.rd__meta b{display:block;font-size:13px}
+.rd__meta small{font-size:9.5px;color:var(--soft)}
+.rd__knob{width:34px;height:34px;border-radius:50%;border:2px solid var(--accent);position:relative}
+.rd__knob:after{content:"";position:absolute;top:3px;left:50%;width:2px;height:12px;background:var(--accent);transform:translateX(-50%)}
+body.is-playing .rd__knob{animation:spin 3s linear infinite}
+.rd button.rd__btn{width:100%;margin-top:12px;padding:10px;border-radius:8px;background:var(--accent);
+ color:var(--accentink,#1B1208);font-size:13px;font-weight:600}
+
+
+.rb{margin-top:22px;background:var(--paper);color:var(--paperink);border-radius:2px;padding:24px 20px;
+ box-shadow:0 20px 44px rgba(0,0,0,.45);position:relative;overflow:hidden;cursor:pointer}
+.rb:before{content:"";position:absolute;top:-40px;bottom:-40px;left:50%;width:26px;transform:translateX(-50%);
+ background:var(--accent);opacity:.9}
+.rb:after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(0);
+ width:64px;height:64px;border-radius:50%;border:10px solid var(--accent)}
+.rb b{position:relative;display:block;text-align:center;font-size:12px;color:color-mix(in srgb,var(--paperink) 60%,transparent)}
+.rb.open:before,.rb.open:after{opacity:0;transition:.5s}
+.rb__body{margin-top:14px;background:var(--paper);color:var(--paperink);border-radius:2px;padding:24px 20px;
+ box-shadow:0 18px 40px rgba(0,0,0,.45);animation:up .6s ease both}
+.rb__body p{font-family:'Amiri',serif;font-size:16.5px;line-height:1.95;margin:8px 0}
+.rb__body .sign{margin-top:14px;color:var(--accent);font-family:'Amiri',serif}
+
+
+.cs{margin-top:4px}
+.cs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.cs__txt{margin-top:16px;text-align:center}
+.cs__txt b{display:block;font-family:var(--display);font-size:22px;line-height:1.5}
+.cs__txt small{display:block;font-size:10.5px;color:var(--soft);margin-top:8px}
+.cs__txt .sign{font-family:'Amiri',serif;color:var(--accent);margin-top:12px;font-size:14px}
+
+body{background:radial-gradient(90% 60% at 50% 0,#22333D,#0C161B 70%)}</style>
 </head>
-<body data-slug="postcard" data-deco="snow" class="is-locked">
-
-<section class="gate" id="gate">
-  <div class="gate__card">
-    <div class="gate__art"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
+<body data-slug="postcard" data-deco="snow">
+<section class="gate gate--card" id="gate"><div class="gate__in">
+  <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
 <path d="M50 12v8"/><circle cx="50" cy="52" r="26"/><path d="M50 26c-6 6-6 12 0 18 6-6 6-12 0-18z"/>
-<path d="M28 40h44" opacity=".5"/><path d="M30 62h40" opacity=".5"/></svg></div>
-    <p class="kicker">كريسمس · بريد قديم</p>
-    <h1>يا أحمد</h1>
-    <p class="gate__sub">الكارت مقفول بكلمة سر. اكتبها تفتحه.</p>
-    <form id="gateForm" data-pw="1111" autocomplete="off">
-      <input id="pw" type="text" inputmode="numeric" placeholder="الباسورد" aria-label="كلمة السر" autocomplete="off" spellcheck="false">
-      <button class="btn btn--solid" type="submit">افتح الكارت</button>
-    </form>
-    <p class="gate__err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
-    <p class="gate__hint">باسورد التجربة: <b>1111</b></p>
+<path d="M28 40h44" opacity=".5"/><path d="M30 62h40" opacity=".5"/></svg>
+  <p class="k">كريسمس · بريد قديم</p>
+  <h1>يا أحمد</h1>
+  <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
+  <form id="gateForm" data-pw="1111" autocomplete="off" novalidate>
+    <input id="pw" type="password" inputmode="numeric" placeholder="كلمة السر"
+           aria-label="كلمة السر" autocomplete="off" spellcheck="false">
+    <button class="btn" type="submit">افتح الكارت</button>
+  </form>
+  <p class="pw-err" id="err" hidden>الباسورد غلط — جرّب تاني</p>
+  <p class="hint">باسورد التجربة: 1111</p>
+</div></section>
+<div class="app">
+  <div class="deck" id="deck">
+<section class="scr scr--flip" aria-label="الغلاف"><div class="scr__in"><div class="cov cov--post"><div class="cov__photo" aria-hidden="true" style="background-image:url(/assets/img/x15c-postcard.jpg)"></div>
+  <div class="pc">
+    <div class="pc__pic"><span class="pc__sky"></span><span class="pc__hill"></span></div>
+    <div class="pc__side">
+      <span class="pc__stamp">✦<small>EG</small></span>
+      <span class="pc__lines"></span>
+      <b>يا أحمد</b>
+    </div>
   </div>
-</section>
-
-<main id="invite" hidden>
-  <div class="wrap">
-
-    <section class="card reveal">
-      <svg class="card__bow" viewBox="0 0 160 90" aria-hidden="true">
-<path d="M80 44C62 16 22 14 22 34s38 26 58 10z" fill="currentColor"/>
-<path d="M80 44c18-28 58-30 58-10s-38 26-58 10z" fill="currentColor"/>
-<path d="M72 50 50 88l19-6 9-26z" fill="currentColor" opacity=".82"/>
-<path d="M88 50 110 88l-19-6-9-26z" fill="currentColor" opacity=".82"/>
-<ellipse cx="80" cy="45" rx="10" ry="9" fill="currentColor"/>
-<ellipse cx="80" cy="45" rx="4" ry="3.4" fill="rgba(0,0,0,.22)"/>
-</svg>
-      <p class="kicker">كريسمس · بريد قديم</p>
-      <h1>يا أحمد</h1>
-      <p class="card__names">كل سنة واحنا سوا</p>
-      <div class="card__body">
-        <p>كنت بدوّر على كارت يوصفك، ملقتش.</p>
-        <p>فاخترت بوست كارد قديم، وبعتهولك بالبريد.</p>
-        <p>لو وصل متأخر، اعرف إنه كان مكتوب من زمان.</p>
-        <p>كل سنة وانت أبعد حد وأقرب حد.</p>
-      </div>
-    </section>
-
-    <section class="music reveal">
-      <h2>مزيكا الكارت</h2>
-      <button class="vinyl" id="vinyl" type="button" aria-label="تشغيل المزيكا">
-        <span class="vinyl__label"><span>لـ أحمد</span></span>
-      </button>
-      <p class="music__hint">دوس على الأسطوانة تشغّل أو توقف</p>
-      <audio id="audio" src="/assets/audio/x15-postcard.mp3" loop preload="metadata"></audio>
-    </section>
-
-    <section class="album">
-      <h2 class="reveal">صور وذكريات</h2>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">بوست كارد</figcaption>
-        <div class="memory__frame" style="--tilt:-1.4deg">
-          <img src="/assets/img/x15p-postcard-1.jpg" alt="بوست كارد" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">طوابع</figcaption>
-        <div class="memory__frame" style="--tilt:1.2deg">
-          <img src="/assets/img/x15p-postcard-2.jpg" alt="طوابع" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">صندوق بريد</figcaption>
-        <div class="memory__frame" style="--tilt:-1.4deg">
-          <img src="/assets/img/x15p-postcard-3.jpg" alt="صندوق بريد" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">ختم بريد</figcaption>
-        <div class="memory__frame" style="--tilt:1.2deg">
-          <img src="/assets/img/x15p-postcard-4.jpg" alt="ختم بريد" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-      <figure class="memory reveal">
-        <figcaption class="memory__cap">ورق قديم</figcaption>
-        <div class="memory__frame" style="--tilt:-1.4deg">
-          <img src="/assets/img/x15p-postcard-5.jpg" alt="ورق قديم" loading="lazy" width="1200" height="1500">
-        </div>
-      </figure>
-    </section>
-
-    <section class="secret reveal">
-      <h2>رسالة سرية</h2>
-      <button class="gift" id="gift" type="button" aria-expanded="false">
-        <svg viewBox="0 0 200 200" aria-hidden="true">
-<rect x="30" y="76" width="140" height="106" rx="8" fill="currentColor" opacity=".9"/>
-<rect x="22" y="56" width="156" height="26" rx="6" fill="currentColor"/>
-<rect x="90" y="56" width="20" height="126" fill="#F6E9D2" opacity=".85"/>
-<rect x="30" y="116" width="140" height="14" fill="#F6E9D2" opacity=".35"/>
-<path d="M100 56C70 22 46 44 82 56c-36 10-16 26 18 4 34 22 54 6 18-4 36-12 12-34-18 0z" fill="#F6E9D2" opacity=".9"/>
-<circle cx="100" cy="56" r="8" fill="#F6E9D2"/></svg>
-        <span class="gift__hint">دوس تفتح</span>
-      </button>
-      <div class="letter" id="letter" hidden>
-        <span class="letter__seal">♥</span>
-          <p>«أحب الرسايل اللي بتوصل متأخرة، وبتبقى في وقتها.»</p>
-          <p>كل سنة وانت في بالي، حتى لو مش في البلد.</p>
-        <div class="letter__sign">من بعيد ❤️</div>
-      </div>
-    </section>
-
-    <footer class="foot">
-      <a href="/christmas/">كل الكروت</a>
-      <a href="/christmas/papercut/">شوف كمان: فني ورقي</a>
-    </footer>
+  <button class="cov__tap" data-open type="button">اقرا البطاقة</button>
+</div></div></section>
+<section class="scr scr--flip" aria-label="الجواب"><div class="scr__in"><p class="eyebrow">ورق كرافت</p>
+<h2 class="h-title">يا أحمد</h2>
+<div class="kr" style="margin-top:22px">
+  <span class="kr__stamp">٢٤<br>DEC</span>
+  <h2>بريد قديم</h2>
+  <p>كنت بدوّر على كارت يوصفك، ملقتش.</p><p>فاخترت بوست كارد قديم، وبعتهولك بالبريد.</p><p>لو وصل متأخر، اعرف إنه كان مكتوب من زمان.</p><p>كل سنة وانت أبعد حد وأقرب حد.</p>
+</div>
+<figure style="margin-top:18px;display:flex;gap:10px;align-items:center">
+  <img src="/assets/img/x15p-postcard-1.jpg" alt="" loading="lazy" width="1200" height="1500" style="width:92px;border:4px solid #F4E9D7;transform:rotate(-3deg)">
+  <figcaption style="font-size:11px;color:var(--soft)">بوست كارد</figcaption>
+</figure></div></section>
+<section class="scr scr--flip" aria-label="الذكريات"><div class="scr__in"><p class="eyebrow">شريط الفيلم</p>
+<h2 class="h-title">بريد قديم</h2>
+<div class="st"><figure><img src="/assets/img/x15p-postcard-1.jpg" alt="بوست كارد" loading="lazy" width="1200" height="1500"><figcaption>بوست كارد</figcaption></figure><figure><img src="/assets/img/x15p-postcard-2.jpg" alt="طوابع" loading="lazy" width="1200" height="1500"><figcaption>طوابع</figcaption></figure><figure><img src="/assets/img/x15p-postcard-3.jpg" alt="صندوق بريد" loading="lazy" width="1200" height="1500"><figcaption>صندوق بريد</figcaption></figure><figure><img src="/assets/img/x15p-postcard-4.jpg" alt="ختم بريد" loading="lazy" width="1200" height="1500"><figcaption>ختم بريد</figcaption></figure><figure><img src="/assets/img/x15p-postcard-5.jpg" alt="ورق قديم" loading="lazy" width="1200" height="1500"><figcaption>ورق قديم</figcaption></figure></div>
+<p style="font-size:10.5px;color:var(--soft);margin-top:12px;text-align:center">اسحب الشريط</p></div></section>
+<section class="scr scr--flip" aria-label="الأسباب"><div class="scr__in"><p class="eyebrow">ورقات صغيرة</p>
+<h2 class="h-title">أسباب بحبك</h2>
+<div class="rc"><div><b>سبب ١</b>بتكتب حاجة حلوة وتبعتها</div><div><b>سبب ٢</b>بتفتكر تحكيلي عن يومك</div><div><b>سبب ٣</b>صوتك في التليفون بيغيّر اليوم</div><div><b>سبب ٤</b>بتوعد وبتبقى عند وعدك</div></div></div></section>
+<section class="scr scr--flip" aria-label="الأغنية"><div class="scr__in"><p class="eyebrow">راديو</p>
+<h2 class="h-title">بريد قديم</h2>
+<div class="rd">
+  <div class="rd__grill"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="rd__row">
+    <img src="/assets/img/x15p-postcard-2.jpg" alt="">
+    <div class="rd__meta"><b>لـ أحمد</b><small>محطة كريسمس · لـ أحمد</small></div>
+    <span class="rd__knob"></span>
   </div>
-</main>
+  <button class="rd__btn" data-play type="button">▶ شغّل / وقّف</button>
+</div></div></section>
+<section class="scr scr--flip" aria-label="الرسالة السرية"><div class="scr__in"><p class="eyebrow">مقفول بشريط</p>
+<h2 class="h-title">رسالة سرية</h2>
+<div class="rbwrap" id="secret">
+  <div class="rb" role="button" tabindex="0" data-secret><b>اسحب الشريط</b></div>
+  <div class="rb__body" hidden><p>«أحب الرسايل اللي بتوصل متأخرة، وبتبقى في وقتها.»</p><p>كل سنة وانت في بالي، حتى لو مش في البلد.</p><p class="sign">من بعيد ❤️</p></div>
+</div></div></section>
+<section class="scr scr--flip" aria-label="الختام"><div class="scr__in"><div class="cs">
+  <img src="/assets/img/x15p-postcard-5.jpg" alt="" loading="lazy" width="1200" height="1500">
+  <div class="cs__txt">
+    <b>كل مكان بروحه، ببعتلك منه ورقة.</b><small>كريسمس · بريد قديم</small>
+    <p class="sign">من بعيد ❤️</p>
+  </div>
+</div>
+<footer class="foot"><a href="/christmas/">كل الكروت</a><span>·</span><a href="/christmas/papercut/">فني ورقي</a></footer></div></section>
+  </div>
+  <nav class="nav" id="nav">
+    <button class="nav__btn" id="prevBtn" type="button">اللي فات</button>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <button class="nav__btn" id="nextBtn" type="button">التالي</button>
+  </nav>
+</div>
+<audio id="audio" src="/assets/audio/x15-postcard.mp3" loop preload="metadata"></audio>
+<script>
+(function(){
+  var body=document.body, gate=document.getElementById('gate'),
+      form=document.getElementById('gateForm'), pw=document.getElementById('pw'),
+      err=document.getElementById('err'), audio=document.getElementById('audio'),
+      deck=document.getElementById('deck'), nav=document.getElementById('nav'),
+      next=document.getElementById('nextBtn'), prev=document.getElementById('prevBtn'),
+      dots=document.getElementById('dots'), slug=body.getAttribute('data-slug'),
+      scr=[].slice.call(document.querySelectorAll('.scr')), i=0, key='da3wa-x15-'+slug;
 
-<script src="/christmas/_kit/x15.js" defer></script>
+  function deco(){
+    var kind=body.getAttribute('data-deco')||'snow';
+    var sets={snow:['❄','✦','•','❅'],stars:['✦','·','✧','✩'],bokeh:['●','•','◦'],
+              confetti:['❄','✦','✧','·']};
+    var g=sets[kind]||sets.snow, box=document.createElement('div');
+    box.className='deco';box.setAttribute('aria-hidden','true');
+    for(var n=0;n<20;n++){
+      var s=document.createElement('span');
+      s.textContent=g[n%g.length];
+      s.style.left=(Math.random()*100).toFixed(2)+'vw';
+      s.style.fontSize=(9+Math.random()*12).toFixed(1)+'px';
+      s.style.animationDuration=(12+Math.random()*13).toFixed(2)+'s';
+      s.style.animationDelay=(-Math.random()*16).toFixed(2)+'s';
+      s.style.opacity=(.2+Math.random()*.5).toFixed(2);
+      box.appendChild(s);
+    }
+    body.appendChild(box);
+  }
+
+  function paint(){
+    scr.forEach(function(s,n){
+      s.classList.toggle('is-on',n===i);
+      s.classList.toggle('is-past',n<i);
+      if(n===i){s.scrollTop=0;}
+    });
+    [].forEach.call(dots.children,function(d,n){d.classList.toggle('on',n===i);});
+    prev.disabled=i===0; next.disabled=i===scr.length-1;
+    if(i===scr.length-1){next.textContent='خلص';}else{next.textContent='التالي';}
+    var ev=new CustomEvent('screen',{detail:{i:i}});
+    document.dispatchEvent(ev);
+  }
+  function go(n){ i=Math.max(0,Math.min(scr.length-1,n)); paint(); }
+
+  function start(remember){
+    if(remember){try{sessionStorage.setItem(key,'1');}catch(e){}}
+    gate.classList.add('gone'); setTimeout(function(){gate.style.display='none';},560);
+    deco(); paint();
+    window.scrollTo(0,0);
+  }
+
+  scr.forEach(function(){var d=document.createElement('i');dots.appendChild(d);});
+  [].forEach.call(dots.children,function(d,n){d.addEventListener('click',function(){go(n);});});
+  next.addEventListener('click',function(){go(i+1);});
+  prev.addEventListener('click',function(){go(i-1);});
+
+  document.addEventListener('click',function(e){
+    var o=e.target.closest('[data-open]');
+    if(o){go(i+1);return;}
+    var s=e.target.closest('[data-secret]');
+    if(s){
+      var box=s.closest('.sx,.rb,.bb,.fd')||s.parentElement;
+      var body=box.querySelector('.sx__body,.rb__body,.bb__body,.fd__body');
+      if(body){body.hidden=false;box.classList.add('open');s.classList.add('open');}
+      return;
+    }
+    var f=e.target.closest('.fn figure');
+    if(f){
+      [].forEach.call(f.parentElement.children,function(o){o.classList.remove('top');});
+      f.classList.add('top');
+    }
+    var p=e.target.closest('[data-play]');
+    if(p&&audio){
+      if(audio.paused){audio.play().then(function(){body.classList.add('is-playing');}).catch(function(){});}
+      else{audio.pause();}
+    }
+  });
+
+  /* swipe */
+  var sx=0, sy=0, tracking=false;
+  deck.addEventListener('touchstart',function(e){
+    if(e.touches.length!==1)return; tracking=true;
+    sx=e.touches[0].clientX; sy=e.touches[0].clientY;
+  },{passive:true});
+  deck.addEventListener('touchend',function(e){
+    if(!tracking)return; tracking=false;
+    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
+    if(Math.abs(dx)<52||Math.abs(dy)>Math.abs(dx)*1.4)return;
+    if(dx<0){go(i+1);}else{go(i-1);}
+  },{passive:true});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft')go(i+1);
+    if(e.key==='ArrowRight')go(i-1);
+  });
+
+  if(form){
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var want=form.getAttribute('data-pw')||'', got=(pw.value||'').trim();
+      if(got===want){ if(err)err.hidden=true; start(true); }
+      else{ if(err)err.hidden=false;
+        gate.classList.remove('shake'); void gate.offsetWidth; gate.classList.add('shake');
+        try{pw.select();}catch(e){} }
+    });
+  }
+  if(audio){
+    audio.addEventListener('play',function(){body.classList.add('is-playing');});
+    audio.addEventListener('pause',function(){body.classList.remove('is-playing');});
+  }
+  var done=false; try{done=sessionStorage.getItem(key)==='1';}catch(e){}
+  if(done){start(false);} else {if(pw)setTimeout(function(){pw.focus();},420);}
+})();
+</script>
 </body>
 </html>
