@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>قطر الليل · دعوة</title>
+<title>صور بتتجمع شجرة · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — مرح رومانسي. يا مينا.">
 <meta name="theme-color" content="#20161B">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,53 +82,33 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#20161B;--ink:#F5E8E4;--accent:#E0918F;--accentink:#12222C;--paper:#FFF6EF;--paperink:#2F1F22;--soft:rgba(245,232,228,.68);--display:'Alexandria';--font:'IBM Plex Sans Arabic'}
 
-body{background:#0B1216}
-.scene{position:relative;height:320vh}
-.hold{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;
- justify-content:center;padding:16px 0 0;overflow:hidden}
-.thead{text-align:center;padding:0 18px 12px}
-.thead .h{margin-top:6px}
-.window{position:relative;width:min(88vw,420px);margin:0 auto;aspect-ratio:4/3;border-radius:14px;
- overflow:hidden;background:linear-gradient(180deg,#12222E,#1B3444 46%,#254A55 100%);
- border:9px solid #1E2A2E;box-shadow:0 26px 50px rgba(0,0,0,.6),inset 0 0 0 2px rgba(255,255,255,.06)}
-.lay{position:absolute;left:-40%;width:180%;bottom:0;will-change:transform}
-.lay.sky{top:0;height:56%;background:radial-gradient(60% 70% at 30% 30%,#3E6A80,transparent 72%),
- radial-gradient(40% 50% at 74% 24%,#4E7A8C,transparent 72%)}
-.lay.hill1{bottom:26%;height:30%;background:#2C5666;
- clip-path:polygon(0 60%,12% 34%,26% 58%,40% 26%,56% 56%,70% 32%,86% 60%,100% 40%,100% 100%,0 100%)}
-.lay.hill2{bottom:12%;height:26%;background:#1F4250;
- clip-path:polygon(0 70%,14% 44%,30% 66%,46% 36%,62% 64%,78% 42%,94% 68%,100% 54%,100% 100%,0 100%)}
-.lay.hill3{bottom:0;height:18%;background:#16333D;
- clip-path:polygon(0 54%,18% 30%,36% 56%,54% 28%,72% 54%,88% 34%,100% 52%,100% 100%,0 100%)}
-.lay.trees{position:absolute;bottom:14%;left:-10%;width:120%;height:20%;
- background-image:radial-gradient(6px 14px at 20px 100%,#0E2129 60%,transparent 62%),
- radial-gradient(7px 18px at 70px 100%,#0E2129 60%,transparent 62%),
- radial-gradient(5px 12px at 120px 100%,#0E2129 60%,transparent 62%),
- radial-gradient(6px 16px at 170px 100%,#0E2129 60%,transparent 62%);
- background-repeat:repeat-x;background-size:200px 100%;will-change:transform}
-.snowline{position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,
- rgba(255,255,255,.5) 0 1px,transparent 1px 26px);opacity:.35;animation:snowdrift 1.2s linear infinite}
-@keyframes snowdrift{to{transform:translate(-26px,-52px)}}
-.glass{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.16) 0 22%,
- transparent 40%,rgba(255,255,255,.06) 62%,transparent 76%);pointer-events:none}
-.route{width:min(88vw,420px);margin:20px auto 0;position:relative;height:44px}
-.route__line{position:absolute;top:13px;left:0;right:0;height:2px;background:rgba(255,255,255,.18)}
-.route__fill{position:absolute;top:13px;right:0;height:2px;background:var(--accent);width:0}
-.stn{position:absolute;top:0;transform:translateX(50%);text-align:center;width:52px}
-.stn i{display:block;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.3);
- margin:9px auto 4px;transition:.4s}
-.stn.on i{background:var(--accent);box-shadow:0 0 12px 3px rgba(198,164,106,.5)}
-.stn b{font-size:8.5px;color:var(--soft);font-weight:400;display:block}
-.stn.on b{color:var(--ink)}
-.tcap{text-align:center;padding:16px 24px 0;min-height:70px}
-.tcap b{display:block;font-family:var(--display);font-size:16px;font-weight:400}
-.tcap span{font-size:12px;color:var(--soft)}
-.after{padding:10px 0 54px}
+.letterwrap{padding:16px 0 56px}
 .letter{padding:26px 22px;text-align:center}
 .letter p{font-family:var(--display);font-size:15px;line-height:2}
 .letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
 .letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
  font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+body{background:radial-gradient(80% 60% at 50% 8%,#141B2A,#04060A 72%)}
+.stage{position:relative;width:min(96vw,430px);margin:4px auto 0;aspect-ratio:0.88}
+.tile{position:absolute;width:15%;aspect-ratio:1;background-size:cover;background-position:center;
+ border:1.5px solid rgba(255,255,255,.5);border-radius:3px;left:var(--x0);top:var(--y0);
+ transform:translate(-50%,-50%) rotate(var(--r0)) scale(1);
+ transition:left 1.15s cubic-bezier(.25,.9,.25,1),top 1.15s cubic-bezier(.25,.9,.25,1),
+  transform 1.15s cubic-bezier(.25,.9,.25,1),box-shadow .5s;box-shadow:0 10px 20px rgba(0,0,0,.5);
+ transition-delay:var(--dl)}
+.stage.done .tile{left:var(--x);top:var(--y);transform:translate(-50%,-50%) rotate(var(--r1)) scale(1);
+ box-shadow:0 4px 10px rgba(0,0,0,.45)}
+.asmstar{position:absolute;left:50%;top:4%;transform:translate(-50%,-50%) scale(0);width:12%;aspect-ratio:1;
+ background:radial-gradient(circle at 40% 40%,#FFF6D8,#E4B96A);border-radius:50%;
+ box-shadow:0 0 26px 12px rgba(255,206,120,.42);
+ clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
+ transition:transform .8s cubic-bezier(.2,1.6,.4,1) 1.05s}
+.stage.done .asmstar{transform:translate(-50%,-50%) scale(1)}
+.asmcap{text-align:center;font-size:12.5px;color:var(--soft);min-height:40px;padding:0 26px}
 </style>
 </head>
 <body data-slug="ticket" data-deco="stars" class="is-locked">
@@ -148,33 +128,22 @@ body{background:#0B1216}
 </div></section>
 <div id="invite" hidden>
 
-<section class="scene" id="scene">
-  <div class="hold">
-    <header class="thead wrap">
-      <p class="k">كريسمس · مرح رومانسي</p>
-      <h1 class="h">قطر الليل</h1>
-    </header>
-    <div class="window">
-      <span class="lay sky" data-speed=".18"></span>
-      <span class="lay hill1" data-speed=".42"></span>
-      <span class="lay hill2" data-speed=".66"></span>
-      <span class="lay hill3" data-speed=".9"></span>
-      <span class="lay trees" data-speed="1.25"></span>
-      <span class="snowline"></span>
-      <span class="glass"></span>
-    </div>
-    <div class="route"><span class="route__line"></span><span class="route__fill" id="rFill"></span><span class="stn" data-i="0" style="right:0%"><i></i><b>القيام</b></span><span class="stn" data-i="1" style="right:24%"><i></i><b>المحطة ١</b></span><span class="stn" data-i="2" style="right:48%"><i></i><b>المحطة ٢</b></span><span class="stn" data-i="3" style="right:72%"><i></i><b>المحطة ٣</b></span><span class="stn" data-i="4" style="right:96%"><i></i><b>الوصول</b></span></div>
-    <p class="tcap" id="tCap"><b>يا مينا</b><span>انزل بالاسكرول… القطر ماشي</span></p>
-  </div>
+<header class="hero wrap">
+  <p class="k">كريسمس · مرح رومانسي</p>
+  <h1 class="h">صور بتتجمع شجرة</h1>
+  <p class="s">الصور مبعترة. دوس، وشوفها بتركّب شجرة قدامك.</p>
+</header>
+<section class="stage" id="asm">
+  <span class="asmstar"></span>
+  <span class="tile" style="--x:50.0%;--y:12.0%;--r0:5deg;--r1:-2deg;--dl:0.00s;--x0:42.8%;--y0:15.3%;background-image:url(/assets/img/x15p-ticket-1.jpg)"></span><span class="tile" style="--x:42.2%;--y:27.5%;--r0:114deg;--r1:-3deg;--dl:0.06s;--x0:40.9%;--y0:15.9%;background-image:url(/assets/img/x15p-ticket-2.jpg)"></span><span class="tile" style="--x:57.8%;--y:27.5%;--r0:99deg;--r1:-1deg;--dl:0.11s;--x0:18.5%;--y0:41.5%;background-image:url(/assets/img/x15p-ticket-3.jpg)"></span><span class="tile" style="--x:34.4%;--y:43.0%;--r0:-125deg;--r1:-1deg;--dl:0.17s;--x0:22.2%;--y0:40.9%;background-image:url(/assets/img/x15p-ticket-4.jpg)"></span><span class="tile" style="--x:50.0%;--y:43.0%;--r0:129deg;--r1:-3deg;--dl:0.22s;--x0:80.4%;--y0:54.9%;background-image:url(/assets/img/x15p-ticket-5.jpg)"></span><span class="tile" style="--x:65.6%;--y:43.0%;--r0:138deg;--r1:-4deg;--dl:0.28s;--x0:55.2%;--y0:39.0%;background-image:url(/assets/img/x15p-ticket-1.jpg)"></span><span class="tile" style="--x:26.6%;--y:58.5%;--r0:-47deg;--r1:-4deg;--dl:0.33s;--x0:53.9%;--y0:21.1%;background-image:url(/assets/img/x15p-ticket-2.jpg)"></span><span class="tile" style="--x:42.2%;--y:58.5%;--r0:54deg;--r1:-2deg;--dl:0.39s;--x0:52.8%;--y0:50.8%;background-image:url(/assets/img/x15p-ticket-3.jpg)"></span><span class="tile" style="--x:57.8%;--y:58.5%;--r0:126deg;--r1:-2deg;--dl:0.44s;--x0:23.0%;--y0:50.8%;background-image:url(/assets/img/x15p-ticket-4.jpg)"></span><span class="tile" style="--x:73.4%;--y:58.5%;--r0:-64deg;--r1:1deg;--dl:0.49s;--x0:22.6%;--y0:60.4%;background-image:url(/assets/img/x15p-ticket-5.jpg)"></span><span class="tile" style="--x:18.8%;--y:74.0%;--r0:128deg;--r1:-4deg;--dl:0.55s;--x0:58.1%;--y0:45.8%;background-image:url(/assets/img/x15p-ticket-1.jpg)"></span><span class="tile" style="--x:34.4%;--y:74.0%;--r0:112deg;--r1:2deg;--dl:0.60s;--x0:68.9%;--y0:43.7%;background-image:url(/assets/img/x15p-ticket-2.jpg)"></span><span class="tile" style="--x:50.0%;--y:74.0%;--r0:72deg;--r1:1deg;--dl:0.66s;--x0:36.4%;--y0:66.0%;background-image:url(/assets/img/x15p-ticket-3.jpg)"></span><span class="tile" style="--x:65.6%;--y:74.0%;--r0:-36deg;--r1:-3deg;--dl:0.71s;--x0:55.1%;--y0:47.7%;background-image:url(/assets/img/x15p-ticket-4.jpg)"></span><span class="tile" style="--x:81.2%;--y:74.0%;--r0:15deg;--r1:3deg;--dl:0.77s;--x0:35.6%;--y0:78.7%;background-image:url(/assets/img/x15p-ticket-5.jpg)"></span>
 </section>
-<section class="after wrap">
-  <div class="card letter" id="trLetter" hidden>
-    <p>«التذكرة دي مش بتخلص، زي ما أنا مش بخلص منك.»</p>
-    <p style="margin-top:12px">كل سنة وانتي الحفلة.</p>
-    <p class="sg">تذكرتك 🤍</p>
-    <p class="cl">كل سنة تذكرة جديدة، ونفس الشخص الجانبي.</p>
-  </div>
-</section>
+<p class="asmcap" id="aTip">دوس على الشاشة</p>
+<section class="letterwrap wrap"><div id="asLetter" hidden><div class="card letter">
+  <p>«التذكرة دي مش بتخلص، زي ما أنا مش بخلص منك.»</p>
+  <p style="margin-top:10px">كل سنة وانتي الحفلة.</p>
+  <p class="sg">تذكرتك 🤍</p>
+  <p class="cl">كل سنة تذكرة جديدة، ونفس الشخص الجانبي.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -185,7 +154,7 @@ body{background:#0B1216}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -262,31 +231,13 @@ body{background:#0B1216}
 })();
 
 (function(){
-  var scene=document.getElementById('scene'), lays=[].slice.call(document.querySelectorAll('.lay[data-speed]')),
-      stns=[].slice.call(document.querySelectorAll('.stn')), fill=document.getElementById('rFill'),
-      cap=document.getElementById('tCap'), letter=document.getElementById('trLetter'),
-      stops=[{"cap": "تذكرة", "ln": "عملتلك تذكرة لدخول سنة جديدة معايا."}, {"cap": "سينما", "ln": "بتشتري التذاكر"}, {"cap": "فشار", "ln": "بتختار المكان الحلو"}, {"cap": "ليل", "ln": "كل سنة وانتي أحلى مفاجأة."}], tick=false, done=false;
-  function update(){
-    tick=false;
-    var total=scene.offsetHeight-window.innerHeight,
-        p=Math.min(1,Math.max(0,(-scene.getBoundingClientRect().top)/Math.max(1,total)));
-    lays.forEach(function(l){
-      var s=parseFloat(l.getAttribute('data-speed'));
-      l.style.transform='translateX('+(p*100*s*1.6).toFixed(2)+'px)';
-    });
-    fill.style.width=(p*100).toFixed(1)+'%';
-    var active=0;
-    stns.forEach(function(s,i){
-      var on=p>=i/(stns.length-1)*0.94-0.001;
-      s.classList.toggle('on',on); if(on)active=i;
-    });
-    var s=stops[Math.min(active-1<0?0:active-1,stops.length-1)];
-    if(active>0 && s){cap.innerHTML='<b>'+s.cap+'</b><span>'+s.ln+'</span>';}
-    if(p>0.94 && !done){done=true; letter.hidden=false;}
-  }
-  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(update);}},{passive:true});
-  window.addEventListener('resize',update);
-  update();
+  var st=document.getElementById('asm'), tip=document.getElementById('aTip'),
+      box=document.getElementById('asLetter'), done=false;
+  st.addEventListener('click',function(){
+    if(done) return; done=true;
+    st.classList.add('done'); tip.textContent='الصور بقت شجرة';
+    if(box.hidden) window.setTimeout(function(){box.hidden=false;},1900);
+  });
 })();</script>
 </body>
 </html>

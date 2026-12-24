@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>دفتر السنة · دعوة</title>
+<title>بلورة تلج من صور · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — هادي أنيق. يا سلمى.">
 <meta name="theme-color" content="#161D17">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,45 +82,37 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#161D17;--ink:#EDF0E7;--accent:#A9BE9E;--accentink:#1B2A1E;--paper:#FAF8EF;--paperink:#242E23;--soft:rgba(237,240,231,.68);--display:'Amiri';--font:'Tajawal'}
 
-body{background:radial-gradient(90% 60% at 50% 6%,#2C2A22,#0C0B09 72%)}
-.head{padding:30px 0 6px;text-align:center}
-.head .h{margin-top:6px}
-.nbwrap{padding:16px 0 0;display:grid;place-items:center}
-.nb{position:relative;width:min(88vw,360px);padding-left:34px}
-.tabs{position:absolute;left:0;top:18px;display:flex;flex-direction:column;gap:6px}
-.tab{width:34px;height:44px;border-radius:6px 0 0 6px;font-size:10px;color:#2A2118;
- background:#C9B48A;display:grid;place-items:center;writing-mode:vertical-rl;
- letter-spacing:.1em;transition:.3s;box-shadow:-2px 3px 8px rgba(0,0,0,.35)}
-.tab:nth-child(2){background:#A8BFA8}
-.tab:nth-child(3){background:#D7B0A0}
-.tab:nth-child(4){background:#AFC0D6}
-.tab:nth-child(5){background:#E0C98F}
-.tab.on{transform:translateX(-4px);box-shadow:-4px 6px 14px rgba(0,0,0,.45)}
-.pages{position:relative;background:var(--paper);color:var(--paperink);border-radius:6px;
- box-shadow:0 24px 50px rgba(0,0,0,.55);min-height:360px;overflow:hidden}
-.pages:before{content:"";position:absolute;top:0;bottom:0;right:26px;width:1px;
- background:rgba(190,80,70,.35)}
-.page{display:none;padding:22px 22px 26px 22px}
-.page.on{display:block;animation:pin .4s ease}
-@keyframes pin{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
-.page .no{font-size:9.5px;letter-spacing:.22em;color:#A38A76;margin-bottom:8px}
-.page h2{font-family:var(--display);font-size:19px;font-weight:400;margin-bottom:10px}
-.page p{font-family:var(--display);font-size:14.5px;line-height:2.1;margin-bottom:10px}
-.page .ln{font-size:12.5px;line-height:1.9;color:#5A463C;margin-bottom:6px;padding-right:14px;
- position:relative}
-.page .ln:before{content:"•";position:absolute;right:0;color:#B08A5E}
-.page figure{position:relative;margin:10px 0}
-.page figure img{width:100%;border-radius:2px}
-.page figure:after{content:"";position:absolute;top:-8px;left:50%;transform:translateX(-50%) rotate(-3deg);
- width:66px;height:16px;background:rgba(198,164,106,.4);border-radius:1px}
-.page figcaption{font-size:11px;color:#7A6353;text-align:center;margin-top:8px}
-.page .sg{margin-top:16px;font-size:12.5px;color:#7A5A44}
-.page .cl{margin-top:12px;padding-top:10px;border-top:1px solid rgba(0,0,0,.1);font-size:12px;color:#6C4A42}
-.tail{padding:14px 0 54px;text-align:center;font-size:11px;color:var(--soft)}
+.letterwrap{padding:16px 0 56px}
+.letter{padding:26px 22px;text-align:center}
+.letter p{font-family:var(--display);font-size:15px;line-height:2}
+.letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
+.letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
+ font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+body{background:radial-gradient(80% 60% at 50% 6%,#0E1B24,#04070A 72%)}
+.stage{position:relative;width:min(94vw,420px);margin:4px auto 0;aspect-ratio:1}
+.halo2{position:absolute;inset:-6%;border-radius:50%;
+ background:radial-gradient(circle,rgba(190,225,255,.14),transparent 62%)}
+.arm{position:absolute;left:50%;top:50%;width:2px;height:44%;transform-origin:top center;
+ background:linear-gradient(180deg,rgba(214,236,255,.55),rgba(214,236,255,.06))}
+.pf2{position:absolute;width:12.5%;aspect-ratio:1;transform:translate(-50%,-50%) rotate(var(--r));
+ background-size:cover;background-position:center;border:1.5px solid rgba(255,255,255,.72);
+ border-radius:2px;box-shadow:0 6px 14px rgba(0,0,0,.55);cursor:pointer;
+ transition:transform .35s,box-shadow .35s}
+.pf2.on{transform:translate(-50%,-50%) rotate(0) scale(1.9);z-index:9;
+ box-shadow:0 16px 30px rgba(0,0,0,.7),0 0 0 2px rgba(255,255,255,.9)}
+.core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:17%;aspect-ratio:1;
+ border-radius:50%;background-size:cover;background-position:center;
+ border:2px solid rgba(255,255,255,.85);box-shadow:0 0 26px 8px rgba(190,225,255,.35)}
+.flkcap{text-align:center;font-size:12.5px;color:var(--soft);min-height:40px;padding:0 26px}
+.flkcap b{display:block;font-family:var(--display);font-size:15px;color:var(--ink);font-weight:400}
 </style>
 </head>
-<body data-slug="herbarium" data-deco="none" class="is-locked">
-<section class="gate g--paper" id="gate"><div class="gate__in">
+<body data-slug="herbarium" data-deco="snow" class="is-locked">
+<section class="gate g--plate" id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
 <path d="M50 10v80M15 30l70 40M85 30L15 70"/>
 <path d="M50 26l-9-9M50 26l9-9M50 74l-9 9M50 74l9 9"/>
@@ -139,21 +131,24 @@ body{background:radial-gradient(90% 60% at 50% 6%,#2C2A22,#0C0B09 72%)}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · هادي أنيق</p>
-  <h1 class="h">دفتر السنة</h1>
+  <h1 class="h">بلورة تلج من صور</h1>
+  <p class="s">ستة أذرع، وكل ذراع صورنا.</p>
 </header>
-<section class="nbwrap">
-  <div class="nb">
-    <div class="tabs" id="tabs"><button class="tab on" type="button" data-i="0">الجواب</button><button class="tab" type="button" data-i="1">ذكرى</button><button class="tab" type="button" data-i="2">أسباب</button><button class="tab" type="button" data-i="3">ذكرى</button><button class="tab" type="button" data-i="4">سر</button></div>
-    <div class="pages" id="pages"><div class="page on"><p class="no">صفحة ١</p><h2>الجواب</h2><p>جمعتلك نباتات مجففة، وحطيتها في ورق.</p><p>كل ورقة ليها شكل، ومحدش يشبه التاني.</p><p>زي الناس اللي بنحبهم، مش بيتكرروا.</p><p>بحبك 🌿</p></div>
-<div class="page"><p class="no">صفحة ٢</p><h2>نباتات</h2><figure><img src="/assets/img/x15p-herbarium-1.jpg" alt="نباتات" loading="lazy"><figcaption>نباتات</figcaption></figure><p class="ln">بتجمعي حاجات صغيرة وتحفظيها</p></div>
-<div class="page"><p class="no">صفحة ٣</p><h2>أسباب</h2><p class="ln">بتجمعي حاجات صغيرة وتحفظيها</p><p class="ln">بتفتكري ريحة المكان</p><p class="ln">بتهدي من غير كلام</p><p class="ln">بتشوفي الجمال في البسيط</p><figure style="margin-top:14px"><img src="/assets/img/x15p-herbarium-3.jpg" alt="ضغط" loading="lazy"><figcaption>ضغط</figcaption></figure></div>
-<div class="page"><p class="no">صفحة ٤</p><h2>ورق</h2><figure><img src="/assets/img/x15p-herbarium-2.jpg" alt="ورق" loading="lazy"><figcaption>ورق</figcaption></figure><p class="ln">بتفتكري ريحة المكان</p></div>
-<div class="page"><p class="no">صفحة ٥</p><h2>آخر ورقة</h2><p>«أحتفظ بأحلى حاجة في كتاب، وانتِ في قلبي.»</p><p>كل سنة وانتي هادية وجميلة زي ورقك.</p><p class="sg">بحبك 🌿</p><p class="cl">حفظتك في الورق، وبقيتي كل سنتي.</p></div></div>
-  </div>
+<section class="stage">
+  <span class="halo2"></span>
+  <span class="arm" style="transform:translate(-50%,0) rotate(0deg)"></span><span class="arm" style="transform:translate(-50%,0) rotate(60deg)"></span><span class="arm" style="transform:translate(-50%,0) rotate(120deg)"></span><span class="arm" style="transform:translate(-50%,0) rotate(180deg)"></span><span class="arm" style="transform:translate(-50%,0) rotate(240deg)"></span><span class="arm" style="transform:translate(-50%,0) rotate(300deg)"></span>
+  <button class="pf2" type="button" data-cap="نباتات" style="left:50.0%;top:30.0%;--r:0deg;background-image:url(/assets/img/x15p-herbarium-1.jpg)"></button><span class="pf2" style="left:44.8%;top:33.4%;--r:-40deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-4.jpg);pointer-events:none"></span><span class="pf2" style="left:55.2%;top:26.6%;--r:40deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-4.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="ورق" style="left:50.0%;top:18.0%;--r:0deg;background-image:url(/assets/img/x15p-herbarium-2.jpg)"></button><span class="pf2" style="left:44.8%;top:21.4%;--r:-40deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-5.jpg);pointer-events:none"></span><span class="pf2" style="left:55.2%;top:14.6%;--r:40deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-5.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="ضغط" style="left:50.0%;top:6.0%;--r:0deg;background-image:url(/assets/img/x15p-herbarium-3.jpg)"></button><button class="pf2" type="button" data-cap="أغصان" style="left:67.3%;top:40.0%;--r:60deg;background-image:url(/assets/img/x15p-herbarium-4.jpg)"></button><span class="pf2" style="left:61.8%;top:46.2%;--r:20deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-2.jpg);pointer-events:none"></span><span class="pf2" style="left:72.9%;top:42.8%;--r:100deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-2.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="تفاصيل" style="left:77.7%;top:34.0%;--r:60deg;background-image:url(/assets/img/x15p-herbarium-5.jpg)"></button><span class="pf2" style="left:72.2%;top:40.2%;--r:20deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-3.jpg);pointer-events:none"></span><span class="pf2" style="left:83.3%;top:36.8%;--r:100deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-3.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="نباتات" style="left:88.1%;top:28.0%;--r:60deg;background-image:url(/assets/img/x15p-herbarium-1.jpg)"></button><button class="pf2" type="button" data-cap="ورق" style="left:67.3%;top:60.0%;--r:120deg;background-image:url(/assets/img/x15p-herbarium-2.jpg)"></button><span class="pf2" style="left:67.0%;top:62.8%;--r:80deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-5.jpg);pointer-events:none"></span><span class="pf2" style="left:67.7%;top:66.2%;--r:160deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-5.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="ضغط" style="left:77.7%;top:66.0%;--r:120deg;background-image:url(/assets/img/x15p-herbarium-3.jpg)"></button><span class="pf2" style="left:77.4%;top:68.8%;--r:80deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-1.jpg);pointer-events:none"></span><span class="pf2" style="left:78.1%;top:72.2%;--r:160deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-1.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="أغصان" style="left:88.1%;top:72.0%;--r:120deg;background-image:url(/assets/img/x15p-herbarium-4.jpg)"></button><button class="pf2" type="button" data-cap="تفاصيل" style="left:50.0%;top:70.0%;--r:180deg;background-image:url(/assets/img/x15p-herbarium-5.jpg)"></button><span class="pf2" style="left:55.2%;top:66.6%;--r:140deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-3.jpg);pointer-events:none"></span><span class="pf2" style="left:44.8%;top:73.4%;--r:220deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-3.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="نباتات" style="left:50.0%;top:82.0%;--r:180deg;background-image:url(/assets/img/x15p-herbarium-1.jpg)"></button><span class="pf2" style="left:55.2%;top:78.6%;--r:140deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-4.jpg);pointer-events:none"></span><span class="pf2" style="left:44.8%;top:85.4%;--r:220deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-4.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="ورق" style="left:50.0%;top:94.0%;--r:180deg;background-image:url(/assets/img/x15p-herbarium-2.jpg)"></button><button class="pf2" type="button" data-cap="ضغط" style="left:32.7%;top:60.0%;--r:240deg;background-image:url(/assets/img/x15p-herbarium-3.jpg)"></button><span class="pf2" style="left:38.2%;top:53.8%;--r:200deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-1.jpg);pointer-events:none"></span><span class="pf2" style="left:27.1%;top:57.2%;--r:280deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-1.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="أغصان" style="left:22.3%;top:66.0%;--r:240deg;background-image:url(/assets/img/x15p-herbarium-4.jpg)"></button><span class="pf2" style="left:27.8%;top:59.8%;--r:200deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-2.jpg);pointer-events:none"></span><span class="pf2" style="left:16.7%;top:63.2%;--r:280deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-2.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="تفاصيل" style="left:11.9%;top:72.0%;--r:240deg;background-image:url(/assets/img/x15p-herbarium-5.jpg)"></button><button class="pf2" type="button" data-cap="نباتات" style="left:32.7%;top:40.0%;--r:300deg;background-image:url(/assets/img/x15p-herbarium-1.jpg)"></button><span class="pf2" style="left:33.0%;top:37.2%;--r:260deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-4.jpg);pointer-events:none"></span><span class="pf2" style="left:32.3%;top:33.8%;--r:340deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-4.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="ورق" style="left:22.3%;top:34.0%;--r:300deg;background-image:url(/assets/img/x15p-herbarium-2.jpg)"></button><span class="pf2" style="left:22.6%;top:31.2%;--r:260deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-5.jpg);pointer-events:none"></span><span class="pf2" style="left:21.9%;top:27.8%;--r:340deg;width:7.5%;background-image:url(/assets/img/x15p-herbarium-5.jpg);pointer-events:none"></span><button class="pf2" type="button" data-cap="ضغط" style="left:11.9%;top:28.0%;--r:300deg;background-image:url(/assets/img/x15p-herbarium-3.jpg)"></button>
+  <span class="core" style="background-image:url(/assets/img/x15p-herbarium-1.jpg)"></span>
 </section>
-<p class="tail">دوس على أي تاب على الجنب</p>
+<p class="flkcap" id="fcap">دوس على أي صورة</p>
+<section class="letterwrap wrap"><div id="flLetter" hidden><div class="card letter">
+  <p>«أحتفظ بأحلى حاجة في كتاب، وانتِ في قلبي.»</p>
+  <p style="margin-top:10px">كل سنة وانتي هادية وجميلة زي ورقك.</p>
+  <p class="sg">بحبك 🌿</p>
+  <p class="cl">حفظتك في الورق، وبقيتي كل سنتي.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -164,7 +159,7 @@ body{background:radial-gradient(90% 60% at 50% 6%,#2C2A22,#0C0B09 72%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -241,12 +236,15 @@ body{background:radial-gradient(90% 60% at 50% 6%,#2C2A22,#0C0B09 72%)}
 })();
 
 (function(){
-  var tabs=[].slice.call(document.querySelectorAll('.tab')),
-      pages=[].slice.call(document.querySelectorAll('.page'));
-  tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){
-      tabs.forEach(function(x){x.classList.remove('on');}); t.classList.add('on');
-      pages.forEach(function(p,k){p.classList.toggle('on',k===i);});
+  var ps=[].slice.call(document.querySelectorAll('button.pf2')),
+      cap=document.getElementById('fcap'), box=document.getElementById('flLetter'), n=0;
+  ps.forEach(function(p){
+    p.addEventListener('click',function(){
+      var was=p.classList.contains('on');
+      ps.forEach(function(q){q.classList.remove('on');});
+      if(!was){p.classList.add('on');cap.innerHTML='<b>'+p.getAttribute('data-cap')+'</b>';
+        if(!p.dataset.s){p.dataset.s='1';n++;}
+        if(n>=3&&box.hidden) box.hidden=false;}
     });
   });
 })();</script>

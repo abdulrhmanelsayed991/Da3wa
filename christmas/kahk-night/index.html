@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>المائدة بتتملي · دعوة</title>
+<title>شباك من صورنا · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — لمسة مصرية. يا ماما.">
 <meta name="theme-color" content="#1F1A12">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,42 +82,30 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#1F1A12;--ink:#F4E9D4;--accent:#D2A24C;--accentink:#241811;--paper:#FBF3E1;--paperink:#3A2C18;--soft:rgba(244,233,212,.66);--display:'Amiri';--font:'Alexandria'}
 
-body{background:radial-gradient(100% 60% at 50% 8%,#3A2417,#150D08 72%)}
-.head{padding:32px 0 6px;text-align:center}
-.head .h{margin-top:6px}
-.head .s{margin-top:8px}
-.tablewrap{display:grid;place-items:center;padding:14px 0 6px}
-.table{position:relative;width:min(84vw,320px);aspect-ratio:1;border-radius:50%;
- background:radial-gradient(70% 70% at 40% 30%,#5A3A24,#331F13 70%);
- border:6px solid #2A1A10;box-shadow:0 26px 50px rgba(0,0,0,.55),inset 0 0 60px rgba(0,0,0,.4)}
-.table:after{content:"";position:absolute;inset:14%;border-radius:50%;
- border:1px dashed rgba(242,217,160,.18)}
-.slot{position:absolute;width:24%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);
- border:1px dashed rgba(242,217,160,.3);
- display:grid;place-items:center;overflow:hidden;transition:.4s}
-.slot.filled{border-style:solid;border-color:rgba(242,217,160,.5);box-shadow:0 6px 16px rgba(0,0,0,.4)}
-.slot img{width:100%;height:100%;object-fit:cover;border-radius:50%;animation:drop .5s cubic-bezier(.2,.9,.3,1)}
-@keyframes drop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
-.slot .e{font-size:16px;opacity:.25}
-.center{position:absolute;top:50%;left:50%;width:34%;aspect-ratio:1;transform:translate(-50%,-50%);
- border-radius:50%;display:grid;place-items:center;text-align:center;padding:8px;
- background:rgba(0,0,0,.28);border:1px solid rgba(242,217,160,.25);
- font-size:9.5px;color:rgba(242,217,160,.75);line-height:1.5;transition:.5s}
-.center.on{background:var(--paper);color:var(--paperink);border-color:transparent;
- box-shadow:0 10px 26px rgba(0,0,0,.5);font-family:var(--display);font-size:11px}
-.tray{padding:18px 0 0}
-.tray .k{text-align:center;margin-bottom:10px}
-.dishes{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.dish{width:68px;text-align:center;font-size:8.5px;line-height:1.4;color:var(--soft);transition:.3s}
-.dish>span:last-child{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dish .ph{width:56px;height:56px;border-radius:50%;overflow:hidden;margin:0 auto 5px;
- border:2px solid rgba(242,217,160,.4);transition:.3s}
-.dish img{width:100%;height:100%;object-fit:cover}
-.dish.used{opacity:.25;transform:scale(.9)}
-.dish.used .ph{border-color:transparent}
-.tline{text-align:center;font-size:12.5px;color:var(--soft);min-height:40px;margin-top:14px;padding:0 24px}
-.tline b{display:block;font-family:var(--display);font-size:14px;color:var(--ink);font-weight:400}
-.letterwrap{padding:6px 0 54px}
+body{background:radial-gradient(70% 50% at 50% 0,#241A18,#080606 70%)}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+.stage{display:grid;place-items:center;padding:14px 0 0}
+.win{position:relative;width:min(84vw,340px);aspect-ratio:3/4;padding:12px;
+ border-radius:50% 50% 8px 8px/34% 34% 8px 8px;
+ background:linear-gradient(160deg,#3A3733,#1E1C1A 60%,#141312);
+ box-shadow:0 26px 50px rgba(0,0,0,.65),inset 0 0 0 2px rgba(255,255,255,.06),
+ 0 0 90px rgba(255,180,110,.16)}
+.win:before{content:"";position:absolute;inset:-16px;border-radius:inherit;
+ background:radial-gradient(60% 50% at 50% 30%,rgba(255,190,120,.18),transparent 70%);z-index:-1}
+.panes{width:100%;height:100%;display:grid;grid-template-columns:repeat(3,1fr);
+ grid-template-rows:repeat(4,1fr);gap:4px;background:#0B0A09;
+ border-radius:48% 48% 4px 4px/32% 32% 4px 4px;overflow:hidden;padding:3px}
+.panes i{background-size:cover;background-position:center;display:block;
+ filter:saturate(1.45) contrast(1.08) brightness(.92);position:relative}
+.panes i:after{content:"";position:absolute;inset:0;
+ background:linear-gradient(150deg,rgba(255,220,150,.22),rgba(120,60,200,.16) 55%,rgba(40,140,220,.18))}
+.panes i:nth-child(3n+1):after{background:linear-gradient(150deg,rgba(255,90,60,.24),rgba(255,200,80,.18))}
+.panes i:nth-child(3n+2):after{background:linear-gradient(150deg,rgba(70,150,255,.22),rgba(180,80,220,.18))}
+.cap{text-align:center;font-size:12.5px;color:var(--soft);margin-top:18px;min-height:40px;padding:0 26px}
+.cap b{display:block;font-family:var(--display);font-size:15px;color:var(--ink);font-weight:400}
+.letterwrap{padding:10px 0 56px}
 .letter{padding:26px 22px;text-align:center}
 .letter p{font-family:var(--display);font-size:15px;line-height:2}
 .letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
@@ -125,11 +113,10 @@ body{background:radial-gradient(100% 60% at 50% 8%,#3A2417,#150D08 72%)}
  font-size:12.5px;color:#6C4A42}
 </style>
 </head>
-<body data-slug="kahk-night" data-deco="bokeh" class="is-locked">
-<section class="gate g--paper" id="gate"><div class="gate__in">
+<body data-slug="kahk-night" data-deco="none" class="is-locked">
+<section class="gate " id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M50 18c-13 0-20 10-20 24v14l-7 10h54l-7-10V42c0-14-7-24-20-24z"/>
-<path d="M44 74a6 6 0 0 0 12 0"/><path d="M50 18v-6"/></svg>
+<path d="M50 12l9 24 25 2-19 17 6 25-21-13-21 13 6-25-19-17 25-2z"/></svg>
   <p class="k">كريسمس · لمسة مصرية</p>
   <h1>يا ماما</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -143,29 +130,22 @@ body{background:radial-gradient(100% 60% at 50% 8%,#3A2417,#150D08 72%)}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · لمسة مصرية</p>
-  <h1 class="h">المائدة بتتملي</h1>
-  <p class="s">حطّ طبق طبق… كل طبق وراه ذكرى من السنة.</p>
+  <h1 class="h">شباك من صورنا</h1>
+  <p class="s">كل قطعة زجاج فيها صورة، والنور بيعدّي منها.</p>
 </header>
-<section class="tablewrap">
-  <div class="table" id="table">
-    <div class="slot" data-i="0" style="left:50.0%;top:15.0%"><span class="e">◦</span></div><div class="slot" data-i="1" style="left:83.3%;top:39.2%"><span class="e">◦</span></div><div class="slot" data-i="2" style="left:70.6%;top:78.3%"><span class="e">◦</span></div><div class="slot" data-i="3" style="left:29.4%;top:78.3%"><span class="e">◦</span></div><div class="slot" data-i="4" style="left:16.7%;top:39.2%"><span class="e">◦</span></div>
-    <div class="center" id="tcenter">لسه فاضية</div>
-  </div>
+<section class="stage">
+  <div class="win"><div class="panes" id="panes"><i data-cap="الكحك" style="background-image:url(/assets/img/x15p-kahk-night-1.jpg)"></i><i data-cap="الشاي" style="background-image:url(/assets/img/x15p-kahk-night-2.jpg)"></i><i data-cap="اللمة" style="background-image:url(/assets/img/x15p-kahk-night-3.jpg)"></i><i data-cap="الفانوس" style="background-image:url(/assets/img/x15p-kahk-night-4.jpg)"></i><i data-cap="السما" style="background-image:url(/assets/img/x15p-kahk-night-5.jpg)"></i><i data-cap="الكحك" style="background-image:url(/assets/img/x15p-kahk-night-1.jpg)"></i><i data-cap="الشاي" style="background-image:url(/assets/img/x15p-kahk-night-2.jpg)"></i><i data-cap="اللمة" style="background-image:url(/assets/img/x15p-kahk-night-3.jpg)"></i><i data-cap="الفانوس" style="background-image:url(/assets/img/x15p-kahk-night-4.jpg)"></i><i data-cap="السما" style="background-image:url(/assets/img/x15p-kahk-night-5.jpg)"></i><i data-cap="الكحك" style="background-image:url(/assets/img/x15p-kahk-night-1.jpg)"></i><i data-cap="الشاي" style="background-image:url(/assets/img/x15p-kahk-night-2.jpg)"></i></div></div>
 </section>
-<section class="tray wrap">
-  <p class="k">الأطباق</p>
-  <div class="dishes" id="dishes"><button class="dish" type="button" data-i="0"><span class="ph"><img src="/assets/img/x15p-kahk-night-1.jpg" alt="الكحك" loading="lazy"></span>الكحك</button><button class="dish" type="button" data-i="1"><span class="ph"><img src="/assets/img/x15p-kahk-night-2.jpg" alt="الشاي" loading="lazy"></span>الشاي</button><button class="dish" type="button" data-i="2"><span class="ph"><img src="/assets/img/x15p-kahk-night-3.jpg" alt="اللمة" loading="lazy"></span>اللمة</button><button class="dish" type="button" data-i="3"><span class="ph"><img src="/assets/img/x15p-kahk-night-4.jpg" alt="الفانوس" loading="lazy"></span>الفانوس</button><button class="dish" type="button" data-i="4"><span class="ph"><img src="/assets/img/x15p-kahk-night-5.jpg" alt="السما" loading="lazy"></span>السما</button></div>
-</section>
-<p class="tline" id="tline">دوس على طبق تحطه على المائدة</p>
+<p class="cap" id="sCap">دوس على أي قطعة</p>
 <section class="letterwrap wrap">
-  <div class="card letter" id="kLetter" hidden>
-    <p>«البيت مش مكان، البيت انتِ.»</p>
-    <p style="margin-top:12px">يا رب كل سنة ألاقيكي قاعدة في نفس المكان.</p>
-    <p class="sg">بحبك يا ماما 🤍</p>
-    <p class="cl">كل سنة وانتي سندي، يا أغلى الناس.</p>
-  </div>
+  <div id="sLetter" hidden><div class="card letter">
+  <p>«البيت مش مكان، البيت انتِ.»</p>
+  <p style="margin-top:10px">يا رب كل سنة ألاقيكي قاعدة في نفس المكان.</p>
+  <p class="sg">بحبك يا ماما 🤍</p>
+  <p class="cl">كل سنة وانتي سندي، يا أغلى الناس.</p>
+</div></div>
 </section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
@@ -177,7 +157,7 @@ body{background:radial-gradient(100% 60% at 50% 8%,#3A2417,#150D08 72%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -254,24 +234,13 @@ body{background:radial-gradient(100% 60% at 50% 8%,#3A2417,#150D08 72%)}
 })();
 
 (function(){
-  var slots=[].slice.call(document.querySelectorAll('.slot')),
-      dishes=[].slice.call(document.querySelectorAll('.dish')),
-      center=document.getElementById('tcenter'), line=document.getElementById('tline'),
-      letter=document.getElementById('kLetter'),
-      caps=["الكحك", "الشاي", "اللمة", "الفانوس", "السما"], lines=["ريحة مطبخك بتوصل قبل السلام", "بتصحي بدري عشاني", "بتخبي تعبك في ضحكة", "بتدعيلي وأنا مش واخد بالي", "ريحة مطبخك بتوصل قبل السلام"], placed=0;
-  dishes.forEach(function(d){
-    d.addEventListener('click',function(){
-      if(d.classList.contains('used'))return;
-      var i=placed; if(i>=slots.length)return;
-      var src=d.querySelector('img').getAttribute('src'), cap=d.querySelector('img').getAttribute('alt');
-      var s=slots[i]; s.innerHTML='<img src="'+src+'" alt="'+cap+'">'; s.classList.add('filled');
-      d.classList.add('used'); placed++;
-      line.innerHTML='<b>'+cap+'</b>'+lines[i];
-      if(placed>=slots.length){
-        center.classList.add('on'); center.textContent='كل حاجة جاهزة';
-        letter.hidden=false;
-        window.setTimeout(function(){letter.scrollIntoView({behavior:'smooth',block:'center'});},300);
-      }
+  var panes=[].slice.call(document.querySelectorAll('.panes i')),
+      cap=document.getElementById('sCap'), box=document.getElementById('sLetter'), seen=0;
+  panes.forEach(function(p){
+    p.addEventListener('click',function(){
+      cap.innerHTML='<b>'+p.getAttribute('data-cap')+'</b>';
+      if(!p.dataset.done){ p.dataset.done='1'; seen++;
+        if(seen>=4 && box.hidden){ box.hidden=false; } }
     });
   });
 })();</script>

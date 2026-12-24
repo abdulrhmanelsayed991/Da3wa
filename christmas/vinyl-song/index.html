@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>الشريط بتاعنا · دعوة</title>
+<title>شمعة من صورنا · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — موسيقى وذكريات. يا كريم.">
 <meta name="theme-color" content="#17141C">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,57 +82,52 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#17141C;--ink:#EDE7F3;--accent:#B9A0D0;--accentink:#1B1208;--paper:#F8F4F2;--paperink:#241F2B;--soft:rgba(237,231,243,.68);--display:'Tajawal';--font:'IBM Plex Sans Arabic'}
 
-body{background:radial-gradient(90% 60% at 50% 0,#241A12,#0C0A08 70%)}
-.head{padding:32px 0 4px;text-align:center}
-.head .h{margin-top:6px}
-.deck{padding:14px 0 0;display:grid;place-items:center}
-.tt{position:relative;width:min(84vw,320px);aspect-ratio:1;border-radius:8px;
- background:linear-gradient(160deg,#2B2119,#171210);border:1px solid rgba(198,164,106,.22);
- box-shadow:0 24px 48px rgba(0,0,0,.55);display:grid;place-items:center}
-.platter{position:relative;width:76%;aspect-ratio:1;border-radius:50%;
- background:repeating-radial-gradient(circle at 50% 50%,#141210 0 2px,#1B1815 2px 4px);
- box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),0 8px 22px rgba(0,0,0,.6);
- display:grid;place-items:center;transition:transform .2s}
-.platter.spin{animation:spin 3.6s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.platter .lbl{width:34%;aspect-ratio:1;border-radius:50%;background:var(--accent);
- display:grid;place-items:center;font-size:9px;color:var(--accentink);text-align:center;
- line-height:1.3;padding:4px;font-family:var(--display)}
-.arm{position:absolute;top:6%;right:6%;width:9px;height:46%;border-radius:4px;
- background:linear-gradient(#C6A46A,#8A6E42);transform-origin:top center;transform:rotate(-26deg);
- transition:transform .7s cubic-bezier(.3,.9,.3,1)}
-.arm:before{content:"";position:absolute;top:-8px;left:50%;transform:translateX(-50%);
- width:18px;height:18px;border-radius:50%;background:#3A2C1D;border:1px solid rgba(198,164,106,.5)}
-body.is-playing .arm{transform:rotate(-4deg)}
-.playbtn{margin:16px auto 0;display:block}
-.now{text-align:center;font-size:12px;color:var(--soft);margin-top:12px;min-height:20px}
-.tracks{padding:18px 0 0}
-.tracks .k{text-align:center;margin-bottom:10px}
-.track{display:flex;align-items:center;gap:12px;width:100%;text-align:right;padding:9px 10px;
- border-radius:8px;transition:.25s;border:1px solid transparent}
-.track img{width:44px;height:44px;object-fit:cover;border-radius:5px;flex:none}
-.track .n{font-size:10px;color:var(--accent);width:16px;flex:none}
-.track .t{font-family:var(--display);font-size:13.5px}
-.track .r{font-size:10.5px;color:var(--soft)}
-.track.on{background:rgba(198,164,106,.12);border-color:rgba(198,164,106,.3)}
-.sleeve{padding:22px 0 54px}
-.sl{position:relative;border-radius:4px;overflow:hidden;background:linear-gradient(150deg,#2A2018,#14100C);
- border:1px solid rgba(198,164,106,.25);padding:24px 22px;color:#EFE4D2}
-.sl .k{color:var(--accent)}
-.sl .ln{margin-top:12px;font-family:var(--display);font-size:14.5px;line-height:2}
-.sl .sg{margin-top:14px;font-size:12.5px;color:rgba(239,228,210,.7)}
-.sl .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(198,164,106,.25);
- font-size:12px;color:rgba(239,228,210,.6)}
-.sl .cover{position:absolute;inset:0;display:grid;place-items:center;background:#14100C;
- transition:transform .8s cubic-bezier(.3,.9,.3,1);text-align:center;padding:22px}
-.sl.open .cover{transform:translateX(-102%)}
+.letterwrap{padding:16px 0 56px}
+.letter{padding:26px 22px;text-align:center}
+.letter p{font-family:var(--display);font-size:15px;line-height:2}
+.letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
+.letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
+ font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+body{background:radial-gradient(75% 60% at 50% 100%,#2A1206,#080503 70%)}
+.stage{position:relative;min-height:56svh;display:grid;place-items:end center;padding:0 0 14px}
+.candle{position:relative;width:min(40vw,140px);aspect-ratio:0.42;cursor:pointer;z-index:2}
+.wax{position:absolute;inset:14% 0 0 0;border-radius:7px 7px 5px 5px;
+ background:linear-gradient(90deg,#CDAE7E,#FBF0D2 30%,#EED9B2 62%,#B08F62);
+ box-shadow:0 20px 36px rgba(0,0,0,.6),inset -10px 0 24px rgba(0,0,0,.22)}
+.wax:after{content:"";position:absolute;left:0;right:0;top:0;height:9%;
+ border-radius:8px 8px 0 0;background:linear-gradient(180deg,#FFF7E4,#E4CFA8)}
+.drip{position:absolute;top:2%;width:6px;border-radius:0 0 50% 50%;background:#FBF0D6;
+ box-shadow:inset -2px 0 3px rgba(0,0,0,.14)}
+.wick{position:absolute;left:50%;top:7%;transform:translateX(-50%);width:2px;height:8%;
+ background:#3A2A1E}
+.flame{position:absolute;left:50%;top:-7%;transform:translateX(-50%) scale(.2);
+ width:19px;height:15%;border-radius:50% 50% 46% 46%;
+ background:radial-gradient(circle at 50% 72%,#FFFBE8,#FFC65E 48%,#F07A22 78%,rgba(240,122,34,0));
+ filter:blur(.4px);opacity:0;transition:transform .6s cubic-bezier(.2,.9,.3,1),opacity .5s}
+.candle.on .flame{transform:translateX(-50%) scale(1);opacity:1;animation:flick 2.4s ease-in-out infinite}
+@keyframes flick{0%,100%{filter:brightness(1) blur(.4px)}50%{filter:brightness(1.18) blur(.6px)}}
+.halo{position:absolute;left:50%;top:-2%;transform:translate(-50%,-50%);width:260%;aspect-ratio:1;
+ border-radius:50%;pointer-events:none;opacity:0;transition:opacity 1s;
+ background:radial-gradient(circle,rgba(255,206,120,.34),rgba(255,150,60,.12) 46%,transparent 68%)}
+.candle.on .halo{opacity:1}
+.lit .proj{opacity:.95;transform:translate(-50%,0) scale(1)}
+.proj{position:absolute;left:50%;top:9%;transform:translate(-50%,14px) scale(.82);width:50%;
+ aspect-ratio:1;border-radius:50%;opacity:0;transition:.9s ease .2s;z-index:1;
+ background-image:var(--p);background-size:cover;background-position:center;
+ box-shadow:0 0 40px 14px rgba(255,190,110,.35);filter:sepia(.18) saturate(1.05)}
+
+.tip{text-align:center;font-size:12px;color:var(--soft);margin-top:16px}
 </style>
 </head>
 <body data-slug="vinyl-song" data-deco="none" class="is-locked">
 <section class="gate g--plate" id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M50 18c-13 0-20 10-20 24v14l-7 10h54l-7-10V42c0-14-7-24-20-24z"/>
-<path d="M44 74a6 6 0 0 0 12 0"/><path d="M50 18v-6"/></svg>
+<path d="M50 20c6 8 6 14 0 20-6-6-6-12 0-20z"/><path d="M50 40v6"/>
+<rect x="34" y="46" width="32" height="34" rx="4"/><path d="M26 84h48"/></svg>
   <p class="k">كريسمس · موسيقى وذكريات</p>
   <h1>يا كريم</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -146,40 +141,27 @@ body.is-playing .arm{transform:rotate(-4deg)}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · موسيقى وذكريات</p>
-  <h1 class="h">الشريط بتاعنا</h1>
-  <p class="s">الوجه الأول خمس أغاني، والوجه التاني رسالة.</p>
+  <h1 class="h">شمعة من صورنا</h1>
+  <p class="s">شعّلها، والنور يفتح صورة على الحيطة.</p>
 </header>
-<section class="deck">
-  <div class="tt">
-    <div class="platter" id="platter"><span class="lbl">سارة<br>٢٥ · ١٢</span></div>
-    <span class="arm" aria-hidden="true"></span>
+<section class="stage">
+  <span class="proj" style="--p:url(/assets/img/x15p-vinyl-song-1.jpg)"></span>
+  <div class="candle" id="candle">
+    <span class="halo"></span>
+    <span class="wick"></span>
+    <span class="wax"><span class="drip" style="left:12%;height:8%"></span><span class="drip" style="left:29%;height:13%"></span><span class="drip" style="left:46%;height:18%"></span><span class="drip" style="left:63%;height:9%"></span><span class="drip" style="left:80%;height:14%"></span></span>
+    <span class="flame"></span>
   </div>
 </section>
-<button class="btn playbtn" type="button" data-play id="recPlay">شغّل الشريط</button>
-<p class="now" id="recNow">الشريط واقف</p>
-<section class="tracks wrap">
-  <p class="k">الوجه الأول</p>
-  <button class="track" type="button" data-i="0" data-cap="فينيل" data-line="فيه أغنية كل ما تسمعها بفكرك."><span class="n">١</span><img src="/assets/img/x15p-vinyl-song-1.jpg" alt="فينيل" loading="lazy"><span><span class="t">فينيل</span><br><span class="r">فيه أغنية كل ما تسمعها بفكرك.</span></span></button>
-  <button class="track" type="button" data-i="1" data-cap="جرامافون" data-line="كل أغنية بتفكرني بيك"><span class="n">٢</span><img src="/assets/img/x15p-vinyl-song-2.jpg" alt="جرامافون" loading="lazy"><span><span class="t">جرامافون</span><br><span class="r">كل أغنية بتفكرني بيك</span></span></button>
-  <button class="track" type="button" data-i="2" data-cap="شرايط" data-line="بتسمع نفس الأغنية عشر مرات"><span class="n">٣</span><img src="/assets/img/x15p-vinyl-song-3.jpg" alt="شرايط" loading="lazy"><span><span class="t">شرايط</span><br><span class="r">بتسمع نفس الأغنية عشر مرات</span></span></button>
-  <button class="track" type="button" data-i="3" data-cap="سماعة" data-line="لفها وشوف الذكريات بتلف معاها."><span class="n">٤</span><img src="/assets/img/x15p-vinyl-song-4.jpg" alt="سماعة" loading="lazy"><span><span class="t">سماعة</span><br><span class="r">لفها وشوف الذكريات بتلف معاها.</span></span></button>
-  <button class="track" type="button" data-i="4" data-cap="نور" data-line="بتخلي الطريق أقصر"><span class="n">٥</span><img src="/assets/img/x15p-vinyl-song-5.jpg" alt="نور" loading="lazy"><span><span class="t">نور</span><br><span class="r">بتخلي الطريق أقصر</span></span></button>
-</section>
-<section class="sleeve wrap">
-  <div class="sl" id="sleeve">
-    <div class="cover" id="slCover">
-      <div><p class="k">الوجه التاني</p>
-      <p style="font-family:var(--display);font-size:16px;margin-top:10px">دوس تفتح الغلاف</p></div>
-    </div>
-    <p class="k">الوجه التاني</p>
-    <p class="ln">«لو حياتي ألبوم، انتِ الأغنية اللي مش بتخلص.»</p>
-    <p class="ln">بحبك في كل لفة أسطوانة.</p>
-    <p class="sg">أغنيتي ❤️</p>
-    <p class="cl">الشريط ده مش خلص، وكل أغنية ليك.</p>
-  </div>
-</section>
+<p class="tip" id="cTip">دوس على الشمعة</p>
+<section class="letterwrap wrap"><div id="cnLetter" hidden><div class="card letter">
+  <p>«لو حياتي ألبوم، انتِ الأغنية اللي مش بتخلص.»</p>
+  <p style="margin-top:10px">بحبك في كل لفة أسطوانة.</p>
+  <p class="sg">أغنيتي ❤️</p>
+  <p class="cl">الشريط ده مش خلص، وكل أغنية ليك.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -190,7 +172,7 @@ body.is-playing .arm{transform:rotate(-4deg)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -267,30 +249,12 @@ body.is-playing .arm{transform:rotate(-4deg)}
 })();
 
 (function(){
-  var platter=document.getElementById('platter'), now=document.getElementById('recNow'),
-      tracks=[].slice.call(document.querySelectorAll('.track')),
-      sleeve=document.getElementById('sleeve'), audio=document.getElementById('audio'),
-      play=document.getElementById('recPlay');
-  function setSpin(on){ platter.classList.toggle('spin',on); }
-  if(audio){
-    audio.addEventListener('play',function(){setSpin(true);});
-    audio.addEventListener('pause',function(){setSpin(false);});
-  }
-  tracks.forEach(function(tr){
-    tr.addEventListener('click',function(){
-      tracks.forEach(function(x){x.classList.remove('on');});
-      tr.classList.add('on');
-      now.textContent='\u0628\u062a\u0634\u063a\u0644: '+tr.getAttribute('data-cap');
-      if(audio){ audio.currentTime=0; audio.play().catch(function(){}); }
-      setSpin(true);
-    });
+  var cd=document.getElementById('candle'), tip=document.getElementById('cTip'),
+      box=document.getElementById('cnLetter');
+  cd.addEventListener('click',function(){
+    cd.classList.add('on'); cd.parentNode.classList.add('lit'); tip.textContent='النور كشف الصورة';
+    if(box.hidden) window.setTimeout(function(){box.hidden=false;},900);
   });
-  if(play){ play.addEventListener('click',function(){
-    if(!audio)return;
-    if(audio.paused){audio.play().catch(function(){});setSpin(true);now.textContent='\u0627\u0644\u0634\u0631\u064a\u0637 \u0634\u063a\u0627\u0644';}
-    else {audio.pause();setSpin(false);now.textContent='\u0627\u0644\u0634\u0631\u064a\u0637 \u0648\u0627\u0642\u0641';}
-  }); }
-  document.getElementById('slCover').addEventListener('click',function(){sleeve.classList.add('open');});
 })();</script>
 </body>
 </html>

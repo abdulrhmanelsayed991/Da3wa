@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ركّب الصورة · دعوة</title>
+<title>باب بيتفتح على شجرة · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — فخم داكن. يا ملك.">
 <meta name="theme-color" content="#0D1418">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,35 +82,64 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#0D1418;--ink:#F0E9DC;--accent:#C6A46A;--accentink:#1A1208;--paper:#F8F2E6;--paperink:#20282C;--soft:rgba(240,233,220,.66);--display:'Amiri';--font:'Alexandria'}
 
-body{background:radial-gradient(90% 60% at 50% 4%,#2A1F33,#0C0810 72%)}
-.head{padding:32px 0 6px;text-align:center}
-.head .h{margin-top:6px}
-.head .s{margin-top:8px}
-.puzwrap{display:grid;place-items:center;padding:16px 0 6px}
-.puz{position:relative;width:min(84vw,330px);aspect-ratio:1;display:grid;
- grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:2px;
- padding:6px;border-radius:8px;background:rgba(255,255,255,.05);
- box-shadow:0 24px 50px rgba(0,0,0,.55);transition:.6s}
-.puz.done{box-shadow:0 24px 60px rgba(198,164,106,.35),0 0 0 2px rgba(198,164,106,.5)}
-.pc{position:relative;border-radius:4px;overflow:hidden;cursor:pointer;
- background-image:var(--img);background-size:300% 300%;
- transition:transform .55s cubic-bezier(.2,.9,.3,1),filter .4s;
- filter:brightness(.82) saturate(.9)}
-.pc.set{filter:none;cursor:default;transform:none!important}
-.pc:after{content:"";position:absolute;inset:0;border:1px solid rgba(255,255,255,.1);border-radius:4px}
-.pcount{text-align:center;font-size:11px;letter-spacing:.18em;color:var(--accent);margin-top:14px}
-.letterwrap{padding:18px 0 54px}
+.letterwrap{padding:16px 0 56px}
 .letter{padding:26px 22px;text-align:center}
 .letter p{font-family:var(--display);font-size:15px;line-height:2}
 .letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
 .letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
  font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+.mos{display:grid;grid-template-columns:repeat(var(--cols),1fr);
+ grid-template-rows:repeat(var(--rows),1fr);gap:1.5px;width:100%;height:100%}
+.mos i{display:block;background-size:cover;background-position:center;background-repeat:no-repeat}
+
+body{background:radial-gradient(80% 60% at 50% 40%,#1A1410,#070504 72%)}
+.stage{display:grid;place-items:center;padding:16px 0 0;perspective:1200px}
+.doorframe{position:relative;width:min(84vw,340px);aspect-ratio:0.66;transform-style:preserve-3d;
+ border:9px solid #2E1014;border-radius:5px;
+ box-shadow:0 26px 54px rgba(0,0,0,.75),0 0 0 1px rgba(220,180,120,.18)}
+.room{position:absolute;inset:0;border-radius:4px;overflow:hidden;
+ background:radial-gradient(70% 60% at 50% 46%,#3A2414,#0B0806 78%);
+ box-shadow:inset 0 0 60px rgba(0,0,0,.9)}
+.room:after{content:"";position:absolute;left:0;right:0;bottom:0;height:13%;
+ background:linear-gradient(180deg,#20140A,#0A0604);box-shadow:0 -14px 30px rgba(0,0,0,.5)}
+.room .tree{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);width:66%;height:66%;
+ clip-path:polygon(50% 0,62% 22%,56% 22%,70% 44%,62% 44%,78% 66%,68% 66%,88% 92%,12% 92%,32% 66%,22% 66%,38% 44%,30% 44%,44% 22%,38% 22%)}
+.room .tree .mos{gap:1px}
+.room .glow{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:120%;height:120%;
+ background:radial-gradient(circle,rgba(255,190,110,.3),transparent 62%);pointer-events:none}
+.room .stt{position:absolute;left:50%;top:20%;transform:translateX(-50%);width:8%;aspect-ratio:1;
+ background:radial-gradient(circle at 40% 40%,#FFF3C9,#E8B95C);border-radius:50%;
+ box-shadow:0 0 22px 8px rgba(255,200,110,.5);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.room .txt{position:absolute;left:0;right:0;top:5%;text-align:center;font-family:var(--display);
+ font-size:13px;color:#F4E3C4;opacity:.9}
+.door{position:absolute;inset:0;transform-origin:right center;transform-style:preserve-3d;
+ transition:transform 1.5s cubic-bezier(.4,.05,.2,1);cursor:pointer;
+ background:linear-gradient(100deg,#5A1A20,#3E1016 40%,#2C0B10);
+ box-shadow:0 26px 50px rgba(0,0,0,.7),inset 0 0 0 2px rgba(220,180,120,.25);
+ border-radius:4px}
+.doorframe.open .door{transform:rotateY(-82deg)}
+.door .pn{position:absolute;border:2px solid rgba(214,178,120,.35);border-radius:3px;
+ background:linear-gradient(160deg,#4A1418,#33100F)}
+.door .pn:after{content:"";position:absolute;inset:6px;border:1px solid rgba(214,178,120,.22);border-radius:2px}
+.door .pn.a{left:10%;right:10%;top:6%;height:34%}
+.door .pn.b{left:10%;right:10%;top:44%;height:22%}
+.door .pn.c{left:10%;right:10%;top:70%;height:24%}
+.door .knob{position:absolute;left:8%;top:50%;width:12px;height:12px;border-radius:50%;
+ background:radial-gradient(circle at 35% 30%,#F2DCA8,#A9823E);box-shadow:0 0 0 3px rgba(0,0,0,.25)}
+.door .wreathdoor{position:absolute;left:50%;top:24%;transform:translateX(-50%);width:26%;aspect-ratio:1;
+ border-radius:50%;border:6px solid #2F4A34;box-shadow:inset 0 0 10px rgba(0,0,0,.5)}
+.tip{text-align:center;font-size:12px;color:var(--soft);margin-top:14px}
 </style>
 </head>
 <body data-slug="stained-glass" data-deco="none" class="is-locked">
 <section class="gate " id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M50 12l9 24 25 2-19 17 6 25-21-13-21 13 6-25-19-17 25-2z"/></svg>
+<path d="M50 18c-13 0-20 10-20 24v14l-7 10h54l-7-10V42c0-14-7-24-20-24z"/>
+<path d="M44 74a6 6 0 0 0 12 0"/><path d="M50 18v-6"/></svg>
   <p class="k">كريسمس · فخم داكن</p>
   <h1>يا ملك</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -124,31 +153,32 @@ body{background:radial-gradient(90% 60% at 50% 4%,#2A1F33,#0C0810 72%)}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · فخم داكن</p>
-  <h1 class="h">ركّب الصورة</h1>
-  <p class="s">تسع قطع مبعثرة. ركّبهم… ورا الصورة فيه كلام.</p>
+  <h1 class="h">باب بيتفتح على شجرة</h1>
+  <p class="s">افتح الباب. جوه البيت شجرة معمولة من صورنا.</p>
 </header>
-<section class="puzwrap">
-  <div class="puz" id="puz" style="--img:url(/assets/img/x15c-stained-glass.jpg)"><button class="pc" type="button" data-i="0" style="background-position:0% 0%"></button>
-    <button class="pc" type="button" data-i="1" style="background-position:50% 0%"></button>
-    <button class="pc" type="button" data-i="2" style="background-position:100% 0%"></button>
-    <button class="pc" type="button" data-i="3" style="background-position:0% 50%"></button>
-    <button class="pc" type="button" data-i="4" style="background-position:50% 50%"></button>
-    <button class="pc" type="button" data-i="5" style="background-position:100% 50%"></button>
-    <button class="pc" type="button" data-i="6" style="background-position:0% 100%"></button>
-    <button class="pc" type="button" data-i="7" style="background-position:50% 100%"></button>
-    <button class="pc" type="button" data-i="8" style="background-position:100% 100%"></button></div>
-</section>
-<p class="pcount" id="pCount">٠ / ٩ قطع</p>
-<section class="letterwrap wrap">
-  <div class="card letter" id="pLetter" hidden>
-    <p>في الكنيسة، النور بيدخل من الزجاج وبيتلون.</p>
-    <p style="margin-top:12px">«كل لون في الزجاج محتاج النور، وأنا محتاجك.»</p>
-    <p class="sg">بحبك 🕯️</p>
-    <p class="cl">نورك بيعدّي من أي حاجة، زي شباك ملوّن.</p>
+<section class="stage">
+  <div class="doorframe" id="dframe">
+    <div class="room">
+      <span class="glow"></span>
+      <div class="tree"><div class="mos" style="--cols:11;--rows:14"><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:11% 5%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:52% 72%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:93% 39%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:34% 6%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:75% 73%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:16% 40%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:57% 7%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:98% 74%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:39% 41%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:80% 8%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:21% 75%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:62% 42%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:3% 9%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:44% 76%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:85% 43%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:26% 10%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:67% 77%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:8% 44%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:49% 11%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:90% 78%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:31% 45%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:72% 12%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:13% 79%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:54% 46%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:95% 13%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:36% 80%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:77% 47%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:18% 14%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:59% 81%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:0% 48%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:41% 15%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:82% 82%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:23% 49%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:64% 16%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:5% 83%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:46% 50%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:87% 17%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:28% 84%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:69% 51%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:10% 18%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:51% 85%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:92% 52%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:33% 19%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:74% 86%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:15% 53%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:56% 20%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:97% 87%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:38% 54%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:79% 21%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:20% 88%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:61% 55%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:2% 22%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:43% 89%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:84% 56%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:25% 23%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:66% 90%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:7% 57%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:48% 24%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:89% 91%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:30% 58%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:71% 25%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:12% 92%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:53% 59%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:94% 26%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:35% 93%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:76% 60%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:17% 27%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:58% 94%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:99% 61%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:40% 28%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:81% 95%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:22% 62%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:63% 29%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:4% 96%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:45% 63%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:86% 30%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:27% 97%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:68% 64%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:9% 31%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:50% 98%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:91% 65%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:32% 32%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:73% 99%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:14% 66%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:55% 33%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:96% 0%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:37% 67%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:78% 34%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:19% 1%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:60% 68%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:1% 35%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:42% 2%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:83% 69%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:24% 36%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:65% 3%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:6% 70%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:47% 37%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:88% 4%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:29% 71%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:70% 38%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:11% 5%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:52% 72%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:93% 39%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:34% 6%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:75% 73%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:16% 40%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:57% 7%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:98% 74%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:39% 41%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:80% 8%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:21% 75%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:62% 42%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:3% 9%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:44% 76%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:85% 43%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:26% 10%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:67% 77%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:8% 44%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:49% 11%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:90% 78%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:31% 45%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:72% 12%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:13% 79%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:54% 46%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:95% 13%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:36% 80%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:77% 47%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:18% 14%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:59% 81%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:0% 48%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:41% 15%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:82% 82%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:23% 49%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:64% 16%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:5% 83%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:46% 50%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:87% 17%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:28% 84%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:69% 51%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:10% 18%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:51% 85%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:92% 52%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:33% 19%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:74% 86%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:15% 53%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:56% 20%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:97% 87%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:38% 54%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:79% 21%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-5.jpg);background-position:20% 88%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-1.jpg);background-position:61% 55%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-2.jpg);background-position:2% 22%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-3.jpg);background-position:43% 89%"></i><i style="background-image:url(/assets/img/x15p-stained-glass-4.jpg);background-position:84% 56%"></i></div></div>
+      <span class="stt"></span>
+      <p class="txt">يا ملك</p>
+    </div>
+    <div class="door" id="door">
+      <span class="pn a"></span><span class="pn b"></span><span class="pn c"></span>
+      <span class="wreathdoor"></span><span class="knob"></span>
+    </div>
   </div>
 </section>
+<p class="tip" id="dTip">دوس على الباب</p>
+<section class="letterwrap wrap"><div id="drLetter" hidden><div class="card letter">
+  <p>«كل لون في الزجاج محتاج النور، وأنا محتاجك.»</p>
+  <p style="margin-top:10px">كل سنة وانتي النور اللي بيدخل من الشباك.</p>
+  <p class="sg">بحبك 🕯️</p>
+  <p class="cl">نورك بيعدّي من أي حاجة، زي شباك ملوّن.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -159,7 +189,7 @@ body{background:radial-gradient(90% 60% at 50% 4%,#2A1F33,#0C0810 72%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -236,23 +266,11 @@ body{background:radial-gradient(90% 60% at 50% 4%,#2A1F33,#0C0810 72%)}
 })();
 
 (function(){
-  var puz=document.getElementById('puz'), pcs=[].slice.call(document.querySelectorAll('.pc')),
-      cnt=document.getElementById('pCount'), letter=document.getElementById('pLetter'), done=0;
-  function num(n){return ['\u0660','\u0661','\u0662','\u0663','\u0664','\u0665','\u0666','\u0667','\u0668','\u0669'][n];}
-  pcs.forEach(function(p){
-    var dx=(Math.random()*44-22).toFixed(1), dy=(Math.random()*44-22).toFixed(1),
-        rr=(Math.random()*24-12).toFixed(1);
-    p.style.transform='translate('+dx+'px,'+dy+'px) rotate('+rr+'deg)';
-    p.addEventListener('click',function(){
-      if(p.classList.contains('set'))return;
-      p.classList.add('set'); done++;
-      cnt.textContent=num(done)+' / \u0669 \u0642\u0637\u0639';
-      if(done>=pcs.length){
-        puz.classList.add('done'); cnt.textContent='\u0627\u0644\u0635\u0648\u0631\u0629 \u0643\u0627\u0645\u0644\u0629';
-        letter.hidden=false;
-        window.setTimeout(function(){letter.scrollIntoView({behavior:'smooth',block:'center'});},500);
-      }
-    });
+  var f=document.getElementById('dframe'), tip=document.getElementById('dTip'),
+      box=document.getElementById('drLetter');
+  document.getElementById('door').addEventListener('click',function(){
+    f.classList.add('open'); tip.textContent='الباب فتح';
+    if(box.hidden) window.setTimeout(function(){box.hidden=false;},1200);
   });
 })();</script>
 </body>

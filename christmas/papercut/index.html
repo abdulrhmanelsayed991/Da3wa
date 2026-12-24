@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>خريطة سنتنا · دعوة</title>
+<title>شراب مليان صور · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — فني ورقي. يا هنا.">
 <meta name="theme-color" content="#14201F">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,51 +82,47 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#14201F;--ink:#EAF2EE;--accent:#8FBFB4;--accentink:#12222C;--paper:#FBFBF6;--paperink:#1E2C2A;--soft:rgba(234,242,238,.68);--display:'Alexandria';--font:'Tajawal'}
 
-body{background:#0E1A16}
-.head{padding:30px 0 6px;text-align:center}
-.head .h{margin-top:6px}
-.head .s{margin-top:8px}
-.mapwrap{padding:8px 0 0}
-.map{position:relative;width:100%;height:64svh;min-height:360px;border-radius:10px;overflow:hidden;
- background:#16261F;border:1px solid rgba(255,255,255,.1);box-shadow:0 20px 44px rgba(0,0,0,.5)}
-.map:before{content:"";position:absolute;inset:-10%;
- background-image:repeating-linear-gradient(0deg,rgba(198,164,106,.18) 0 2px,transparent 2px 64px),
- repeating-linear-gradient(90deg,rgba(198,164,106,.18) 0 2px,transparent 2px 74px),
- repeating-linear-gradient(45deg,rgba(120,180,160,.1) 0 1px,transparent 1px 22px);}
-.map:after{content:"";position:absolute;left:0;right:0;top:46%;height:9px;background:rgba(90,150,140,.16)}
-.pin{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;
- align-items:center;gap:2px;z-index:2}
-.pin__dot{width:26px;height:26px;border-radius:50% 50% 50% 4px;transform:rotate(45deg);
- background:var(--accent);box-shadow:0 4px 10px rgba(0,0,0,.5);display:grid;place-items:center;
- transition:.3s}
-.pin__dot b{transform:rotate(-45deg);font-size:11px;color:var(--accentink)}
-.pin.done .pin__dot{background:#5D8F7F}
-.pin.home .pin__dot{background:#E7C77E;animation:pulse 2.2s ease-in-out infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(231,199,126,.5)}50%{box-shadow:0 0 0 12px rgba(231,199,126,0)}}
-.pin__lb{font-size:9px;color:rgba(240,235,220,.6);white-space:nowrap}
-.pop{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));
- max-width:456px;margin:0 auto;z-index:25;background:var(--paper);color:var(--paperink);
- border-radius:10px;padding:12px;display:flex;gap:12px;box-shadow:0 22px 44px rgba(0,0,0,.55);
- transform:translateY(120%);transition:transform .45s cubic-bezier(.2,.9,.3,1)}
-.pop.on{transform:none}
-.pop img{width:84px;height:84px;object-fit:cover;border-radius:7px;flex:none}
-.pop .t{font-family:var(--display);font-size:14px;margin-bottom:4px}
-.pop .l{font-size:11.5px;line-height:1.7;color:#5A463C}
-.pop .x{position:absolute;top:6px;left:8px;font-size:15px;color:#8A7566}
-.mapnote{text-align:center;font-size:11px;letter-spacing:.16em;color:var(--accent);margin-top:12px}
-.letterwrap{padding:22px 0 54px}
+.letterwrap{padding:16px 0 56px}
 .letter{padding:26px 22px;text-align:center}
 .letter p{font-family:var(--display);font-size:15px;line-height:2}
 .letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
 .letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
  font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+.mos{display:grid;grid-template-columns:repeat(var(--cols),1fr);
+ grid-template-rows:repeat(var(--rows),1fr);gap:1.5px;width:100%;height:100%}
+.mos i{display:block;background-size:cover;background-position:center;background-repeat:no-repeat}
+
+body{background:radial-gradient(80% 55% at 50% 100%,#3A1712,#0B0605 70%)}
+.stage{display:grid;place-items:center;padding:30px 0 0;position:relative}
+.stk{position:relative;width:min(74vw,300px);aspect-ratio:0.82;
+ clip-path:polygon(30% 0,64% 0,64% 12%,60% 58%,92% 66%,96% 82%,86% 94%,58% 98%,34% 92%,26% 62%,24% 14%);
+ filter:drop-shadow(0 26px 40px rgba(0,0,0,.6))}
+.stk .mos{gap:2px}
+.stk:after{content:"";position:absolute;inset:0;
+ background:linear-gradient(180deg,rgba(255,255,255,.06),transparent 30%,rgba(0,0,0,.42))}
+.cuff{position:absolute;left:24%;right:36%;top:-2%;height:9%;border-radius:6px;
+ background:linear-gradient(180deg,#FBF3E4,#E6D6BC);box-shadow:0 6px 14px rgba(0,0,0,.45);
+ background-image:repeating-linear-gradient(90deg,rgba(160,40,40,.25) 0 6px,transparent 6px 14px)}
+.spill{position:absolute;left:24%;top:2%;width:20%;aspect-ratio:1;background:#FBF6EC;padding:4px;
+ border-radius:2px;box-shadow:0 10px 20px rgba(0,0,0,.5);transform:rotate(-12deg);
+ background-image:var(--p);background-size:cover;background-position:center}
+.spill.b{left:54%;top:6%;transform:rotate(9deg);width:17%}
+.fireglow{position:absolute;bottom:-6%;left:50%;transform:translateX(-50%);width:80%;height:26%;
+ background:radial-gradient(50% 60% at 50% 100%,rgba(255,150,60,.35),transparent 70%);pointer-events:none}
+.tip{text-align:center;font-size:12px;color:var(--soft);margin-top:20px;position:relative;z-index:3}
 </style>
 </head>
-<body data-slug="papercut" data-deco="none" class="is-locked">
-<section class="gate " id="gate"><div class="gate__in">
+<body data-slug="papercut" data-deco="bokeh" class="is-locked">
+<section class="gate g--paper" id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M42 18h16M50 18v8"/><circle cx="50" cy="56" r="28"/>
-<path d="M32 46c6-6 12-6 18 0s12 6 18 0" opacity=".7"/><path d="M32 66c6-6 12-6 18 0s12 6 18 0" opacity=".7"/></svg>
+<path d="M50 10v80M15 30l70 40M85 30L15 70"/>
+<path d="M50 26l-9-9M50 26l9-9M50 74l-9 9M50 74l9 9"/>
+<path d="M28 36l-12 3M28 36l3-12M72 64l12-3M72 64l-3 12"/>
+<path d="M72 36l12 3M72 36l-3-12M28 64l-12-3M28 64l3 12"/></svg>
   <p class="k">كريسمس · فني ورقي</p>
   <h1>يا هنا</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -140,32 +136,24 @@ body{background:#0E1A16}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · فني ورقي</p>
-  <h1 class="h">خريطة سنتنا</h1>
-  <p class="s">كل دبوس مكان، وكل مكان فيه ذكرى. افتحهم كلهم…</p>
+  <h1 class="h">شراب مليان صور</h1>
+  <p class="s">مش شراب جانب شجرة. الشراب نفسه معمول من الصور.</p>
 </header>
-<section class="mapwrap wrap">
-  <div class="map" id="map"><button class="pin" type="button" data-i="0" style="left:18%;top:22%"><span class="pin__dot"><b>١</b></span><span class="pin__lb">أول مرة</span></button>
-    <button class="pin" type="button" data-i="1" style="left:72%;top:30%"><span class="pin__dot"><b>٢</b></span><span class="pin__lb">قهوتنا</span></button>
-    <button class="pin" type="button" data-i="2" style="left:30%;top:58%"><span class="pin__dot"><b>٣</b></span><span class="pin__lb">المشوار</span></button>
-    <button class="pin" type="button" data-i="3" style="left:80%;top:66%"><span class="pin__dot"><b>٤</b></span><span class="pin__lb">السينما</span></button>
-    <button class="pin home" type="button" data-i="4" style="left:52%;top:84%"><span class="pin__dot"><b>٥</b></span><span class="pin__lb">البيت</span></button></div>
-  <p class="mapnote" id="mNote">٠ / ٥ أماكن</p>
+<section class="stage">
+  <div class="stk"><div class="mos" style="--cols:9;--rows:13"><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:11% 5%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:52% 72%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:93% 39%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:34% 6%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:75% 73%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:16% 40%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:57% 7%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:98% 74%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:39% 41%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:80% 8%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:21% 75%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:62% 42%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:3% 9%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:44% 76%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:85% 43%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:26% 10%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:67% 77%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:8% 44%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:49% 11%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:90% 78%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:31% 45%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:72% 12%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:13% 79%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:54% 46%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:95% 13%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:36% 80%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:77% 47%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:18% 14%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:59% 81%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:0% 48%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:41% 15%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:82% 82%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:23% 49%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:64% 16%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:5% 83%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:46% 50%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:87% 17%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:28% 84%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:69% 51%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:10% 18%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:51% 85%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:92% 52%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:33% 19%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:74% 86%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:15% 53%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:56% 20%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:97% 87%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:38% 54%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:79% 21%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:20% 88%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:61% 55%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:2% 22%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:43% 89%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:84% 56%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:25% 23%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:66% 90%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:7% 57%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:48% 24%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:89% 91%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:30% 58%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:71% 25%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:12% 92%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:53% 59%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:94% 26%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:35% 93%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:76% 60%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:17% 27%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:58% 94%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:99% 61%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:40% 28%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:81% 95%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:22% 62%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:63% 29%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:4% 96%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:45% 63%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:86% 30%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:27% 97%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:68% 64%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:9% 31%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:50% 98%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:91% 65%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:32% 32%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:73% 99%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:14% 66%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:55% 33%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:96% 0%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:37% 67%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:78% 34%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:19% 1%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:60% 68%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:1% 35%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:42% 2%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:83% 69%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:24% 36%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:65% 3%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:6% 70%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:47% 37%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:88% 4%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:29% 71%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:70% 38%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:11% 5%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:52% 72%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:93% 39%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:34% 6%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:75% 73%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:16% 40%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:57% 7%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:98% 74%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:39% 41%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:80% 8%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:21% 75%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:62% 42%"></i><i style="background-image:url(/assets/img/x15p-papercut-3.jpg);background-position:3% 9%"></i><i style="background-image:url(/assets/img/x15p-papercut-4.jpg);background-position:44% 76%"></i><i style="background-image:url(/assets/img/x15p-papercut-5.jpg);background-position:85% 43%"></i><i style="background-image:url(/assets/img/x15p-papercut-1.jpg);background-position:26% 10%"></i><i style="background-image:url(/assets/img/x15p-papercut-2.jpg);background-position:67% 77%"></i></div><span class="cuff"></span></div>
+  <span class="spill" style="--p:url(/assets/img/x15p-papercut-3.jpg)"></span>
+  <span class="spill b" style="--p:url(/assets/img/x15p-papercut-4.jpg)"></span>
+  <span class="fireglow"></span>
 </section>
-<div class="pop" id="mPop" hidden>
-  <img id="mImg" src="" alt="">
-  <div><p class="t" id="mT"></p><p class="l" id="mL"></p></div>
-  <button class="x" id="mX" type="button" aria-label="اقفل">✕</button>
-</div>
-<section class="letterwrap wrap">
-  <div class="card letter" id="mLetter" hidden>
-    <p>«أحلى حاجة فينا إننا مش متشابهين، وبس مكملين بعض.»</p>
-    <p style="margin-top:12px">كل سنة وانت الطبقة اللي بتنقذ الصورة.</p>
-    <p class="sg">احنا 🤍</p>
-    <p class="cl">قصّيتي السنة دي على مقاس قلبي.</p>
-  </div>
-</section>
+<p class="tip" id="sTip">دوس على الشراب</p>
+<section class="letterwrap wrap"><div id="skLetter" hidden><div class="card letter">
+  <p>«أحلى حاجة فينا إننا مش متشابهين، وبس مكملين بعض.»</p>
+  <p style="margin-top:10px">كل سنة وانت الطبقة اللي بتنقذ الصورة.</p>
+  <p class="sg">احنا 🤍</p>
+  <p class="cl">قصّيتي السنة دي على مقاس قلبي.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -176,7 +164,7 @@ body{background:#0E1A16}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -253,26 +241,12 @@ body{background:#0E1A16}
 })();
 
 (function(){
-  var pins=[].slice.call(document.querySelectorAll('.pin')),
-      pop=document.getElementById('mPop'), img=document.getElementById('mImg'),
-      t=document.getElementById('mT'), l=document.getElementById('mL'),
-      note=document.getElementById('mNote'), letter=document.getElementById('mLetter'),
-      caps=["ورق مقصوص", "مقص", "طبقات", "شجرة ورق", "ظل"], lines=["قصّيت ورق كتير لحد ما طلعت صورتنا.", "شغلك بيشبهك: هادي ومظبوط", "بتشوفي التفاصيل اللي حد مايشوفهاش", "كل سنة واحنا مركّبين صح.", "زي ما احنا بالظبط."], srcs=["/assets/img/x15p-papercut-1.jpg", "/assets/img/x15p-papercut-2.jpg", "/assets/img/x15p-papercut-3.jpg", "/assets/img/x15p-papercut-4.jpg", "/assets/img/x15p-papercut-5.jpg"], seen=0;
-  function num(n){return ['\u0660','\u0661','\u0662','\u0663','\u0664','\u0665'][n];}
-  pins.forEach(function(p,i){
-    p.addEventListener('click',function(){
-      img.src=srcs[i]; img.alt=caps[i];
-      t.textContent=caps[i]; l.textContent=lines[i];
-      pop.hidden=false; requestAnimationFrame(function(){pop.classList.add('on');});
-      if(!p.classList.contains('done')){
-        p.classList.add('done'); seen++;
-        note.textContent=num(seen)+' / \u0665 \u0623\u0645\u0627\u0643\u0646';
-        if(seen===pins.length){ letter.hidden=false; }
-      }
-    });
-  });
-  document.getElementById('mX').addEventListener('click',function(){
-    pop.classList.remove('on'); window.setTimeout(function(){pop.hidden=true;},380);
+  var s=document.querySelector('.stk'), tip=document.getElementById('sTip'),
+      box=document.getElementById('skLetter');
+  s.addEventListener('click',function(){
+    tip.textContent='كل سنة والشراب مليان حاجات حلوة';
+    if(box.hidden){ box.hidden=false;
+      window.setTimeout(function(){box.scrollIntoView({behavior:'smooth',block:'center'});},120); }
   });
 })();</script>
 </body>

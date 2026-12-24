@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ألبوم السنة · دعوة</title>
+<title>شريط صور بيلف شجرة · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — ذكريات معلّقة. يا دودو.">
 <meta name="theme-color" content="#1A1712">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,39 +82,39 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#1A1712;--ink:#F1E9DA;--accent:#D6B27A;--accentink:#0F2A1A;--paper:#FBF5E9;--paperink:#2E271B;--soft:rgba(241,233,218,.66);--display:'IBM Plex Sans Arabic';--font:'Tajawal'}
 
-body{background:radial-gradient(80% 50% at 50% 0,#2A1A1E,#0B0709 70%)}
-.head{padding:32px 0 6px;text-align:center}
-.head .h{margin-top:6px}
-.head .s{margin-top:8px}
-.bookwrap{padding:14px 0 0;display:grid;place-items:center;perspective:1400px}
-.book{position:relative;width:min(86vw,360px);aspect-ratio:3/4}
-.sheet{position:absolute;inset:0;background:var(--paper);color:var(--paperink);
- border-radius:4px;padding:16px;box-shadow:0 24px 50px rgba(0,0,0,.55);
- transform-origin:left center;transition:transform .62s cubic-bezier(.3,.9,.3,1),opacity .5s;
- display:flex;flex-direction:column;gap:10px;overflow:hidden;display:none}
-.sheet.on{display:flex}
-.sheet.turn{transform:rotateY(-104deg);opacity:.35}
-.sheet .ph{flex:1;border-radius:3px;overflow:hidden;background:#EFE3CE;min-height:0}
-.sheet .ph img{width:100%;height:100%;object-fit:cover}
-.sheet .cap{font-family:var(--display);font-size:15px;line-height:1.6}
-.sheet .ln{font-size:12px;color:#6B5245;line-height:1.8}
-.sheet .no{font-size:9.5px;letter-spacing:.2em;color:#A38A76}
-.sheet.cover{background:linear-gradient(150deg,#3A2328,#1D1216);color:#F1E3D3;
- align-items:center;justify-content:center;text-align:center;padding:26px}
-.sheet.cover .t{font-family:var(--display);font-size:22px;line-height:1.5}
-.sheet.cover .u{font-size:11px;letter-spacing:.24em;color:#C6A46A;margin-top:10px}
-.sheet.last{background:linear-gradient(160deg,#FBF1E7,#F2E3D1)}
-.bar{display:flex;align-items:center;justify-content:center;gap:14px;padding:16px 0 4px}
-.bar button{font-size:12px;padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.24);
- color:var(--ink);min-width:92px}
-.bar button[disabled]{opacity:.3}
-.dots{display:flex;gap:6px}
-.dots i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.3)}
-.dots i.on{background:var(--accent);width:14px;border-radius:3px}
-.tail{padding:6px 0 54px}
+.letterwrap{padding:16px 0 56px}
+.letter{padding:26px 22px;text-align:center}
+.letter p{font-family:var(--display);font-size:15px;line-height:2}
+.letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
+.letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
+ font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+body{background:radial-gradient(80% 60% at 50% 10%,#101A22,#050708 72%)}
+.stage{position:relative;width:min(94vw,420px);margin:6px auto 0;aspect-ratio:0.86}
+.treeout{position:absolute;left:50%;top:2%;transform:translateX(-50%);width:80%;height:96%;
+ clip-path:polygon(50% 0,100% 100%,0 100%);
+ background:linear-gradient(180deg,rgba(52,84,62,.5),rgba(16,28,22,.9))}
+.ribbon2{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ribbon2 polyline{fill:none;stroke:rgba(238,206,148,.8);stroke-width:1.4;stroke-dasharray:4 3}
+.pol{position:absolute;width:10.5%;transform:translate(-50%,-50%) rotate(var(--r));
+ background:#FBF6EC;padding:3px 3px 9px;border-radius:1.5px;cursor:pointer;
+ box-shadow:0 8px 16px rgba(0,0,0,.55);transition:transform .3s,box-shadow .3s}
+.pol.on{transform:translate(-50%,-50%) rotate(0deg) scale(1.5);z-index:9;
+ box-shadow:0 18px 34px rgba(0,0,0,.7)}
+.pol img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.pol .n{position:absolute;bottom:1px;left:0;right:0;text-align:center;font-size:6px;color:#6B5040}
+.coilcap{text-align:center;font-size:12.5px;color:var(--soft);min-height:40px;padding:0 26px}
+.coilcap b{display:block;font-family:var(--display);font-size:15px;color:var(--ink);font-weight:400}
+.tstar{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);width:11%;aspect-ratio:1;
+ background:radial-gradient(circle at 40% 40%,#FFF6D8,#E4B96A);border-radius:50%;
+ box-shadow:0 0 24px 10px rgba(255,206,120,.4);
+ clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
 </style>
 </head>
-<body data-slug="polaroid-line" data-deco="none" class="is-locked">
+<body data-slug="polaroid-line" data-deco="stars" class="is-locked">
 <section class="gate g--paper" id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
 <path d="M50 12v8"/><circle cx="50" cy="52" r="26"/><path d="M50 26c-6 6-6 12 0 18 6-6 6-12 0-18z"/>
@@ -132,26 +132,25 @@ body{background:radial-gradient(80% 50% at 50% 0,#2A1A1E,#0B0709 70%)}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · ذكريات معلّقة</p>
-  <h1 class="h">ألبوم السنة</h1>
-  <p class="s">اقلّب الصفحات واحدة واحدة.</p>
+  <h1 class="h">شريط صور بيلف شجرة</h1>
+  <p class="s">مش شجرة مزينة بصور. شريط واحد من صورنا، بيلف ويطلع شجرة.</p>
 </header>
-<section class="bookwrap">
-  <div class="book" id="book"><div class="sheet cover on"><div><p class="no">ألبوم</p><p class="t">يا دودو</p><p class="u">٢٥ · ١٢</p></div></div>
-  <div class="sheet"><p class="no">١ / ٥</p><div class="ph"><img src="/assets/img/x15p-polaroid-line-1.jpg" alt="بولارويد" loading="lazy"></div><p class="cap">بولارويد</p><p class="ln">علّقت صورنا على حبل، زي ما بنعلّق الأمنيات.</p></div>
-  <div class="sheet"><p class="no">٢ / ٥</p><div class="ph"><img src="/assets/img/x15p-polaroid-line-2.jpg" alt="مشابك" loading="lazy"></div><p class="cap">مشابك</p><p class="ln">بتصوري كل حاجة</p></div>
-  <div class="sheet"><p class="no">٣ / ٥</p><div class="ph"><img src="/assets/img/x15p-polaroid-line-3.jpg" alt="حبل" loading="lazy"></div><p class="cap">حبل</p><p class="ln">بتخلي الذكرى تتحفظ</p></div>
-  <div class="sheet"><p class="no">٤ / ٥</p><div class="ph"><img src="/assets/img/x15p-polaroid-line-4.jpg" alt="صورة" loading="lazy"></div><p class="cap">صورة</p><p class="ln">فاضل مكان فاضي، مستنيين نصوره السنة دي.</p></div>
-  <div class="sheet"><p class="no">٥ / ٥</p><div class="ph"><img src="/assets/img/x15p-polaroid-line-5.jpg" alt="لمعة" loading="lazy"></div><p class="cap">لمعة</p><p class="ln">كل سنة وانتي أحلى صورة.</p></div>
-  <div class="sheet last"><p class="no">آخر صفحة</p><p class="cap">«أحلى صورة لسه ماتصورتش.»</p><p class="ln">وهنصورها السنة دي، وأنا واثق.</p><p class="ln" style="margin-top:auto">صورتنا الجاية ❤️</p><p class="ln">كل صورة معاكي بتبقى أحلى من اللي قبلها.</p></div></div>
+<section class="stage">
+  <span class="treeout"></span>
+  <svg class="ribbon2" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    <polyline points="50.0,12.0 53.5,16.5 54.0,20.9 47.0,25.4 40.7,29.9 46.0,34.4 59.4,38.8 63.5,43.3 49.4,47.8 32.7,52.2 36.4,56.7 59.5,61.2 73.8,65.6 58.4,70.1 29.3,74.6 23.7,79.1 52.3,83.5 81.4,88.0" vector-effect="non-scaling-stroke"/></svg>
+  <span class="tstar"></span>
+  <button class="pol" type="button" data-cap="بولارويد" style="left:50.0%;top:12.0%;--r:4deg;zoom:0.80"><img src="/assets/img/x15p-polaroid-line-1.jpg" alt="بولارويد" loading="lazy"><span class="n">بولارويد</span></button><button class="pol" type="button" data-cap="مشابك" style="left:53.5%;top:16.5%;--r:-4deg;zoom:0.83"><img src="/assets/img/x15p-polaroid-line-2.jpg" alt="مشابك" loading="lazy"><span class="n">مشابك</span></button><button class="pol" type="button" data-cap="حبل" style="left:54.0%;top:20.9%;--r:6deg;zoom:0.86"><img src="/assets/img/x15p-polaroid-line-3.jpg" alt="حبل" loading="lazy"><span class="n">حبل</span></button><button class="pol" type="button" data-cap="صورة" style="left:47.0%;top:25.4%;--r:-5deg;zoom:0.90"><img src="/assets/img/x15p-polaroid-line-4.jpg" alt="صورة" loading="lazy"><span class="n">صورة</span></button><button class="pol" type="button" data-cap="لمعة" style="left:40.7%;top:29.9%;--r:5deg;zoom:0.93"><img src="/assets/img/x15p-polaroid-line-5.jpg" alt="لمعة" loading="lazy"><span class="n">لمعة</span></button><button class="pol" type="button" data-cap="بولارويد" style="left:46.0%;top:34.4%;--r:-3deg;zoom:0.96"><img src="/assets/img/x15p-polaroid-line-1.jpg" alt="بولارويد" loading="lazy"><span class="n">بولارويد</span></button><button class="pol" type="button" data-cap="مشابك" style="left:59.4%;top:38.8%;--r:4deg;zoom:0.99"><img src="/assets/img/x15p-polaroid-line-2.jpg" alt="مشابك" loading="lazy"><span class="n">مشابك</span></button><button class="pol" type="button" data-cap="حبل" style="left:63.5%;top:43.3%;--r:-4deg;zoom:1.03"><img src="/assets/img/x15p-polaroid-line-3.jpg" alt="حبل" loading="lazy"><span class="n">حبل</span></button><button class="pol" type="button" data-cap="صورة" style="left:49.4%;top:47.8%;--r:6deg;zoom:1.06"><img src="/assets/img/x15p-polaroid-line-4.jpg" alt="صورة" loading="lazy"><span class="n">صورة</span></button><button class="pol" type="button" data-cap="لمعة" style="left:32.7%;top:52.2%;--r:-5deg;zoom:1.09"><img src="/assets/img/x15p-polaroid-line-5.jpg" alt="لمعة" loading="lazy"><span class="n">لمعة</span></button><button class="pol" type="button" data-cap="بولارويد" style="left:36.4%;top:56.7%;--r:5deg;zoom:1.12"><img src="/assets/img/x15p-polaroid-line-1.jpg" alt="بولارويد" loading="lazy"><span class="n">بولارويد</span></button><button class="pol" type="button" data-cap="مشابك" style="left:59.5%;top:61.2%;--r:-3deg;zoom:1.16"><img src="/assets/img/x15p-polaroid-line-2.jpg" alt="مشابك" loading="lazy"><span class="n">مشابك</span></button><button class="pol" type="button" data-cap="حبل" style="left:73.8%;top:65.6%;--r:4deg;zoom:1.19"><img src="/assets/img/x15p-polaroid-line-3.jpg" alt="حبل" loading="lazy"><span class="n">حبل</span></button><button class="pol" type="button" data-cap="صورة" style="left:58.4%;top:70.1%;--r:-4deg;zoom:1.22"><img src="/assets/img/x15p-polaroid-line-4.jpg" alt="صورة" loading="lazy"><span class="n">صورة</span></button><button class="pol" type="button" data-cap="لمعة" style="left:29.3%;top:74.6%;--r:6deg;zoom:1.25"><img src="/assets/img/x15p-polaroid-line-5.jpg" alt="لمعة" loading="lazy"><span class="n">لمعة</span></button><button class="pol" type="button" data-cap="بولارويد" style="left:23.7%;top:79.1%;--r:-5deg;zoom:1.29"><img src="/assets/img/x15p-polaroid-line-1.jpg" alt="بولارويد" loading="lazy"><span class="n">بولارويد</span></button><button class="pol" type="button" data-cap="مشابك" style="left:52.3%;top:83.5%;--r:5deg;zoom:1.32"><img src="/assets/img/x15p-polaroid-line-2.jpg" alt="مشابك" loading="lazy"><span class="n">مشابك</span></button><button class="pol" type="button" data-cap="حبل" style="left:81.4%;top:88.0%;--r:-3deg;zoom:1.35"><img src="/assets/img/x15p-polaroid-line-3.jpg" alt="حبل" loading="lazy"><span class="n">حبل</span></button>
 </section>
-<div class="bar">
-  <button id="aPrev" type="button">اللي فات</button>
-  <div class="dots" id="aDots" aria-hidden="true"></div>
-  <button id="aNext" type="button">اقلّب</button>
-</div>
-<div class="tail wrap"></div>
+<p class="coilcap" id="ccap">دوس على أي صورة</p>
+<section class="letterwrap wrap"><div id="clLetter" hidden><div class="card letter">
+  <p>«أحلى صورة لسه ماتصورتش.»</p>
+  <p style="margin-top:10px">وهنصورها السنة دي، وأنا واثق.</p>
+  <p class="sg">صورتنا الجاية ❤️</p>
+  <p class="cl">كل صورة معاكي بتبقى أحلى من اللي قبلها.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -162,7 +161,7 @@ body{background:radial-gradient(80% 50% at 50% 0,#2A1A1E,#0B0709 70%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -239,35 +238,17 @@ body{background:radial-gradient(80% 50% at 50% 0,#2A1A1E,#0B0709 70%)}
 })();
 
 (function(){
-  var sheets=[].slice.call(document.querySelectorAll('.sheet')),
-      dots=document.getElementById('aDots'), prev=document.getElementById('aPrev'),
-      next=document.getElementById('aNext'), cur=0, busy=false;
-  sheets.forEach(function(){dots.appendChild(document.createElement('i'));});
-  var dd=[].slice.call(dots.children);
-  function paint(){
-    sheets.forEach(function(s,i){s.style.zIndex=(sheets.length-i);});
-    dd.forEach(function(d,i){d.classList.toggle('on',i===cur);});
-    prev.disabled=cur===0; next.disabled=cur===sheets.length-1;
-  }
-  function go(dir){
-    if(busy)return; var n=cur+dir;
-    if(n<0||n>=sheets.length)return; busy=true;
-    if(dir>0){
-      var s=sheets[cur]; s.classList.add('turn');
-      window.setTimeout(function(){s.classList.remove('turn');s.classList.remove('on');
-        cur=n; sheets[cur].classList.add('on'); paint(); busy=false;},560);
-    } else {
-      var p=sheets[cur]; p.classList.remove('on'); cur=n;
-      var t=sheets[cur]; t.classList.add('on','turn');
-      void t.offsetWidth; t.classList.remove('turn'); paint(); busy=false;
-    }
-  }
-  next.addEventListener('click',function(){go(1);});
-  prev.addEventListener('click',function(){go(-1);});
-  document.getElementById('book').addEventListener('click',function(e){
-    if(e.target.closest('button'))return; go(1);
+  var ps=[].slice.call(document.querySelectorAll('.pol')),
+      cap=document.getElementById('ccap'), box=document.getElementById('clLetter'), n=0;
+  ps.forEach(function(p){
+    p.addEventListener('click',function(){
+      var was=p.classList.contains('on');
+      ps.forEach(function(q){q.classList.remove('on');});
+      if(!was){p.classList.add('on');cap.innerHTML='<b>'+p.getAttribute('data-cap')+'</b>';
+        if(!p.dataset.s){p.dataset.s='1';n++;}
+        if(n>=3&&box.hidden) box.hidden=false;}
+    });
   });
-  paint();
 })();</script>
 </body>
 </html>

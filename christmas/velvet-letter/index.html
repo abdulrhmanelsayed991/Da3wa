@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>افتح باب كل يوم · دعوة</title>
+<title>شجرة من صورنا · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — رومانسي دافي. يا سارة.">
 <meta name="theme-color" content="#1A1013">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,47 +82,48 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#1A1013;--ink:#F3E3D6;--accent:#C98A8A;--accentink:#2A1414;--paper:#FBF1E7;--paperink:#33201F;--soft:rgba(243,227,214,.66);--display:'Amiri';--font:'Tajawal'}
 
-body{background:radial-gradient(120% 70% at 50% -10%,#33191F,var(--bg) 62%)}
-.head{padding:34px 0 20px;text-align:center}
-.head .h{margin-top:6px}
-.head .s{margin-top:8px;line-height:1.9}
-.calwrap{padding-bottom:30px}
-.cal{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:8px}
-.door{position:relative;aspect-ratio:1/1.18;perspective:900px;padding:0}
-.door__in{position:absolute;inset:0;transform-style:preserve-3d;
- transition:transform .75s cubic-bezier(.3,.8,.3,1)}
-.door.is-open .door__in{transform:rotateY(180deg)}
-.door__f,.door__b{position:absolute;inset:0;backface-visibility:hidden;border-radius:8px;
- display:grid;place-items:center;overflow:hidden}
-.door__f{background:linear-gradient(160deg,#2E1A20,#201216);border:1px solid rgba(243,227,214,.16);
- color:var(--accent);font-family:var(--display);font-size:15px;
- box-shadow:inset 0 0 0 1px rgba(0,0,0,.3),0 8px 18px rgba(0,0,0,.3)}
-.door__f:before{content:"";position:absolute;top:0;left:50%;width:1px;height:100%;
- background:linear-gradient(rgba(243,227,214,.22),transparent)}
-.door__f span{position:relative}
-.door__b{transform:rotateY(180deg);background:var(--paper);color:var(--paperink);
- padding:5px;text-align:center;font-size:10.5px;line-height:1.5}
-.door__b img{width:100%;height:100%;object-fit:cover;border-radius:5px}
-.door__b .t{font-family:var(--display);font-size:12px}
-.door__b .r{font-size:9px;letter-spacing:.2em;color:#8A6A5E;display:block;margin-bottom:2px}
-.calprog{text-align:center;font-size:11px;color:var(--soft);margin-top:16px;letter-spacing:.14em}
-.final{margin-top:6px;padding-bottom:46px}
-.final .card{padding:26px 22px;position:relative}
-.final .seal{width:44px;height:44px;border-radius:50%;background:var(--accent);
- display:grid;place-items:center;color:var(--accentink);font-size:17px;margin:0 auto 14px;
- box-shadow:0 6px 16px rgba(0,0,0,.35)}
-.final p{font-family:var(--display);font-size:15.5px;line-height:2;text-align:center}
-.final .ln{margin-bottom:10px}
-.final .sg{margin-top:16px;font-size:13px;color:#8A6A5E;text-align:center}
-.final .cl{margin-top:14px;padding-top:14px;border-top:1px solid rgba(0,0,0,.12);
- font-size:12.5px;text-align:center;color:#6C4A42}
+.mos{display:grid;grid-template-columns:repeat(var(--cols),1fr);
+ grid-template-rows:repeat(var(--rows),1fr);gap:2px;width:100%;height:100%}
+.mos i{display:block;background-size:cover;background-position:center;
+ background-repeat:no-repeat;filter:saturate(1.05)}
+
+body{background:radial-gradient(90% 55% at 50% 0,#123028,#060F0C 68%)}
+.hero{padding:30px 0 6px;text-align:center}
+.hero .h{margin-top:6px;font-size:29px}
+.hero .s{margin-top:8px;line-height:1.8}
+.stage{display:grid;place-items:center;padding:6px 0 0;position:relative}
+.treewrap{position:relative;width:min(94vw,430px);height:min(66svh,520px)}
+.tree{position:absolute;inset:0;clip-path:polygon(50% 0,57% 9%,52% 9%,63% 24%,55% 24%,68% 42%,58% 42%,74% 62%,62% 62%,80% 84%,56% 84%,56% 100%,44% 100%,44% 84%,20% 84%,38% 62%,26% 62%,42% 42%,32% 42%,45% 24%,37% 24%,48% 9%,43% 9%);z-index:1;
+ filter:drop-shadow(0 26px 40px rgba(0,0,0,.6))}
+.tree .mos{gap:2px}
+.tree .mos i{border-radius:1px;outline:1px solid rgba(255,255,255,.14)}
+.tree:after{content:"";position:absolute;inset:0;
+ background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 24%,transparent 70%,rgba(0,0,0,.45))}
+.glowback{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);
+ width:120%;height:120%;border-radius:50%;pointer-events:none;
+ background:radial-gradient(45% 45% at 50% 50%,rgba(255,190,110,.18),rgba(255,150,60,.06) 55%,transparent 72%)}
+.star{position:absolute;top:-5%;left:50%;transform:translateX(-50%);width:23%;z-index:4;
+ aspect-ratio:1;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-size:cover;
+ filter:drop-shadow(0 0 18px rgba(255,214,120,.85)) drop-shadow(0 0 44px rgba(255,180,60,.5));
+ animation:starPulse 3.4s ease-in-out infinite;z-index:3}
+@keyframes starPulse{0%,100%{filter:drop-shadow(0 0 14px rgba(255,214,120,.7)) drop-shadow(0 0 34px rgba(255,180,60,.4))}
+ 50%{filter:drop-shadow(0 0 26px rgba(255,224,150,1)) drop-shadow(0 0 60px rgba(255,180,60,.65))}}
+.bulb{position:absolute;width:6px;height:6px;border-radius:50%;background:#FFD98A;
+ box-shadow:0 0 8px 3px rgba(255,200,110,.75);animation:tw 2.6s ease-in-out infinite;z-index:2}
+@keyframes tw{0%,100%{opacity:.45}50%{opacity:1}}
+.tip{text-align:center;font-size:11.5px;color:var(--soft);margin-top:16px;letter-spacing:.06em}
+.letterwrap{padding:18px 0 56px}
+.letter{padding:26px 22px;text-align:center}
+.letter p{font-family:var(--display);font-size:15px;line-height:2}
+.letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
+.letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
+ font-size:12.5px;color:#6C4A42}
 </style>
 </head>
 <body data-slug="velvet-letter" data-deco="snow" class="is-locked">
 <section class="gate " id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M50 18c-13 0-20 10-20 24v14l-7 10h54l-7-10V42c0-14-7-24-20-24z"/>
-<path d="M44 74a6 6 0 0 0 12 0"/><path d="M50 18v-6"/></svg>
+<path d="M50 12l9 24 25 2-19 17 6 25-21-13-21 13 6-25-19-17 25-2z"/></svg>
   <p class="k">كريسمس · رومانسي دافي</p>
   <h1>يا سارة</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -136,34 +137,25 @@ body{background:radial-gradient(120% 70% at 50% -10%,#33191F,var(--bg) 62%)}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · رومانسي دافي</p>
-  <h1 class="h">افتح باب كل يوم</h1>
-  <p class="s">١٢ باب صغير، ورا كل واحد حاجة مني.<br>افتحهم كلهم… تلاقي الرسالة.</p>
+  <h1 class="h">شجرة من صورنا</h1>
+  <p class="s">مش شجرة جانبها صور.<br>الشجرة نفسها معمولة من الصور.</p>
 </header>
-<section class="calwrap wrap">
-  <div class="cal" id="cal"><button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>١</span></span><span class="door__b"><p class="t">كل سنة وانتِ أحلى حاجة في سنتي.</p></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>٢</span></span><span class="door__b"><img src="/assets/img/x15p-velvet-letter-1.jpg" alt="أول رسالة" loading="lazy"></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>٣</span></span><span class="door__b"><span class="r">سبب</span><p class="t">بتضحكي على حاجة تافهة وتفضلِ فاكرة اليوم كله</p></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>٤</span></span><span class="door__b"><p class="t">الشتا بيبقى دافي لما بتبقى انتِ في الصورة.</p></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>٥</span></span><span class="door__b"><img src="/assets/img/x15p-velvet-letter-2.jpg" alt="الشمع" loading="lazy"></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>٦</span></span><span class="door__b"><span class="r">سبب</span><p class="t">صوتك بيهدي الأوضة قبل ما تتكلمي</p></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>٧</span></span><span class="door__b"><p class="t">كتبتلك الكارت ده وأنا فاكر أول مرة شوفتك فيها.</p></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>٨</span></span><span class="door__b"><img src="/assets/img/x15p-velvet-letter-3.jpg" alt="وردة" loading="lazy"></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>٩</span></span><span class="door__b"><span class="r">سبب</span><p class="t">بتفتكري التفاصيل اللي أنا بنساها</p></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>١٠</span></span><span class="door__b"><p class="t">كل سنة واحنا سوا، وكل سنة بحبك أكتر.</p></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>١١</span></span><span class="door__b"><img src="/assets/img/x15p-velvet-letter-4.jpg" alt="خط إيدك" loading="lazy"></span></span></button>
-<button class="door" type="button" aria-expanded="false"><span class="door__in"><span class="door__f"><span>١٢</span></span><span class="door__b"><span class="r">سبب</span><p class="t">بتخلي الشتا دافي من غير ما تعملي حاجة</p></span></span></button></div>
-  <p class="calprog" id="calProg">٠ / ١٢ باب</p>
-</section>
-<section class="final wrap" id="final" hidden>
-  <div class="card">
-    <div class="seal">✦</div>
-    <p class="ln">«لو الدنيا كلها برد، انتِ الدفا.»</p>
-    <p class="ln">مش عايز حاجة من السنة الجديدة غير إنك تفضلي جانبّي.</p>
-    <p class="sg">دايمًا ليك ❤️</p>
-    <p class="cl">كل سنة وانتي الحاجة اللي بختارها كل يوم.</p>
+<section class="stage">
+  <div class="treewrap">
+    <button class="star" id="star" type="button" aria-label="افتح الرسالة"></button>
+    <span class="glowback"></span><div class="tree"><div class="mos" style="--cols:8;--rows:16"><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:13% 7%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:50% 68%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:87% 29%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:24% 90%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:61% 51%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:98% 12%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:35% 73%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:72% 34%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:9% 95%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:46% 56%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:83% 17%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:20% 78%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:57% 39%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:94% 0%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:31% 61%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:68% 22%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:5% 83%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:42% 44%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:79% 5%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:16% 66%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:53% 27%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:90% 88%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:27% 49%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:64% 10%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:1% 71%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:38% 32%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:75% 93%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:12% 54%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:49% 15%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:86% 76%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:23% 37%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:60% 98%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:97% 59%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:34% 20%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:71% 81%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:8% 42%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:45% 3%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:82% 64%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:19% 25%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:56% 86%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:93% 47%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:30% 8%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:67% 69%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:4% 30%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:41% 91%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:78% 52%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:15% 13%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:52% 74%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:89% 35%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:26% 96%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:63% 57%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:0% 18%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:37% 79%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:74% 40%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:11% 1%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:48% 62%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:85% 23%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:22% 84%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:59% 45%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:96% 6%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:33% 67%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:70% 28%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:7% 89%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:44% 50%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:81% 11%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:18% 72%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:55% 33%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:92% 94%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:29% 55%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:66% 16%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:3% 77%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:40% 38%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:77% 99%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:14% 60%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:51% 21%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:88% 82%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:25% 43%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:62% 4%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:99% 65%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:36% 26%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:73% 87%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:10% 48%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:47% 9%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:84% 70%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:21% 31%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:58% 92%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:95% 53%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:32% 14%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:69% 75%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:6% 36%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:43% 97%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:80% 58%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:17% 19%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:54% 80%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:91% 41%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:28% 2%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:65% 63%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:2% 24%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:39% 85%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:76% 46%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:13% 7%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:50% 68%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:87% 29%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:24% 90%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:61% 51%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:98% 12%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:35% 73%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:72% 34%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:9% 95%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:46% 56%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:83% 17%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:20% 78%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:57% 39%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:94% 0%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:31% 61%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:68% 22%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:5% 83%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:42% 44%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:79% 5%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:16% 66%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:53% 27%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:90% 88%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:27% 49%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-4.jpg);background-position:64% 10%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-5.jpg);background-position:1% 71%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-1.jpg);background-position:38% 32%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-2.jpg);background-position:75% 93%"></i><i style="background-image:url(/assets/img/x15p-velvet-letter-3.jpg);background-position:12% 54%"></i></div><span class="bulb" style="left:18%;top:14%;animation-delay:0.0s"></span><span class="bulb" style="left:47%;top:31%;animation-delay:0.3s"></span><span class="bulb" style="left:76%;top:48%;animation-delay:0.7s"></span><span class="bulb" style="left:41%;top:65%;animation-delay:1.0s"></span><span class="bulb" style="left:70%;top:82%;animation-delay:1.4s"></span><span class="bulb" style="left:35%;top:25%;animation-delay:1.8s"></span><span class="bulb" style="left:64%;top:42%;animation-delay:2.1s"></span><span class="bulb" style="left:29%;top:59%;animation-delay:0.0s"></span><span class="bulb" style="left:58%;top:76%;animation-delay:0.3s"></span><span class="bulb" style="left:23%;top:19%;animation-delay:0.7s"></span><span class="bulb" style="left:52%;top:36%;animation-delay:1.0s"></span><span class="bulb" style="left:81%;top:53%;animation-delay:1.4s"></span><span class="bulb" style="left:46%;top:70%;animation-delay:1.8s"></span><span class="bulb" style="left:75%;top:87%;animation-delay:2.1s"></span></div>
   </div>
+</section>
+<p class="tip" id="tip">دوس على النجمة فوق</p>
+<section class="letterwrap wrap">
+  <div id="treeLetter" hidden><div class="card letter">
+  <p>«لو الدنيا كلها برد، انتِ الدفا.»</p>
+  <p style="margin-top:10px">مش عايز حاجة من السنة الجديدة غير إنك تفضلي جانبّي.</p>
+  <p class="sg">دايمًا ليك ❤️</p>
+  <p class="cl">كل سنة وانتي الحاجة اللي بختارها كل يوم.</p>
+</div></div>
 </section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
@@ -175,7 +167,7 @@ body{background:radial-gradient(120% 70% at 50% -10%,#33191F,var(--bg) 62%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -252,21 +244,12 @@ body{background:radial-gradient(120% 70% at 50% -10%,#33191F,var(--bg) 62%)}
 })();
 
 (function(){
-  var doors=[].slice.call(document.querySelectorAll('.door')),
-      prog=document.getElementById('calProg'), fin=document.getElementById('final'), n=0;
-  doors.forEach(function(d){
-    d.addEventListener('click',function(){
-      if(d.classList.contains('is-open'))return;
-      d.classList.add('is-open'); d.setAttribute('aria-expanded','true'); n++;
-      prog.textContent='\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'
-        .charAt(n)+' / \u0661\u0662 \u0628\u0627\u0628';
-      if(n===doors.length){
-        window.setTimeout(function(){
-          fin.hidden=false; fin.classList.add('in');
-          fin.scrollIntoView({behavior:'smooth',block:'center'});
-        },520);
-      }
-    });
+  var st=document.getElementById('star'), box=document.getElementById('treeLetter'),
+      tip=document.getElementById('tip');
+  st.addEventListener('click',function(){
+    if(!box.hidden)return;
+    box.hidden=false; tip.textContent='كل سنة وانتِ معايا';
+    window.setTimeout(function(){box.scrollIntoView({behavior:'smooth',block:'center'});},120);
   });
 })();</script>
 </body>

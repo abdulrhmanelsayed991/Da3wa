@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>رسالة في زجاجة · دعوة</title>
+<title>صندوق بيتحول لصور · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — بريد قديم. يا أحمد.">
 <meta name="theme-color" content="#181410">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,50 +82,53 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#181410;--ink:#F0E6D5;--accent:#B9986A;--accentink:#1B2A31;--paper:#FAF4E7;--paperink:#2E2519;--soft:rgba(240,230,213,.66);--display:'Amiri';--font:'IBM Plex Sans Arabic'}
 
-body{background:linear-gradient(180deg,#0B1B26 0%,#0E2A38 55%,#0A2029 100%)}
-.head{padding:32px 0 0;text-align:center}
-.head .h{margin-top:6px}
-.head .s{margin-top:8px}
-.sea{position:relative;height:44svh;min-height:300px;display:grid;place-items:center;overflow:hidden}
-.wave{position:absolute;left:-20%;width:140%;height:70px;border-radius:45%;
- background:radial-gradient(closest-side,rgba(120,190,215,.28),transparent 70%)}
-.wave.a{bottom:14%;animation:drift 9s ease-in-out infinite}
-.wave.b{bottom:6%;animation:drift 12s ease-in-out infinite reverse;opacity:.7}
-.wave.c{bottom:22%;animation:drift 15s ease-in-out infinite;opacity:.45}
-@keyframes drift{0%,100%{transform:translateX(-3%) scaleY(1)}50%{transform:translateX(3%) scaleY(1.12)}}
-.bottle{position:relative;z-index:2;width:96px;animation:bob 5s ease-in-out infinite;cursor:pointer}
-@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
-.bottle svg{width:100%;height:auto;filter:drop-shadow(0 12px 20px rgba(0,0,0,.5))}
-.bottle .cork{transition:transform .6s cubic-bezier(.3,.9,.3,1)}
-.bottle.opened .cork{transform:translate(14px,-26px) rotate(28deg)}
-.bottle .paperin{transition:opacity .4s}
-.bottle.opened .paperin{opacity:0}
-.openbtn{display:block;margin:6px auto 0}
-.tip{text-align:center;font-size:11.5px;color:var(--soft);margin-top:10px;letter-spacing:.12em}
-.paperwrap{padding:26px 0 54px;perspective:1200px}
-.paper{position:relative;max-width:400px;margin:0 auto;padding:30px 24px 26px;
- background:linear-gradient(180deg,#FBF3E2,#F0E4CB);color:#3A2A1E;
- border-radius:3px;transform:rotateX(-88deg);transform-origin:top center;opacity:0;
- transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .6s;
- box-shadow:0 26px 50px rgba(0,0,0,.55)}
-.paper.open{transform:rotateX(0);opacity:1}
-.paper:before,.paper:after{content:"";position:absolute;left:0;right:0;height:1px;
- background:rgba(58,42,30,.16)}
-.paper:before{top:33.33%}
-.paper:after{top:66.66%}
-.paper p{font-family:var(--display);font-size:15px;line-height:2.1;margin-bottom:12px}
-.paper .rs{font-size:12.5px;line-height:1.9;color:#5B4433;padding-right:14px;position:relative}
-.paper .rs:before{content:"—";position:absolute;right:0;color:#B08A5E}
-.paper .sg{margin-top:18px;font-size:13px;color:#7A5A44;text-align:center}
-.paper .cl{margin-top:14px;padding-top:12px;border-top:1px solid rgba(58,42,30,.16);
- font-size:12.5px;text-align:center;color:#6C4A42}
+.letterwrap{padding:16px 0 56px}
+.letter{padding:26px 22px;text-align:center}
+.letter p{font-family:var(--display);font-size:15px;line-height:2}
+.letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
+.letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
+ font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+body{background:radial-gradient(80% 55% at 50% 0,#2A1020,#0A0508 72%)}
+.stage{position:relative;height:60svh;min-height:420px;margin-top:8px}
+.box{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);
+ width:min(62vw,244px);aspect-ratio:1.15}
+.box .body{position:absolute;inset:0;border-radius:6px;background:linear-gradient(160deg,#7A1C2A,#4A0F18);
+ box-shadow:0 22px 44px rgba(0,0,0,.65),inset 0 0 0 1px rgba(255,255,255,.08);overflow:hidden}
+.box .body:after{content:"";position:absolute;inset:0;
+ background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 12px,transparent 12px 24px)}
+.box .ribbon{position:absolute;left:50%;top:0;bottom:0;width:16%;transform:translateX(-50%);
+ background:linear-gradient(90deg,#C9A24C,#F0D79A,#C9A24C);opacity:.95}
+.box .lid{position:absolute;left:-4%;right:-4%;top:-9%;height:34%;border-radius:6px;
+ background:linear-gradient(160deg,#8E2231,#5A1220);z-index:5;
+ box-shadow:0 12px 26px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.1);
+ transition:transform 1s cubic-bezier(.3,.9,.3,1),opacity .8s}
+.box .lid:after{content:"";position:absolute;left:50%;top:-46%;transform:translateX(-50%);
+ width:44%;height:60%;background:radial-gradient(circle at 40% 40%,#F0D79A,#B08A46);
+ clip-path:polygon(50% 0,62% 32%,100% 32%,70% 56%,80% 96%,50% 72%,20% 96%,30% 56%,0 32%,38% 32%)}
+.box.open .lid{transform:translate(-30%,-58%) rotate(-18deg);opacity:.95}
+.stack{position:absolute;left:50%;bottom:96%;width:1px;height:1px}
+.stack .ph{position:absolute;left:0;top:0;width:min(27vw,112px);aspect-ratio:0.88;
+ background:#FBF6EC;padding:4px 4px 12px;border-radius:2px;
+ box-shadow:0 14px 26px rgba(0,0,0,.6);opacity:0;
+ transform:translate(-50%,20px) rotate(0deg) scale(.7);
+ transition:transform .95s cubic-bezier(.2,.9,.3,1),opacity .5s}
+.stack .ph img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:1}
+.stack .ph .cp{position:absolute;left:0;right:0;bottom:1px;text-align:center;
+ font-size:7.5px;color:#6B5040;font-family:var(--display)}
+.box.open .ph{opacity:1;
+ transform:translate(calc(-50% + var(--dx)),var(--dy)) rotate(var(--rr)) scale(1)}
+.tip{text-align:center;font-size:12px;color:var(--soft);margin-top:6px}
 </style>
 </head>
-<body data-slug="postcard" data-deco="none" class="is-locked">
-<section class="gate g--paper" id="gate"><div class="gate__in">
+<body data-slug="postcard" data-deco="bokeh" class="is-locked">
+<section class="gate " id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M50 12v8"/><circle cx="50" cy="52" r="26"/><path d="M50 26c-6 6-6 12 0 18 6-6 6-12 0-18z"/>
-<path d="M28 40h44" opacity=".5"/><path d="M30 62h40" opacity=".5"/></svg>
+<path d="M42 18h16M50 18v8"/><circle cx="50" cy="56" r="28"/>
+<path d="M32 46c6-6 12-6 18 0s12 6 18 0" opacity=".7"/><path d="M32 66c6-6 12-6 18 0s12 6 18 0" opacity=".7"/></svg>
   <p class="k">كريسمس · بريد قديم</p>
   <h1>يا أحمد</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -139,35 +142,25 @@ body{background:linear-gradient(180deg,#0B1B26 0%,#0E2A38 55%,#0A2029 100%)}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · بريد قديم</p>
-  <h1 class="h">رسالة في زجاجة</h1>
-  <p class="s">رميتها في الميّة وانتظرت حد يلاقيها. لقيته.</p>
+  <h1 class="h">صندوق بيتحول لصور</h1>
+  <p class="s">تفتح الهدية، والصور تطلع منها لوحدها.</p>
 </header>
-<section class="sea">
-  <span class="wave a"></span><span class="wave b"></span><span class="wave c"></span>
-  <button class="bottle" id="bottle" type="button" aria-label="افتح الزجاجة">
-    <svg viewBox="0 0 90 190" aria-hidden="true">
-      <rect class="cork" x="34" y="6" width="22" height="16" rx="4" fill="#B98A55"/>
-      <path d="M35 22h20v18c0 6 10 12 10 24v104a12 12 0 0 1-12 12H37a12 12 0 0 1-12-12V64c0-12 10-18 10-24z"
-        fill="rgba(150,210,225,.28)" stroke="rgba(200,235,245,.65)" stroke-width="2"/>
-      <rect class="paperin" x="34" y="66" width="22" height="76" rx="3" fill="#F6ECD8" opacity=".9"/>
-      <path d="M40 80h10M40 92h10M40 104h10" stroke="#B9A489" stroke-width="2"/>
-    </svg>
-  </button>
+<section class="stage">
+  <div class="box" id="gbox">
+    <div class="stack"><span class="ph" style="--dx:-86px;--dy:-18px;--rr:-14deg;transition-delay:0.00s;z-index:10"><img src="/assets/img/x15p-postcard-1.jpg" alt="بوست كارد" loading="lazy"><span class="cp">بوست كارد</span></span><span class="ph" style="--dx:-46px;--dy:-58px;--rr:-7deg;transition-delay:0.12s;z-index:9"><img src="/assets/img/x15p-postcard-2.jpg" alt="طوابع" loading="lazy"><span class="cp">طوابع</span></span><span class="ph" style="--dx:0px;--dy:-84px;--rr:0deg;transition-delay:0.24s;z-index:8"><img src="/assets/img/x15p-postcard-3.jpg" alt="صندوق بريد" loading="lazy"><span class="cp">صندوق بريد</span></span><span class="ph" style="--dx:46px;--dy:-58px;--rr:7deg;transition-delay:0.36s;z-index:7"><img src="/assets/img/x15p-postcard-4.jpg" alt="ختم بريد" loading="lazy"><span class="cp">ختم بريد</span></span><span class="ph" style="--dx:86px;--dy:-18px;--rr:14deg;transition-delay:0.48s;z-index:6"><img src="/assets/img/x15p-postcard-5.jpg" alt="ورق قديم" loading="lazy"><span class="cp">ورق قديم</span></span></div>
+    <div class="body"><span class="ribbon"></span></div>
+    <div class="lid"></div>
+  </div>
 </section>
-<button class="btn openbtn" id="openBottle" type="button">افتح الزجاجة</button>
-<p class="tip" id="btip">دوس على الزجاجة</p>
-<section class="paperwrap wrap">
-  <article class="paper" id="paper">
-    <p>كنت بدوّر على كارت يوصفك، ملقتش.</p>
-    <p>فاخترت بوست كارد قديم، وبعتهولك بالبريد.</p>
-    <p class="rs">بتكتب حاجة حلوة وتبعتها</p><p class="rs">بتفتكر تحكيلي عن يومك</p><p class="rs">صوتك في التليفون بيغيّر اليوم</p><p class="rs">بتوعد وبتبقى عند وعدك</p>
-    <p>كل سنة وانت أبعد حد وأقرب حد.</p>
-    <p class="sg">من بعيد ❤️</p>
-    <p class="cl">كل مكان بروحه، ببعتلك منه ورقة.</p>
-  </article>
-</section>
+<p class="tip" id="bTip">دوس على الصندوق</p>
+<section class="letterwrap wrap"><div id="bLetter" hidden><div class="card letter">
+  <p>«أحب الرسايل اللي بتوصل متأخرة، وبتبقى في وقتها.»</p>
+  <p style="margin-top:10px">كل سنة وانت في بالي، حتى لو مش في البلد.</p>
+  <p class="sg">من بعيد ❤️</p>
+  <p class="cl">كل مكان بروحه، ببعتلك منه ورقة.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -178,7 +171,7 @@ body{background:linear-gradient(180deg,#0B1B26 0%,#0E2A38 55%,#0A2029 100%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -255,18 +248,12 @@ body{background:linear-gradient(180deg,#0B1B26 0%,#0E2A38 55%,#0A2029 100%)}
 })();
 
 (function(){
-  var b=document.getElementById('bottle'), btn=document.getElementById('openBottle'),
-      paper=document.getElementById('paper'), tip=document.getElementById('btip');
-  function open(){
-    if(b.classList.contains('opened'))return;
-    b.classList.add('opened'); tip.textContent='الورقة طلعت';
-    window.setTimeout(function(){
-      paper.classList.add('open');
-      window.setTimeout(function(){paper.scrollIntoView({behavior:'smooth',block:'center'});},300);
-    },520);
-  }
-  b.addEventListener('click',open);
-  btn.addEventListener('click',open);
+  var b=document.getElementById('gbox'), tip=document.getElementById('bTip'),
+      box=document.getElementById('bLetter');
+  b.addEventListener('click',function(){
+    b.classList.add('open'); tip.textContent='الصور طلعت من الصندوق';
+    if(box.hidden) window.setTimeout(function(){box.hidden=false;},1100);
+  });
 })();</script>
 </body>
 </html>

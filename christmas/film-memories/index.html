@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>كرة التلج · دعوة</title>
+<title>فوانيس من صورنا · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — حنين. يا يوسف.">
 <meta name="theme-color" content="#1B1610">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,54 +82,43 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#1B1610;--ink:#F0E4CF;--accent:#C9A45F;--accentink:#1A1208;--paper:#F8F1E2;--paperink:#33291B;--soft:rgba(240,228,207,.66);--display:'Alexandria';--font:'IBM Plex Sans Arabic'}
 
-body{background:radial-gradient(100% 62% at 50% 6%,#1D3F4E,#081520 72%)}
-.head{padding:32px 0 4px;text-align:center}
-.head .h{margin-top:6px}
-.head .s{margin-top:8px}
-.globewrap{display:grid;place-items:center;padding:18px 0 4px}
-.globe{position:relative;width:min(84vw,330px);aspect-ratio:1/1.12;display:grid;place-items:center}
-.glass{position:absolute;inset:0 0 14% 0;border-radius:50%;
- background:radial-gradient(60% 55% at 36% 28%,rgba(255,255,255,.22),rgba(255,255,255,.04) 46%,rgba(255,255,255,.02) 70%),
-   radial-gradient(80% 80% at 50% 70%,#2B5E6E,#123140 74%);
- border:1px solid rgba(255,255,255,.34);
- box-shadow:inset 0 0 40px rgba(255,255,255,.12),0 24px 50px rgba(0,0,0,.5);
- overflow:hidden}
-.globe.shake .glass{animation:gshk .55s cubic-bezier(.36,.07,.19,.97)}
-@keyframes gshk{20%{transform:translateX(-7px) rotate(-2deg)}45%{transform:translateX(7px) rotate(2deg)}
- 70%{transform:translateX(-4px) rotate(-1deg)}100%{transform:none}}
-.snowbox{position:absolute;inset:0}
-.snowbox i{position:absolute;width:5px;height:5px;border-radius:50%;background:#EAF3F7;opacity:0;
- transform:translateY(-20px)}
-.globe.shake .snowbox i{animation:sfall 1.9s linear forwards}
-@keyframes sfall{0%{opacity:.9;transform:translateY(-10px)}100%{opacity:0;transform:translateY(240px)}}
-.polaroids{position:absolute;inset:0;display:grid;place-items:center}
-.pol{position:absolute;width:84px;background:#FBF6EC;padding:5px 5px 14px;border-radius:2px;
- box-shadow:0 10px 20px rgba(0,0,0,.42);opacity:0;transform:translateY(40px) scale(.7) rotate(var(--r));
- transition:transform .8s cubic-bezier(.2,.9,.25,1),opacity .6s}
-.pol img{width:100%;aspect-ratio:1;object-fit:cover}
-.pol.on{opacity:1;transform:translateY(var(--ty)) scale(1) rotate(var(--r))}
-.base{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:62%;height:15%;
- border-radius:10px 10px 8px 8px;background:linear-gradient(#4A3324,#2B1C13);
- box-shadow:0 14px 26px rgba(0,0,0,.5);border-top:2px solid rgba(242,217,160,.3)}
-.shakebtn{margin:16px auto 0;display:block}
-.count{text-align:center;font-size:11px;letter-spacing:.2em;color:var(--accent);margin-top:12px}
-.out{padding:8px 0 54px}
-.out .cap{max-width:340px;margin:0 auto;text-align:center;font-size:12.5px;color:var(--soft);
- min-height:22px}
-.out .letter{padding:26px 22px;text-align:center;margin-top:18px}
-.out .letter p{font-family:var(--display);font-size:15px;line-height:2}
-.out .letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
-.out .letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
+body{background:radial-gradient(80% 60% at 50% 0,#3A1E10,#0C0805 72%)}
+.hero{padding:26px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+.string{position:relative;padding:14px 0 0}
+.wire{position:absolute;top:6px;left:0;right:0;height:34px;border-bottom:1.5px solid rgba(255,214,150,.45);
+ border-radius:0 0 50% 50%/0 0 100% 100%}
+.lans{display:flex;justify-content:center;align-items:flex-start;gap:6px;padding:0 8px}
+.lan{position:relative;width:19%;max-width:80px;margin-top:var(--h,0px);display:flex;
+ flex-direction:column;align-items:center;animation:hang 6s ease-in-out infinite;
+ animation-delay:var(--d,0s)}
+@keyframes hang{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.lan .hook{width:1.5px;height:26px;background:rgba(255,214,150,.55)}
+.lan .glass{position:relative;width:100%;aspect-ratio:0.82;background-size:cover;
+ background-position:center;clip-path:polygon(26% 0,74% 0,100% 24%,100% 76%,74% 100%,26% 100%,0 76%,0 24%);
+ box-shadow:0 0 22px 6px rgba(255,170,70,.35)}
+.lan .glass:after{content:"";position:absolute;inset:0;
+ background:linear-gradient(180deg,rgba(255,186,90,.42),rgba(255,120,40,.2) 60%,rgba(120,40,10,.35))}
+.lan .glass:before{content:"";position:absolute;inset:6% 18%;border:1px solid rgba(255,225,170,.6);
+ clip-path:polygon(26% 0,74% 0,100% 24%,100% 76%,74% 100%,26% 100%,0 76%,0 24%)}
+.lan .base{width:56%;height:7px;border-radius:2px;background:#C69A55;margin-top:-1px}
+.lan.on .glass{box-shadow:0 0 34px 12px rgba(255,190,90,.55)}
+.cap{text-align:center;font-size:12.5px;color:var(--soft);margin-top:20px;min-height:44px;padding:0 24px}
+.cap b{display:block;font-family:var(--display);font-size:15px;color:var(--ink);font-weight:400}
+.letterwrap{padding:10px 0 56px}
+.letter{padding:26px 22px;text-align:center}
+.letter p{font-family:var(--display);font-size:15px;line-height:2}
+.letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
+.letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
  font-size:12.5px;color:#6C4A42}
 </style>
 </head>
-<body data-slug="film-memories" data-deco="none" class="is-locked">
-<section class="gate " id="gate"><div class="gate__in">
+<body data-slug="film-memories" data-deco="bokeh" class="is-locked">
+<section class="gate g--plate" id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M50 10v80M15 30l70 40M85 30L15 70"/>
-<path d="M50 26l-9-9M50 26l9-9M50 74l-9 9M50 74l9 9"/>
-<path d="M28 36l-12 3M28 36l3-12M72 64l12-3M72 64l-3 12"/>
-<path d="M72 36l12 3M72 36l-3-12M28 64l-12-3M28 64l3 12"/></svg>
+<path d="M50 20c6 8 6 14 0 20-6-6-6-12 0-20z"/><path d="M50 40v6"/>
+<rect x="34" y="46" width="32" height="34" rx="4"/><path d="M26 84h48"/></svg>
   <p class="k">كريسمس · حنين</p>
   <h1>يا يوسف</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -143,34 +132,23 @@ body{background:radial-gradient(100% 62% at 50% 6%,#1D3F4E,#081520 72%)}
 </div></section>
 <div id="invite" hidden>
 
-<header class="head wrap">
+<header class="hero wrap">
   <p class="k">كريسمس · حنين</p>
-  <h1 class="h">كرة التلج</h1>
-  <p class="s">هزّ الكرة… كل هزّة تطلّع ذكرى من جواها.</p>
+  <h1 class="h">فوانيس من صورنا</h1>
+  <p class="s">خمس فوانيس معلّقة، كل واحد جواه صورة ونور.</p>
 </header>
-<section class="globewrap">
-  <div class="globe" id="globe">
-    <div class="glass">
-      <div class="snowbox" aria-hidden="true"><i style="left:8%;top:6%;animation-delay:0.00s"></i><i style="left:45%;top:59%;animation-delay:0.08s"></i><i style="left:82%;top:34%;animation-delay:0.16s"></i><i style="left:35%;top:9%;animation-delay:0.24s"></i><i style="left:72%;top:62%;animation-delay:0.32s"></i><i style="left:25%;top:37%;animation-delay:0.40s"></i><i style="left:62%;top:12%;animation-delay:0.48s"></i><i style="left:15%;top:65%;animation-delay:0.56s"></i><i style="left:52%;top:40%;animation-delay:0.64s"></i><i style="left:89%;top:15%;animation-delay:0.00s"></i><i style="left:42%;top:68%;animation-delay:0.08s"></i><i style="left:79%;top:43%;animation-delay:0.16s"></i><i style="left:32%;top:18%;animation-delay:0.24s"></i><i style="left:69%;top:71%;animation-delay:0.32s"></i><i style="left:22%;top:46%;animation-delay:0.40s"></i><i style="left:59%;top:21%;animation-delay:0.48s"></i><i style="left:12%;top:74%;animation-delay:0.56s"></i><i style="left:49%;top:49%;animation-delay:0.64s"></i><i style="left:86%;top:24%;animation-delay:0.00s"></i><i style="left:39%;top:77%;animation-delay:0.08s"></i><i style="left:76%;top:52%;animation-delay:0.16s"></i><i style="left:29%;top:27%;animation-delay:0.24s"></i><i style="left:66%;top:80%;animation-delay:0.32s"></i><i style="left:19%;top:55%;animation-delay:0.40s"></i><i style="left:56%;top:30%;animation-delay:0.48s"></i><i style="left:9%;top:83%;animation-delay:0.56s"></i></div>
-      <div class="polaroids"><figure class="pol" data-i="0" data-cap="الفيلم" style="--r:-11deg;--ty:-46px"><img src="/assets/img/x15p-film-memories-1.jpg" alt="الفيلم" loading="lazy"></figure>
-        <figure class="pol" data-i="1" data-cap="صورة قديمة" style="--r:8deg;--ty:-18px"><img src="/assets/img/x15p-film-memories-2.jpg" alt="صورة قديمة" loading="lazy"></figure>
-        <figure class="pol" data-i="2" data-cap="الكاميرا" style="--r:-5deg;--ty:10px"><img src="/assets/img/x15p-film-memories-3.jpg" alt="الكاميرا" loading="lazy"></figure>
-        <figure class="pol" data-i="3" data-cap="ألبوم" style="--r:13deg;--ty:34px"><img src="/assets/img/x15p-film-memories-4.jpg" alt="ألبوم" loading="lazy"></figure>
-        <figure class="pol" data-i="4" data-cap="لمعة" style="--r:-8deg;--ty:-62px"><img src="/assets/img/x15p-film-memories-5.jpg" alt="لمعة" loading="lazy"></figure></div>
-    </div>
-    <div class="base"></div>
-  </div>
-</section>
-<button class="btn shakebtn" id="shakeBtn" type="button">هزّ الكرة</button>
-<p class="count" id="gCount">٠ / ٥</p>
-<section class="out wrap">
-  <p class="cap" id="gCap"></p>
-  <div class="card letter" id="gLetter" hidden>
-    <p>«أحلى صور عندي هي اللي مش موجودة في أي ألبوم.»</p>
-    <p style="margin-top:12px">بحبك من أول صورة، ولحد آخر صورة.</p>
-    <p class="sg">ذكرياتنا ❤️</p>
-    <p class="cl">الفيلم لسه طويل، وأحلى مشاهده جاية.</p>
-  </div>
+<div class="string">
+  <span class="wire"></span>
+  <div class="lans" id="lans"><button class="lan" type="button" data-cap="الفيلم" style="--h:0px;--d:0.0s"><span class="hook"></span><span class="glass" style="background-image:url(/assets/img/x15p-film-memories-1.jpg)"></span><span class="base"></span></button><button class="lan" type="button" data-cap="صورة قديمة" style="--h:22px;--d:0.4s"><span class="hook"></span><span class="glass" style="background-image:url(/assets/img/x15p-film-memories-2.jpg)"></span><span class="base"></span></button><button class="lan" type="button" data-cap="الكاميرا" style="--h:6px;--d:0.8s"><span class="hook"></span><span class="glass" style="background-image:url(/assets/img/x15p-film-memories-3.jpg)"></span><span class="base"></span></button><button class="lan" type="button" data-cap="ألبوم" style="--h:30px;--d:1.2s"><span class="hook"></span><span class="glass" style="background-image:url(/assets/img/x15p-film-memories-4.jpg)"></span><span class="base"></span></button><button class="lan" type="button" data-cap="لمعة" style="--h:12px;--d:1.6s"><span class="hook"></span><span class="glass" style="background-image:url(/assets/img/x15p-film-memories-5.jpg)"></span><span class="base"></span></button></div>
+</div>
+<p class="cap" id="lCap">دوس على فانوس يولّع</p>
+<section class="letterwrap wrap">
+  <div id="lLetter" hidden><div class="card letter">
+  <p>«أحلى صور عندي هي اللي مش موجودة في أي ألبوم.»</p>
+  <p style="margin-top:10px">بحبك من أول صورة، ولحد آخر صورة.</p>
+  <p class="sg">ذكرياتنا ❤️</p>
+  <p class="cl">الفيلم لسه طويل، وأحلى مشاهده جاية.</p>
+</div></div>
 </section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
@@ -182,7 +160,7 @@ body{background:radial-gradient(100% 62% at 50% 6%,#1D3F4E,#081520 72%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -259,35 +237,18 @@ body{background:radial-gradient(100% 62% at 50% 6%,#1D3F4E,#081520 72%)}
 })();
 
 (function(){
-  var globe=document.getElementById('globe'), btn=document.getElementById('shakeBtn'),
-      cnt=document.getElementById('gCount'), cap=document.getElementById('gCap'),
-      letter=document.getElementById('gLetter'),
-      pols=[].slice.call(document.querySelectorAll('.pol')), i=0, busy=false;
-  function num(n){return ['\u0660','\u0661','\u0662','\u0663','\u0664','\u0665'][n];}
-  function shake(){
-    if(busy||i>=pols.length)return; busy=true;
-    globe.classList.remove('shake'); void globe.offsetWidth; globe.classList.add('shake');
-    var p=pols[i];
-    window.setTimeout(function(){
-      p.classList.add('on'); i++;
-      cnt.textContent=num(i)+' / \u0665';
-      cap.textContent=p.getAttribute('data-cap');
-      if(i>=pols.length){
-        letter.hidden=false;
-        window.setTimeout(function(){letter.scrollIntoView({behavior:'smooth',block:'center'});},260);
+  var lans=[].slice.call(document.querySelectorAll('.lan')),
+      cap=document.getElementById('lCap'), box=document.getElementById('lLetter'), lit=0;
+  lans.forEach(function(l){
+    l.addEventListener('click',function(){
+      if(!l.classList.contains('on')){ l.classList.add('on'); lit++; }
+      cap.innerHTML='<b>'+l.getAttribute('data-cap')+'</b>';
+      if(lit>=lans.length && box.hidden){
+        box.hidden=false;
+        window.setTimeout(function(){box.scrollIntoView({behavior:'smooth',block:'center'});},200);
       }
-      window.setTimeout(function(){busy=false;},380);
-    },260);
-  }
-  btn.addEventListener('click',shake);
-  if(window.DeviceMotionEvent){
-    var last=0;
-    window.addEventListener('devicemotion',function(e){
-      var a=e.accelerationIncludingGravity; if(!a)return;
-      var m=Math.abs(a.x||0)+Math.abs(a.y||0)+Math.abs(a.z||0);
-      var t=Date.now(); if(m>34 && t-last>900){last=t;shake();}
     });
-  }
+  });
 })();</script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>شجرة بتتزين · دعوة</title>
+<title>إكليل من صورنا · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — شتوي هادي. يا مريم.">
 <meta name="theme-color" content="#101A22">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,49 +82,57 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#101A22;--ink:#EAF0F3;--accent:#9CB8C9;--accentink:#12222C;--paper:#FBF6EE;--paperink:#22303A;--soft:rgba(234,240,243,.68);--display:'IBM Plex Sans Arabic';--font:'Tajawal'}
 
-body{background:radial-gradient(110% 60% at 50% 0,#173040,#0A1218 66%)}
-.scene{position:relative;height:270vh}
-.hold{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;
- align-items:center;justify-content:center;padding:14px 18px}
-.hold .k{text-align:center;margin-bottom:2px}
-.tree{position:relative;width:min(88vw,360px);aspect-ratio:4/5}
-.tree__svg{width:100%;height:100%;color:#1D3C33;filter:drop-shadow(0 18px 34px rgba(0,0,0,.5))}
-.tree__svg path{fill:#1C3A32}
-.tree__svg .t2{fill:#204338}
-.tree__svg .t3{fill:#24493C}
-.tree__svg rect{fill:#4A3527}
-.star{position:absolute;top:-2%;left:50%;transform:translateX(-50%) scale(.5);
- font-size:26px;color:#F2D9A0;opacity:.25;transition:.6s ease}
-.star.on{opacity:1;transform:translateX(-50%) scale(1);
- text-shadow:0 0 22px rgba(242,217,160,.9),0 0 44px rgba(242,217,160,.5)}
-.orn{position:absolute;left:var(--x);top:var(--y);width:56px;height:56px;border-radius:50%;
- transform:translate(-50%,-50%) scale(.2);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .6s;
- border:2px solid rgba(242,217,160,.55);overflow:hidden;
- box-shadow:0 8px 18px rgba(0,0,0,.45),0 0 0 4px rgba(255,255,255,.04)}
-.orn img{width:100%;height:100%;object-fit:cover}
-.orn.on{opacity:1;transform:translate(-50%,-50%) scale(1);animation:sway 5s ease-in-out infinite}
-@keyframes sway{0%,100%{rotate:-3deg}50%{rotate:3deg}}
-.orn:after{content:"";position:absolute;top:-14px;left:50%;width:1px;height:14px;
- background:rgba(242,217,160,.5)}
-.cap{min-height:44px;text-align:center;font-size:12.5px;color:var(--soft);margin-top:14px;
- max-width:280px;transition:opacity .4s}
-.cap b{display:block;font-family:var(--display);font-size:14px;color:var(--ink);font-weight:400}
-.prog{font-size:10.5px;letter-spacing:.2em;color:var(--accent);margin-top:10px}
-.after{padding:10px 0 54px}
-.letter{padding:28px 22px;text-align:center}
+body{background:radial-gradient(85% 55% at 50% 4%,#12301F,#06110B 70%)}
+.hero{padding:30px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:29px}
+.hero .s{margin-top:8px}
+.stage{display:grid;place-items:center;padding:10px 0 0}
+.wreath{position:relative;width:min(92vw,400px);aspect-ratio:1;animation:sway 9s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+.wreath:before{content:"";position:absolute;inset:8%;border-radius:50%;
+ border:34px solid #16301F;
+ box-shadow:inset 0 0 40px rgba(0,0,0,.6),0 18px 40px rgba(0,0,0,.55),
+ 0 0 0 1px rgba(120,180,140,.18)}
+.wreath:after{content:"";position:absolute;inset:0;border-radius:50%;
+ background:radial-gradient(circle at 50% 50%,transparent 52%,rgba(0,0,0,.35) 78%,transparent 79%)}
+.ring{position:absolute;inset:0}
+.ring i{position:absolute;left:50%;top:50%;width:25%;aspect-ratio:1;margin:-12.5% 0 0 -12.5%;
+ border-radius:50%;background-size:cover;background-position:center;
+ border:2px solid rgba(255,255,255,.5);box-shadow:0 8px 18px rgba(0,0,0,.5)}
+.bow{position:absolute;left:50%;bottom:-4%;transform:translateX(-50%);width:25%;aspect-ratio:2.3;z-index:3}
+.bow i{position:absolute;display:block}
+.bow .l,.bow .r{top:4%;width:54%;height:58%;
+ background:linear-gradient(150deg,#C4403A,#8A2020 70%);border-radius:60% 40% 45% 55%/60% 60% 40% 40%;
+ box-shadow:0 8px 16px rgba(0,0,0,.5)}
+.bow .l{left:-4%;transform:rotate(-20deg)}
+.bow .r{right:-4%;transform:rotate(20deg) scaleX(-1)}
+.bow .k{left:50%;top:18%;width:22%;height:40%;transform:translateX(-50%);
+ background:radial-gradient(circle at 40% 35%,#D9554D,#8A2020);border-radius:40%;
+ box-shadow:0 4px 10px rgba(0,0,0,.5)}
+.bow .t1,.bow .t2{top:44%;width:16%;height:58%;background:linear-gradient(180deg,#A82A25,#6E1717);
+ border-radius:4px 4px 40% 40%}
+.bow .t1{left:24%;transform:rotate(17deg)}
+.bow .t2{right:24%;transform:rotate(-17deg)}
+.mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46%;
+ aspect-ratio:1;border-radius:50%;background:var(--paper);color:var(--paperink);
+ display:grid;place-items:center;text-align:center;padding:10px;
+ box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.mid b{display:block;font-family:var(--display);font-size:13px;font-weight:400;line-height:1.6}
+.mid span{display:block;font-size:9px;letter-spacing:.2em;color:#A07E52;margin-top:4px}
+.tap{text-align:center;font-size:11.5px;color:var(--soft);margin-top:14px}
+.letterwrap{padding:16px 0 56px}
+.letter{padding:26px 22px;text-align:center}
 .letter p{font-family:var(--display);font-size:15px;line-height:2}
-.letter .sg{margin-top:16px;color:#7A5A50;font-size:13px}
-.letter .cl{margin-top:14px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
+.letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
+.letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
  font-size:12.5px;color:#6C4A42}
 </style>
 </head>
 <body data-slug="snow-window" data-deco="snow" class="is-locked">
 <section class="gate g--paper" id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M50 10v80M15 30l70 40M85 30L15 70"/>
-<path d="M50 26l-9-9M50 26l9-9M50 74l-9 9M50 74l9 9"/>
-<path d="M28 36l-12 3M28 36l3-12M72 64l12-3M72 64l-3 12"/>
-<path d="M72 36l12 3M72 36l-3-12M28 64l-12-3M28 64l3 12"/></svg>
+<path d="M50 12v8"/><circle cx="50" cy="52" r="26"/><path d="M50 26c-6 6-6 12 0 18 6-6 6-12 0-18z"/>
+<path d="M28 40h44" opacity=".5"/><path d="M30 62h40" opacity=".5"/></svg>
   <p class="k">كريسمس · شتوي هادي</p>
   <h1>يا مريم</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -138,34 +146,26 @@ body{background:radial-gradient(110% 60% at 50% 0,#173040,#0A1218 66%)}
 </div></section>
 <div id="invite" hidden>
 
-<section class="scene" id="scene">
-  <div class="hold">
-    <p class="k">زينة الشجرة</p>
-    <div class="tree" id="tree">
-      <svg class="tree__svg" viewBox="0 0 320 400" aria-hidden="true">
-        <path d="M160 34 L226 146 L94 146 Z"/>
-        <path class="t2" d="M160 104 L248 244 L72 244 Z"/>
-        <path class="t3" d="M160 190 L272 340 L48 340 Z"/>
-        <rect x="146" y="336" width="28" height="50" rx="6"/>
-      </svg>
-      <span class="star" id="star">★</span>
-      <span class="orn" data-i="0" data-cap="الشباك" style="--x:34%;--y:26%"><img src="/assets/img/x15p-snow-window-1.jpg" alt="الشباك" loading="lazy"></span>
-      <span class="orn" data-i="1" data-cap="كاكاو" style="--x:62%;--y:34%"><img src="/assets/img/x15p-snow-window-2.jpg" alt="كاكاو" loading="lazy"></span>
-      <span class="orn" data-i="2" data-cap="بطانية" style="--x:28%;--y:50%"><img src="/assets/img/x15p-snow-window-3.jpg" alt="بطانية" loading="lazy"></span>
-      <span class="orn" data-i="3" data-cap="خطوة في التلج" style="--x:66%;--y:54%"><img src="/assets/img/x15p-snow-window-4.jpg" alt="خطوة في التلج" loading="lazy"></span>
-      <span class="orn" data-i="4" data-cap="نور بعيد" style="--x:48%;--y:70%"><img src="/assets/img/x15p-snow-window-5.jpg" alt="نور بعيد" loading="lazy"></span>
-    </div>
-    <p class="cap" id="cap">انزل بالاسكرول… كل زينة بتعلّق لوحدها</p>
-    <p class="prog" id="tProg">٠ / ٥ زينة</p>
+<header class="hero wrap">
+  <p class="k">كريسمس · شتوي هادي</p>
+  <h1 class="h">إكليل من صورنا</h1>
+  <p class="s">١٢ صورة متلزّقة على بعض، مفيش ورق ولا كروت.</p>
+</header>
+<section class="stage">
+  <div class="wreath" id="wreath">
+    <span class="ring"><i style="background-image:url(/assets/img/x15p-snow-window-1.jpg);transform:rotate(0.0deg) translateY(-118%) rotate(-0.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-2.jpg);transform:rotate(30.0deg) translateY(-118%) rotate(-30.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-3.jpg);transform:rotate(60.0deg) translateY(-118%) rotate(-60.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-4.jpg);transform:rotate(90.0deg) translateY(-118%) rotate(-90.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-5.jpg);transform:rotate(120.0deg) translateY(-118%) rotate(-120.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-1.jpg);transform:rotate(150.0deg) translateY(-118%) rotate(-150.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-2.jpg);transform:rotate(180.0deg) translateY(-118%) rotate(-180.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-3.jpg);transform:rotate(210.0deg) translateY(-118%) rotate(-210.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-4.jpg);transform:rotate(240.0deg) translateY(-118%) rotate(-240.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-5.jpg);transform:rotate(270.0deg) translateY(-118%) rotate(-270.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-1.jpg);transform:rotate(300.0deg) translateY(-118%) rotate(-300.0deg)"></i><i style="background-image:url(/assets/img/x15p-snow-window-2.jpg);transform:rotate(330.0deg) translateY(-118%) rotate(-330.0deg)"></i></span>
+    <span class="bow"><i class="l"></i><i class="r"></i><i class="t1"></i><i class="t2"></i><i class="k"></i></span>
+    <div class="mid"><div><b>يا مريم</b><span>٢٥ · ١٢</span></div></div>
   </div>
 </section>
-<section class="after wrap">
-  <div class="card letter reveal" id="treeLetter" hidden>
-    <p>الشباك عليه تلج، وجوّا في دفا.</p>
-    <p style="margin-top:12px">السنة دي عدّت بسرعة، بس كل يوم فيها كان أحلى بسببك.</p>
-    <p class="sg">بحبك 🤍</p>
-    <p class="cl">في أهدى ليلة، انتي أعلى صوت في قلبي.</p>
-  </div>
+<p class="tap" id="wTap">دوس على الإكليل</p>
+<section class="letterwrap wrap">
+  <div id="wLetter" hidden><div class="card letter">
+  <p>«في أهدى ليلة، انتِ أعلى صوت في قلبي.»</p>
+  <p style="margin-top:10px">بحبك في الهدوء اللي بينا أكتر من أي حاجة.</p>
+  <p class="sg">بحبك 🤍</p>
+  <p class="cl">في أهدى ليلة، انتي أعلى صوت في قلبي.</p>
+</div></div>
 </section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
@@ -177,7 +177,7 @@ body{background:radial-gradient(110% 60% at 50% 0,#173040,#0A1218 66%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -254,32 +254,13 @@ body{background:radial-gradient(110% 60% at 50% 0,#173040,#0A1218 66%)}
 })();
 
 (function(){
-  var scene=document.getElementById('scene'), orns=[].slice.call(document.querySelectorAll('.orn')),
-      cap=document.getElementById('cap'), prog=document.getElementById('tProg'),
-      star=document.getElementById('star'), letter=document.getElementById('treeLetter'),
-      n=0, tick=false, done=false;
-  function update(){
-    tick=false;
-    var r=scene.getBoundingClientRect(), total=scene.offsetHeight-window.innerHeight,
-        p=Math.min(1,Math.max(0,(-r.top)/Math.max(1,total)));
-    orns.forEach(function(o,i){
-      var th=.10+i*.165;
-      if(p>=th && !o.classList.contains('on')){
-        o.classList.add('on'); n++;
-        prog.textContent=n+' / ٥ زينة';
-        cap.innerHTML='<b>'+o.getAttribute('data-cap')+'</b>';
-      }
-    });
-    if(n>=orns.length && !done){
-      done=true; star.classList.add('on');
-      cap.innerHTML='<b>الشجرة كملت</b> والرسالة تحت';
-      letter.hidden=false;
-      window.setTimeout(function(){letter.classList.add('in');},80);
-    }
-  }
-  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(update);}},{passive:true});
-  window.addEventListener('resize',update);
-  update();
+  var w=document.getElementById('wreath'), box=document.getElementById('wLetter'),
+      tap=document.getElementById('wTap');
+  w.addEventListener('click',function(){
+    if(!box.hidden)return;
+    box.hidden=false; tap.textContent='كل سنة وانتِ لافّة عليّا';
+    window.setTimeout(function(){box.scrollIntoView({behavior:'smooth',block:'center'});},120);
+  });
 })();</script>
 </body>
 </html>

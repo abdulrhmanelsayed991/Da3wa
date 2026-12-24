@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>امشي ورا النجمة · دعوة</title>
+<title>نجمة من صورنا · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — رومانسي فلكي. يا ليلى.">
 <meta name="theme-color" content="#0B1226">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,38 +82,28 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#0B1226;--ink:#E7ECFA;--accent:#9FB3E0;--accentink:#141C38;--paper:#F7F4EC;--paperink:#1C2440;--soft:rgba(231,236,250,.68);--display:'IBM Plex Sans Arabic';--font:'Tajawal'}
 
-body{background:radial-gradient(90% 50% at 50% 0,#141C3A,#05070F 72%)}
-.sky{position:relative;height:330vh}
-.skyhold{position:sticky;top:0;height:100svh;overflow:hidden}
-.skyhold:before{content:"";position:absolute;inset:0;background:
- radial-gradient(1.4px 1.4px at 18% 22%,#fff,transparent),
- radial-gradient(1.2px 1.2px at 72% 14%,#dfe8ff,transparent),
- radial-gradient(1.6px 1.6px at 42% 62%,#fff,transparent),
- radial-gradient(1.2px 1.2px at 84% 72%,#cfe0ff,transparent),
- radial-gradient(1.2px 1.2px at 28% 84%,#fff,transparent),
- radial-gradient(1.4px 1.4px at 62% 40%,#fff,transparent);opacity:.85}
-.spath{position:absolute;top:6%;left:0;width:100%;height:88%;overflow:visible}
-.spath path{fill:none;stroke:rgba(198,210,255,.28);stroke-width:1.4;stroke-dasharray:4 7}
-.spath path.done{stroke:rgba(242,217,160,.55)}
-.travel{position:absolute;top:0;left:0;font-size:27px;color:#FFF3CE;line-height:1;
- text-shadow:0 0 16px rgba(255,240,200,.95),0 0 40px rgba(198,210,255,.6);
- will-change:transform;z-index:3}
-.stop{position:absolute;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50%;
- background:rgba(255,255,255,.25);border:1px solid rgba(255,255,255,.5);transition:.5s;z-index:2}
-.stop.on{background:#FFF3CE;box-shadow:0 0 16px 4px rgba(255,240,200,.6);border-color:transparent}
-.slabel{position:absolute;transform:translate(-50%,14px);font-size:10.5px;color:rgba(226,233,255,.6);
- white-space:nowrap;transition:.5s;z-index:2;max-width:46vw;overflow:hidden;text-overflow:ellipsis}
-.slabel.on{color:#FFF3CE}
-.scap{position:absolute;bottom:8%;left:0;right:0;text-align:center;padding:0 26px;
- font-family:var(--display);font-size:15px;color:#F1F4FF;opacity:0;transition:.6s;z-index:4}
-.scap.on{opacity:1}
-.shead{position:absolute;top:calc(16px + env(safe-area-inset-top));left:0;right:0;text-align:center;z-index:4}
-.after{padding:8px 0 54px}
+.letterwrap{padding:16px 0 56px}
 .letter{padding:26px 22px;text-align:center}
 .letter p{font-family:var(--display);font-size:15px;line-height:2}
 .letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
 .letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
  font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+body{background:radial-gradient(80% 60% at 50% 6%,#151C3C,#04060F 72%)}
+.stage{display:grid;place-items:center;padding:10px 0 0;position:relative}
+.starwrap{position:relative;width:min(92vw,400px);aspect-ratio:1;
+ filter:drop-shadow(0 0 40px rgba(255,214,140,.28))}
+.starwrap svg{width:100%;height:100%;display:block;
+ filter:brightness(1.18) saturate(1.12) contrast(1.04)}
+.starwrap polygon{cursor:pointer;transition:opacity .3s}
+.starwrap polygon:hover{opacity:.85}
+.rays{position:absolute;inset:-8%;border-radius:50%;pointer-events:none;
+ background:radial-gradient(circle,rgba(255,214,150,.16),transparent 62%)}
+.scap{text-align:center;font-size:12.5px;color:var(--soft);min-height:38px;padding:0 26px;margin-top:6px}
+.scap b{display:block;font-family:var(--display);font-size:15px;color:var(--ink);font-weight:400}
 </style>
 </head>
 <body data-slug="star-map" data-deco="stars" class="is-locked">
@@ -133,27 +123,27 @@ body{background:radial-gradient(90% 50% at 50% 0,#141C3A,#05070F 72%)}
 </div></section>
 <div id="invite" hidden>
 
-<section class="sky" id="sky">
-  <div class="skyhold" id="skyhold">
-    <div class="shead wrap">
-      <p class="k">كريسمس · رومانسي فلكي</p>
-      <h1 class="h">امشي ورا النجمة</h1>
-    </div>
-    <svg class="spath" id="spath" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M50 12 C 18 62, 82 96, 48 142 C 20 182, 76 212, 50 288"/>
+<header class="hero wrap">
+  <p class="k">كريسمس · رومانسي فلكي</p>
+  <h1 class="h">نجمة من صورنا</h1>
+  <p class="s">كل ضلع من النجمة صورة. خمس صور، نجمة واحدة.</p>
+</header>
+<section class="stage">
+  <div class="starwrap">
+    <span class="rays"></span>
+    <svg viewBox="0 0 200 200" aria-label="نجمة">
+      <defs><pattern id="pp0" patternUnits="objectBoundingBox" width="1" height="1"><image href="/assets/img/x15p-star-map-1.jpg" preserveAspectRatio="xMidYMid slice" width="200" height="200"/></pattern><pattern id="pp1" patternUnits="objectBoundingBox" width="1" height="1"><image href="/assets/img/x15p-star-map-2.jpg" preserveAspectRatio="xMidYMid slice" width="200" height="200"/></pattern><pattern id="pp2" patternUnits="objectBoundingBox" width="1" height="1"><image href="/assets/img/x15p-star-map-3.jpg" preserveAspectRatio="xMidYMid slice" width="200" height="200"/></pattern><pattern id="pp3" patternUnits="objectBoundingBox" width="1" height="1"><image href="/assets/img/x15p-star-map-4.jpg" preserveAspectRatio="xMidYMid slice" width="200" height="200"/></pattern><pattern id="pp4" patternUnits="objectBoundingBox" width="1" height="1"><image href="/assets/img/x15p-star-map-5.jpg" preserveAspectRatio="xMidYMid slice" width="200" height="200"/></pattern></defs>
+      <polygon points="100.0,100.0 100.0,4.0 122.3,69.3" fill="url(#pp0)" data-cap="خريطة النجوم"></polygon><polygon points="100.0,100.0 122.3,69.3 191.3,70.3" fill="url(#pp1)" data-cap="تلسكوب"></polygon><polygon points="100.0,100.0 191.3,70.3 136.1,111.7" fill="url(#pp2)" data-cap="نجمة"></polygon><polygon points="100.0,100.0 136.1,111.7 156.4,177.7" fill="url(#pp3)" data-cap="سما"></polygon><polygon points="100.0,100.0 156.4,177.7 100.0,138.0" fill="url(#pp4)" data-cap="لمعة"></polygon><polygon points="100.0,100.0 100.0,138.0 43.6,177.7" fill="url(#pp0)" data-cap="خريطة النجوم"></polygon><polygon points="100.0,100.0 43.6,177.7 63.9,111.7" fill="url(#pp1)" data-cap="تلسكوب"></polygon><polygon points="100.0,100.0 63.9,111.7 8.7,70.3" fill="url(#pp2)" data-cap="نجمة"></polygon><polygon points="100.0,100.0 8.7,70.3 77.7,69.3" fill="url(#pp3)" data-cap="سما"></polygon><polygon points="100.0,100.0 77.7,69.3 100.0,4.0" fill="url(#pp4)" data-cap="لمعة"></polygon>
     </svg>
-    <span class="travel" id="travel">★</span>
-    <p class="scap" id="scap"></p>
   </div>
 </section>
-<section class="after wrap">
-  <div class="card letter" id="sLetter" hidden>
-    <p>طلعت خريطة نجوم، ودوّرت على اسمك فيها.</p>
-    <p style="margin-top:12px">الدنيا واسعة، وأنا اخترتك من كل اللي فيها.</p>
-    <p class="sg">نجمتي 🌙</p>
-    <p class="cl">لو كتبت اسمك في السما، هيكون برج واضح.</p>
-  </div>
-</section>
+<p class="scap" id="scap">دوس على أي ضلع</p>
+<section class="letterwrap wrap"><div id="stLetter" hidden><div class="card letter">
+  <p>«لو النجوم ليها أسماء، أنا كنت هسمي واحدة باسمك.»</p>
+  <p style="margin-top:10px">وانتِ أقرب نجمة لقلبي، ودايمًا هتفضلي.</p>
+  <p class="sg">نجمتي 🌙</p>
+  <p class="cl">لو كتبت اسمك في السما، هيكون برج واضح.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -164,7 +154,7 @@ body{background:radial-gradient(90% 50% at 50% 0,#141C3A,#05070F 72%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -241,45 +231,15 @@ body{background:radial-gradient(90% 50% at 50% 0,#141C3A,#05070F 72%)}
 })();
 
 (function(){
-  var sky=document.getElementById('sky'), hold=document.getElementById('skyhold'),
-      svg=document.getElementById('spath'), path=svg.querySelector('path'),
-      travel=document.getElementById('travel'), scap=document.getElementById('scap'),
-      letter=document.getElementById('sLetter'), stops=[{"p": 0.13, "cap": "خريطة النجوم", "ln": "لقيت نجمتين قريبين من بعض، قلت دول احنا."}, {"p": 0.31, "cap": "تلسكوب", "ln": "بتشوفي فيّا حاجات أنا مش شايفها"}, {"p": 0.49, "cap": "نجمة", "ln": "بتحكي عن النجوم كأنك عارفة الطريق"}, {"p": 0.68, "cap": "سما", "ln": "كل سنة وانتي نجمتي."}, {"p": 0.86, "cap": "لمعة", "ln": "بتخافي عليّا من غير ما تقولي"}], els=[], tick=false, done=false;
-
-  function pt(p){
-    var L=path.getTotalLength(), q=path.getPointAtLength(L*p),
-        r=svg.getBoundingClientRect(), h=hold.getBoundingClientRect();
-    return {x:(q.x/100)*r.width + (r.left-h.left), y:(q.y/300)*r.height + (r.top-h.top)};
-  }
-  function layout(){
-    els.forEach(function(e){e.remove();}); els=[];
-    stops.forEach(function(s,i){
-      var q=pt(s.p);
-      var d=document.createElement('span'); d.className='stop'; d.style.left=q.x+'px'; d.style.top=q.y+'px';
-      var l=document.createElement('span'); l.className='slabel'; l.style.left=q.x+'px'; l.style.top=q.y+'px';
-      l.textContent=s.cap;
-      hold.appendChild(d); hold.appendChild(l); els.push(d,l);
+  var tris=[].slice.call(document.querySelectorAll('.starwrap polygon')),
+      cap=document.getElementById('scap'), box=document.getElementById('stLetter'), n=0;
+  tris.forEach(function(t){
+    t.addEventListener('click',function(){
+      cap.innerHTML='<b>'+t.getAttribute('data-cap')+'</b>';
+      if(!t.dataset.d){t.dataset.d='1';n++;}
+      if(n>=3 && box.hidden) box.hidden=false;
     });
-  }
-  function update(){
-    tick=false;
-    var total=sky.offsetHeight-window.innerHeight,
-        p=Math.min(1,Math.max(0,(-sky.getBoundingClientRect().top)/Math.max(1,total)));
-    var q=pt(p);
-    travel.style.transform='translate('+(q.x-10)+'px,'+(q.y-14)+'px)';
-    var shown=null;
-    stops.forEach(function(s,i){
-      var on=p>=s.p;
-      els[i*2].classList.toggle('on',on);
-      els[i*2+1].classList.toggle('on',on);
-      if(on) shown=s;
-    });
-    if(shown){ scap.textContent=shown.cap+' — '+shown.ln; scap.classList.add('on'); }
-    if(p>0.955 && !done){ done=true; letter.hidden=false; }
-  }
-  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(update);}},{passive:true});
-  window.addEventListener('resize',function(){layout();update();});
-  layout(); update();
+  });
 })();</script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>شعلة شعلة · دعوة</title>
+<title>حبل صور · دعوة</title>
 <meta name="description" content="كارت كريسمس مقفول بكلمة سر — دفء البيت. يا حبيبي.">
 <meta name="theme-color" content="#1A120D">
 <link rel="stylesheet" href="/assets/da3wa/fonts/fonts.css">
@@ -82,49 +82,45 @@ body.is-playing .music__i{animation:spin 2.4s linear infinite;display:inline-blo
  background:rgba(0,0,0,.28);backdrop-filter:blur(6px)}
 :root{--bg:#1A120D;--ink:#F4E6D4;--accent:#C98A5B;--accentink:#20140C;--paper:#FBF2E6;--paperink:#33241A;--soft:rgba(244,230,212,.66);--display:'Tajawal';--font:'Tajawal'}
 
-body{background:radial-gradient(80% 60% at 50% 100%,#3C1E10,#0D0806 70%)}
-.room{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;
- padding:0 0 8px;overflow:hidden}
-.room:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 82%,
- rgba(255,186,94,calc(var(--g,0) * .34)),transparent 70%);transition:background .9s ease;pointer-events:none}
-.chead{padding:44px 22px 0;text-align:center;position:relative;z-index:2}
-.chead .h{margin-top:6px}
-.chead .s{margin-top:8px}
-.shelf{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:center;
- gap:7px;padding:26px 14px 26px;margin-top:auto}
-.candle{position:relative;width:15%;max-width:44px;display:flex;flex-direction:column;
- align-items:center;justify-content:flex-end;height:var(--h);cursor:pointer}
-.candle .wax{width:100%;height:100%;border-radius:5px 5px 2px 2px;
- background:linear-gradient(180deg,#F6E9CE,#D8C29A 60%,#B79E76);
- box-shadow:inset -6px 0 10px rgba(0,0,0,.18),0 8px 16px rgba(0,0,0,.45);transition:.4s}
-.candle .wick{position:absolute;top:-6px;left:50%;width:1.5px;height:7px;background:#2A1A12;
- transform:translateX(-50%)}
-.flame{position:absolute;top:-22px;left:50%;transform:translateX(-50%) scale(0);
- width:11px;height:20px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 50% 70%,#FFF6D8,#FFB454 55%,#E2761F);
- box-shadow:0 0 18px 6px rgba(255,176,84,.55);transition:transform .45s cubic-bezier(.2,.9,.3,1);
- animation:flick 2.6s ease-in-out infinite}
-@keyframes flick{0%,100%{filter:brightness(1)}50%{filter:brightness(1.14)}}
-.candle.on .flame{transform:translateX(-50%) scale(1)}
-.candle.on .wax{background:linear-gradient(180deg,#FFF4DC,#EBD6AE 60%,#C9AF84)}
-.lines{position:relative;z-index:2;padding:0 24px;min-height:78px;text-align:center}
-.line{font-family:var(--display);font-size:14.5px;line-height:1.9;opacity:0;transform:translateY(8px);
- transition:.5s ease;margin-bottom:6px}
-.line.on{opacity:1;transform:none}
-.cfoot{position:relative;z-index:2;text-align:center;padding:6px 24px 26px;font-size:11px;
- letter-spacing:.18em;color:var(--accent)}
-.letterwrap{padding:0 0 54px}
+.letterwrap{padding:16px 0 56px}
 .letter{padding:26px 22px;text-align:center}
 .letter p{font-family:var(--display);font-size:15px;line-height:2}
 .letter .sg{margin-top:14px;color:#6E5049;font-size:13px}
 .letter .cl{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.12);
  font-size:12.5px;color:#6C4A42}
+.hero{padding:28px 0 0;text-align:center}
+.hero .h{margin-top:6px;font-size:28px}
+.hero .s{margin-top:8px}
+
+body{background:radial-gradient(85% 55% at 50% 0,#2A1A12,#0A0705 72%)}
+.garland{position:relative;width:100%;height:44svh;min-height:320px;margin-top:12px}
+.garland svg{position:absolute;inset:0;width:100%;height:100%}
+.rope{fill:none;stroke:rgba(214,180,120,.55);stroke-width:2}
+.bulb2{position:absolute;width:7px;height:7px;border-radius:50%;background:#FFD98A;
+ transform:translate(-50%,-50%);box-shadow:0 0 10px 4px rgba(255,196,110,.6);
+ animation:twk 2.8s ease-in-out infinite}
+@keyframes twk{0%,100%{opacity:.5}50%{opacity:1}}
+.cardpol{position:absolute;width:17.5%;transform:translate(-50%,0) rotate(var(--r));
+ transform-origin:top center;animation:swing 6.5s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes swing{0%,100%{rotate:-2.4deg}50%{rotate:2.4deg}}
+.cardpol .clip{position:absolute;top:-9px;left:50%;transform:translateX(-50%);width:9px;height:16px;
+ background:#B9A177;border-radius:2px;box-shadow:0 2px 4px rgba(0,0,0,.5)}
+.cardpol .ph{background:#FBF6EC;padding:4px 4px 13px;border-radius:2px;
+ box-shadow:0 12px 22px rgba(0,0,0,.55)}
+.cardpol img{width:100%;aspect-ratio:0.84;object-fit:cover;display:block}
+.cardpol .str{position:absolute;left:50%;bottom:100%;width:1px;height:var(--sh);
+ background:linear-gradient(180deg,rgba(214,180,120,.65),rgba(214,180,120,.25))}
+.cardpol .cp{font-size:8.5px;color:#5A4436;text-align:center;margin-top:5px;
+ font-family:var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gcap{text-align:center;font-size:12.5px;color:var(--soft);min-height:38px;padding:0 26px;margin-top:-6px}
+.gcap b{display:block;font-family:var(--display);font-size:15px;color:var(--ink);font-weight:400}
 </style>
 </head>
 <body data-slug="fireplace" data-deco="bokeh" class="is-locked">
-<section class="gate g--plate" id="gate"><div class="gate__in">
+<section class="gate g--paper" id="gate"><div class="gate__in">
   <svg class="gate__art" aria-hidden="true" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6">
-<path d="M50 20c6 8 6 14 0 20-6-6-6-12 0-20z"/><path d="M50 40v6"/>
-<rect x="34" y="46" width="32" height="34" rx="4"/><path d="M26 84h48"/></svg>
+<path d="M50 12v8"/><circle cx="50" cy="52" r="26"/><path d="M50 26c-6 6-6 12 0 18 6-6 6-12 0-18z"/>
+<path d="M28 40h44" opacity=".5"/><path d="M30 62h40" opacity=".5"/></svg>
   <p class="k">كريسمس · دفء البيت</p>
   <h1>يا حبيبي</h1>
   <p class="s">الكارت مقفول بكلمة سر. اكتبها يفتح.</p>
@@ -138,24 +134,25 @@ body{background:radial-gradient(80% 60% at 50% 100%,#3C1E10,#0D0806 70%)}
 </div></section>
 <div id="invite" hidden>
 
-<div class="room" id="room">
-  <header class="chead wrap">
-    <p class="k">كريسمس · دفء البيت</p>
-    <h1 class="h">شعلة شعلة</h1>
-    <p class="s">كل شمعة بتنوّر حاجة. نوّرهم كلهم…</p>
-  </header>
-  <div class="shelf" id="shelf"><button class="candle" type="button" data-i="0" style="--h:62px" aria-label="شعلة"><span class="wick"></span><span class="wax"></span><span class="flame"></span></button><button class="candle" type="button" data-i="1" style="--h:80px" aria-label="شعلة"><span class="wick"></span><span class="wax"></span><span class="flame"></span></button><button class="candle" type="button" data-i="2" style="--h:70px" aria-label="شعلة"><span class="wick"></span><span class="wax"></span><span class="flame"></span></button><button class="candle" type="button" data-i="3" style="--h:92px" aria-label="شعلة"><span class="wick"></span><span class="wax"></span><span class="flame"></span></button><button class="candle" type="button" data-i="4" style="--h:66px" aria-label="شعلة"><span class="wick"></span><span class="wax"></span><span class="flame"></span></button><button class="candle" type="button" data-i="5" style="--h:84px" aria-label="شعلة"><span class="wick"></span><span class="wax"></span><span class="flame"></span></button></div>
-  <div class="lines" id="clines"><p class="line" data-i="0">جنب المدفأة، وانتِ جانبّي، مفيش حاجة ناقصة.</p><p class="line" data-i="1">بتدفيني في أبرد يوم</p><p class="line" data-i="2">بحب الصمت اللي بينا، مليان حكايات.</p><p class="line" data-i="3">بتفتكر حاجات ماقلتلهاش</p><p class="line" data-i="4">كل سنة وانتي بيتي.</p><p class="line" data-i="5">بتضحك على نفس النكتة كل مرة</p></div>
-  <p class="cfoot" id="ccount">٠ / ٦ شموع</p>
+<header class="hero wrap">
+  <p class="k">كريسمس · دفء البيت</p>
+  <h1 class="h">حبل صور</h1>
+  <p class="s">مش جاليري. حبل معلّق عليه صورنا، وبينهم نور.</p>
+</header>
+<div class="garland" id="garland">
+  <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    <path class="rope" d="M 4 16 Q 50 42 96 16" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <span class="bulb2" style="left:4.0%;top:13.5%;animation-delay:0.0s"></span><span class="bulb2" style="left:9.4%;top:16.4%;animation-delay:0.4s"></span><span class="bulb2" style="left:14.8%;top:18.9%;animation-delay:0.8s"></span><span class="bulb2" style="left:20.2%;top:21.1%;animation-delay:1.2s"></span><span class="bulb2" style="left:25.6%;top:22.9%;animation-delay:1.6s"></span><span class="bulb2" style="left:31.1%;top:24.3%;animation-delay:0.0s"></span><span class="bulb2" style="left:36.5%;top:25.4%;animation-delay:0.4s"></span><span class="bulb2" style="left:41.9%;top:26.1%;animation-delay:0.8s"></span><span class="bulb2" style="left:47.3%;top:26.5%;animation-delay:1.2s"></span><span class="bulb2" style="left:52.7%;top:26.5%;animation-delay:1.6s"></span><span class="bulb2" style="left:58.1%;top:26.1%;animation-delay:0.0s"></span><span class="bulb2" style="left:63.5%;top:25.4%;animation-delay:0.4s"></span><span class="bulb2" style="left:68.9%;top:24.3%;animation-delay:0.8s"></span><span class="bulb2" style="left:74.4%;top:22.9%;animation-delay:1.2s"></span><span class="bulb2" style="left:79.8%;top:21.1%;animation-delay:1.6s"></span><span class="bulb2" style="left:85.2%;top:18.9%;animation-delay:0.0s"></span><span class="bulb2" style="left:90.6%;top:16.4%;animation-delay:0.4s"></span><span class="bulb2" style="left:96.0%;top:13.5%;animation-delay:0.8s"></span>
+  <button class="cardpol" type="button" data-cap="المدفأة" style="left:10.0%;top:19.2%;--r:7deg;--d:0.0s;--sh:4px"><span class="str"></span><span class="clip"></span><span class="ph"><img src="/assets/img/x15p-fireplace-1.jpg" alt="المدفأة" loading="lazy"><span class="cp">المدفأة</span></span></button><button class="cardpol" type="button" data-cap="شمع" style="left:30.0%;top:26.5%;--r:-7deg;--d:0.5s;--sh:9px"><span class="str"></span><span class="clip"></span><span class="ph"><img src="/assets/img/x15p-fireplace-2.jpg" alt="شمع" loading="lazy"><span class="cp">شمع</span></span></button><button class="cardpol" type="button" data-cap="كنبة" style="left:50.0%;top:29.0%;--r:9deg;--d:1.0s;--sh:14px"><span class="str"></span><span class="clip"></span><span class="ph"><img src="/assets/img/x15p-fireplace-3.jpg" alt="كنبة" loading="lazy"><span class="cp">كنبة</span></span></button><button class="cardpol" type="button" data-cap="بطانية" style="left:70.0%;top:26.5%;--r:-8deg;--d:1.5s;--sh:5px"><span class="str"></span><span class="clip"></span><span class="ph"><img src="/assets/img/x15p-fireplace-4.jpg" alt="بطانية" loading="lazy"><span class="cp">بطانية</span></span></button><button class="cardpol" type="button" data-cap="نور دافي" style="left:90.0%;top:19.2%;--r:8deg;--d:2.0s;--sh:10px"><span class="str"></span><span class="clip"></span><span class="ph"><img src="/assets/img/x15p-fireplace-5.jpg" alt="نور دافي" loading="lazy"><span class="cp">نور دافي</span></span></button>
 </div>
-<section class="letterwrap wrap">
-  <div class="card letter" id="cLetter" hidden>
-    <p>«أحلى مكان في العالم هو الكنبة اللي جنبك.»</p>
-    <p style="margin-top:12px">بحبك في كل ليلة شتا، وفي كل ليلة جاية.</p>
-    <p class="sg">دايمًا ليك ❤️</p>
-    <p class="cl">الدفا مش من النار… منك.</p>
-  </div>
-</section>
+<p class="gcap" id="gcap">دوس على أي صورة</p>
+<section class="letterwrap wrap"><div id="gLetter" hidden><div class="card letter">
+  <p>«أحلى مكان في العالم هو الكنبة اللي جنبك.»</p>
+  <p style="margin-top:10px">بحبك في كل ليلة شتا، وفي كل ليلة جاية.</p>
+  <p class="sg">دايمًا ليك ❤️</p>
+  <p class="cl">الدفا مش من النار… منك.</p>
+</div></div></section>
 </div>
 <a class="back" href="/christmas/">كل الكروت</a>
 <button class="music" type="button" data-play aria-label="شغّل المزيكا"><span class="music__i">♪</span><span>المزيكا</span></button>
@@ -166,7 +163,7 @@ body{background:radial-gradient(80% 60% at 50% 100%,#3C1E10,#0D0806 70%)}
       gate=document.getElementById('gate'), main=document.getElementById('invite'),
       form=document.getElementById('gateForm'), input=document.getElementById('pw'),
       err=document.getElementById('err'), audio=document.getElementById('audio'),
-      key='da3wa-x15i-'+slug, started=false;
+      key='da3wa-x15w-'+slug, started=false;
 
   function deco(){
     var kind=body.getAttribute('data-deco')||'none';
@@ -243,23 +240,12 @@ body{background:radial-gradient(80% 60% at 50% 100%,#3C1E10,#0D0806 70%)}
 })();
 
 (function(){
-  var room=document.getElementById('room'),
-      cds=[].slice.call(document.querySelectorAll('.candle')),
-      lines=[].slice.call(document.querySelectorAll('.line')),
-      cnt=document.getElementById('ccount'), letter=document.getElementById('cLetter'), lit=0;
-  var N=['\u0660','\u0661','\u0662','\u0663','\u0664','\u0665','\u0666'];
-  cds.forEach(function(cd,i){
-    cd.addEventListener('click',function(){
-      if(cd.classList.contains('on'))return;
-      cd.classList.add('on'); lit++;
-      if(lines[i])lines[i].classList.add('on');
-      room.style.setProperty('--g',(lit/cds.length).toFixed(2));
-      cnt.textContent=N[lit]+' / \u0666 \u0634\u0645\u0648\u0639';
-      if(lit>=cds.length){
-        cnt.textContent='\u0627\u0644\u0623\u0648\u0636\u0629 \u0628\u0642\u062a \u062f\u0627\u0641\u064a\u0629';
-        letter.hidden=false;
-        window.setTimeout(function(){letter.scrollIntoView({behavior:'smooth',block:'center'});},400);
-      }
+  var cs=[].slice.call(document.querySelectorAll('.cardpol')),
+      cap=document.getElementById('gcap'), box=document.getElementById('gLetter');
+  cs.forEach(function(el){
+    el.addEventListener('click',function(){
+      cap.innerHTML='<b>'+el.getAttribute('data-cap')+'</b>';
+      if(box.hidden) box.hidden=false;
     });
   });
 })();</script>
