@@ -2,8 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /wishes
-Disallow: /studio/
 Disallow: /styleguide
 Disallow: /en/styleguide
-
 Sitemap: https://www.congratulations.site/sitemap.xml

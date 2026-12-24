@@ -1,6 +1,116 @@
 {
   "redirects": [
     {
+      "source": "/occasions/christmas",
+      "destination": "/christmas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/christmas/",
+      "destination": "/christmas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/christmas/index.html",
+      "destination": "/christmas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/christmas",
+      "destination": "/christmas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/christmas/",
+      "destination": "/christmas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/christmas/index.html",
+      "destination": "/christmas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/birthday",
+      "destination": "/occasions/birthdays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/birthday",
+      "destination": "/en/occasions/birthdays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/birthday/",
+      "destination": "/occasions/birthdays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/birthday/",
+      "destination": "/en/occasions/birthdays/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/wedding",
+      "destination": "/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/wedding",
+      "destination": "/en/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/wedding/",
+      "destination": "/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/wedding/",
+      "destination": "/en/occasions/weddings/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/anniversary",
+      "destination": "/occasions/anniversaries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/anniversary",
+      "destination": "/en/occasions/anniversaries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/anniversary/",
+      "destination": "/occasions/anniversaries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/anniversary/",
+      "destination": "/en/occasions/anniversaries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/engagement",
+      "destination": "/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/engagement",
+      "destination": "/en/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/occasions/engagement/",
+      "destination": "/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/occasions/engagement/",
+      "destination": "/en/occasions/engagements/",
+      "statusCode": 301
+    },
+    {
       "source": "/weddings",
       "destination": "/occasions/weddings/",
       "statusCode": 301

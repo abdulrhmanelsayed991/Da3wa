@@ -102,3 +102,5 @@ h1,h2,h3{margin:0;font-weight:600}
   background:var(--midnight);color:#fff;padding:9px 16px;border-radius:999px;font-size:14px;
   opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none;z-index:50}
 .toast.is-on{opacity:1;transform:none}
+
+[hidden]{display:none !important}
