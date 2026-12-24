@@ -91,6 +91,24 @@ img{height:auto}
 .mm figure,.gr figure,.fn figure,.st figure,.pg2 figure{min-width:0}
 .lt__pic img,.mm img,.gr img,.fn img,.st img,.pg2 img{width:100%}
 .hand{font-family:'Amiri',serif}
+
+/* ---------- scroll mode: the seven sections stacked on one page ---------- */
+body{overflow-y:auto;overflow-x:hidden}
+.app{height:auto;min-height:100svh;display:block}
+@media (min-width:540px){.app{height:auto;min-height:100svh;max-width:460px;overflow:visible}}
+.deck{position:static;overflow:visible}
+.scr{position:relative;inset:auto;overflow:visible;display:block;opacity:1;
+ transform:none!important;pointer-events:auto;transition:none;padding:48px 18px}
+.scr__in{margin:0 auto}
+.nav{display:none!important}
+.scr--cover{display:flex;align-items:center;min-height:100svh;isolation:isolate;
+ padding-top:58px;padding-bottom:58px}
+.scr--cover:before{content:"";position:absolute;inset:0;z-index:-1;
+ background-image:var(--cover);background-size:cover;background-position:center;
+ filter:saturate(1.04) contrast(1.02)}
+.scr--cover:after{content:"";position:absolute;inset:0;z-index:-1;
+ background:radial-gradient(120% 90% at 50% 12%,rgba(0,0,0,.30),rgba(0,0,0,.66) 70%),
+            linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.70))}
 :root{--bg:#0D1418;--ink:#F0E9DC;--accent:#C6A46A;--accentink:#1A1208;--paper:#F8F2E6;--paperink:#20282C;--soft:rgba(240,233,220,.66);--display:'Amiri';--font:'Alexandria';--navline:rgba(255,255,255,.26);--navbtn:rgba(255,255,255,.07);--navbg:rgba(0,0,0,.28);--pr:3px;--r:3px}
 
 .gate--bottom{align-items:flex-end}
@@ -104,14 +122,6 @@ img{height:auto}
 .gate--card #pw{background:#FFFDF7;color:var(--paperink);border-color:rgba(0,0,0,.18)}
 .gate--card .pw-err{color:#B3402F}
 
-
-.cov{position:relative;overflow:hidden}
-.cov > *:not(.cov__photo){position:relative;z-index:1}
-.cov__photo{position:fixed!important;inset:0;width:100%;height:100%;z-index:0;
- background-size:cover;background-position:center;filter:saturate(1.04) contrast(1.02)}
-.cov__photo:after{content:"";position:absolute;inset:0;
- background:radial-gradient(120% 90% at 50% 12%,rgba(0,0,0,.30),rgba(0,0,0,.66) 70%),
-            linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.7))}
 
 
 .cov--ginger{text-align:center}
@@ -218,7 +228,7 @@ body{background:radial-gradient(80% 60% at 50% 0,#2A2118,#0D0A08 72%)}</style>
 </div></section>
 <div class="app">
   <div class="deck" id="deck">
-<section class="scr scr--zoom" aria-label="الغلاف"><div class="scr__in"><div class="cov cov--ginger"><div class="cov__photo" aria-hidden="true" style="background-image:url(/assets/img/x15c-stained-glass.jpg)"></div>
+<section class="scr scr--zoom scr--cover" aria-label="الغلاف" style="--cover:url(/assets/img/x15c-stained-glass.jpg)"><div class="scr__in"><div class="cov cov--ginger">
   <div class="gb">
     <span class="gb__roof"></span>
     <span class="gb__body"></span>
@@ -228,7 +238,7 @@ body{background:radial-gradient(80% 60% at 50% 0,#2A2118,#0D0A08 72%)}</style>
   </div>
   <button class="cov__tap" data-open type="button">افتح بيت الزنجبيل</button>
 </div></div></section>
-<section class="scr scr--zoom" aria-label="الجواب"><div class="scr__in"><p class="eyebrow">جواب ليك</p>
+<section class="scr scr--zoom " aria-label="الجواب" ><div class="scr__in"><p class="eyebrow">جواب ليك</p>
 <h2 class="h-title">يا ملك</h2>
 <div class="lt" style="margin-top:22px">
   <p class="lt__date">٢٤ ديسمبر · كريسمس</p>
@@ -237,13 +247,13 @@ body{background:radial-gradient(80% 60% at 50% 0,#2A2118,#0D0A08 72%)}</style>
   <figure class="lt__pic"><img src="/assets/img/x15p-stained-glass-1.jpg" alt="" loading="lazy" width="1200" height="1500">
     <figcaption class="lt__cap">زجاج معشق</figcaption></figure>
 </div></div></section>
-<section class="scr scr--zoom" aria-label="الذكريات"><div class="scr__in"><p class="eyebrow">ذكرياتنا</p>
+<section class="scr scr--zoom " aria-label="الذكريات" ><div class="scr__in"><p class="eyebrow">ذكرياتنا</p>
 <h2 class="h-title">فخم داكن</h2>
 <div class="mm"><figure><img src="/assets/img/x15p-stained-glass-1.jpg" alt="زجاج معشق" loading="lazy" width="1200" height="1500"><figcaption>زجاج معشق</figcaption></figure><figure><img src="/assets/img/x15p-stained-glass-2.jpg" alt="شمعدان" loading="lazy" width="1200" height="1500"><figcaption>شمعدان</figcaption></figure><figure><img src="/assets/img/x15p-stained-glass-3.jpg" alt="نور" loading="lazy" width="1200" height="1500"><figcaption>نور</figcaption></figure><figure><img src="/assets/img/x15p-stained-glass-4.jpg" alt="قوس" loading="lazy" width="1200" height="1500"><figcaption>قوس</figcaption></figure><figure><img src="/assets/img/x15p-stained-glass-5.jpg" alt="لون" loading="lazy" width="1200" height="1500"><figcaption>لون</figcaption></figure></div></div></section>
-<section class="scr scr--zoom" aria-label="الأسباب"><div class="scr__in"><p class="eyebrow">ورقات صغيرة</p>
+<section class="scr scr--zoom " aria-label="الأسباب" ><div class="scr__in"><p class="eyebrow">ورقات صغيرة</p>
 <h2 class="h-title">أسباب بحبك</h2>
 <div class="rc"><div><b>سبب ١</b>بتنوري الأوضة لما تدخلي</div><div><b>سبب ٢</b>بتلبسي اليوم لون</div><div><b>سبب ٣</b>بتدخلي تهدي الدنيا</div><div><b>سبب ٤</b>بتفهمي من نص كلمة</div></div></div></section>
-<section class="scr scr--zoom" aria-label="الأغنية"><div class="scr__in"><p class="eyebrow">أغنية الكارت</p>
+<section class="scr scr--zoom " aria-label="الأغنية" ><div class="scr__in"><p class="eyebrow">أغنية الكارت</p>
 <h2 class="h-title">أغنية ليك</h2>
 <div class="sv">
   <div class="sv__disc"><img src="/assets/img/x15p-stained-glass-2.jpg" alt=""></div>
@@ -251,13 +261,13 @@ body{background:radial-gradient(80% 60% at 50% 0,#2A2118,#0D0A08 72%)}</style>
   <button class="sv__btn" data-play type="button">▶ شغّل / وقّف</button>
   <div class="sv__bar"><i></i></div>
 </div></div></section>
-<section class="scr scr--zoom" aria-label="الرسالة السرية"><div class="scr__in"><p class="eyebrow">جوّه الكرة</p>
+<section class="scr scr--zoom " aria-label="الرسالة السرية" ><div class="scr__in"><p class="eyebrow">جوّه الكرة</p>
 <h2 class="h-title">رسالة سرية</h2>
 <div class="bb">
   <div class="bb__ball" role="button" tabindex="0" data-secret>افتحني</div>
   <div class="bb__body" hidden><p>«كل لون في الزجاج محتاج النور، وأنا محتاجك.»</p><p>كل سنة وانتي النور اللي بيدخل من الشباك.</p><p class="sign">بحبك 🕯️</p></div>
 </div></div></section>
-<section class="scr scr--zoom" aria-label="الختام"><div class="scr__in"><div class="cs">
+<section class="scr scr--zoom " aria-label="الختام" ><div class="scr__in"><div class="cs">
   <img src="/assets/img/x15p-stained-glass-5.jpg" alt="" loading="lazy" width="1200" height="1500">
   <div class="cs__txt">
     <b>نورك بيعدّي من أي حاجة، زي شباك ملوّن.</b><small>كريسمس · فخم داكن</small>
@@ -303,18 +313,13 @@ body{background:radial-gradient(80% 60% at 50% 0,#2A2118,#0D0A08 72%)}</style>
   }
 
   function paint(){
-    scr.forEach(function(s,n){
-      s.classList.toggle('is-on',n===i);
-      s.classList.toggle('is-past',n<i);
-      if(n===i){s.scrollTop=0;}
-    });
-    [].forEach.call(dots.children,function(d,n){d.classList.toggle('on',n===i);});
-    prev.disabled=i===0; next.disabled=i===scr.length-1;
-    if(i===scr.length-1){next.textContent='خلص';}else{next.textContent='التالي';}
-    var ev=new CustomEvent('screen',{detail:{i:i}});
-    document.dispatchEvent(ev);
+    scr.forEach(function(s){ s.classList.add('is-on'); s.classList.remove('is-past'); });
+    if(nav) nav.style.display='none';
   }
-  function go(n){ i=Math.max(0,Math.min(scr.length-1,n)); paint(); }
+  function go(n){
+    i=Math.max(0,Math.min(scr.length-1,n));
+    if(scr[i]) scr[i].scrollIntoView({behavior:'smooth',block:'start'});
+  }
 
   function start(remember){
     if(remember){try{sessionStorage.setItem(key,'1');}catch(e){}}
@@ -323,10 +328,6 @@ body{background:radial-gradient(80% 60% at 50% 0,#2A2118,#0D0A08 72%)}</style>
     window.scrollTo(0,0);
   }
 
-  scr.forEach(function(){var d=document.createElement('i');dots.appendChild(d);});
-  [].forEach.call(dots.children,function(d,n){d.addEventListener('click',function(){go(n);});});
-  next.addEventListener('click',function(){go(i+1);});
-  prev.addEventListener('click',function(){go(i-1);});
 
   document.addEventListener('click',function(e){
     var o=e.target.closest('[data-open]');
@@ -348,23 +349,6 @@ body{background:radial-gradient(80% 60% at 50% 0,#2A2118,#0D0A08 72%)}</style>
       if(audio.paused){audio.play().then(function(){body.classList.add('is-playing');}).catch(function(){});}
       else{audio.pause();}
     }
-  });
-
-  /* swipe */
-  var sx=0, sy=0, tracking=false;
-  deck.addEventListener('touchstart',function(e){
-    if(e.touches.length!==1)return; tracking=true;
-    sx=e.touches[0].clientX; sy=e.touches[0].clientY;
-  },{passive:true});
-  deck.addEventListener('touchend',function(e){
-    if(!tracking)return; tracking=false;
-    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
-    if(Math.abs(dx)<52||Math.abs(dy)>Math.abs(dx)*1.4)return;
-    if(dx<0){go(i+1);}else{go(i-1);}
-  },{passive:true});
-  document.addEventListener('keydown',function(e){
-    if(e.key==='ArrowLeft')go(i+1);
-    if(e.key==='ArrowRight')go(i-1);
   });
 
   if(form){

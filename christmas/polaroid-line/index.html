@@ -91,6 +91,24 @@ img{height:auto}
 .mm figure,.gr figure,.fn figure,.st figure,.pg2 figure{min-width:0}
 .lt__pic img,.mm img,.gr img,.fn img,.st img,.pg2 img{width:100%}
 .hand{font-family:'Amiri',serif}
+
+/* ---------- scroll mode: the seven sections stacked on one page ---------- */
+body{overflow-y:auto;overflow-x:hidden}
+.app{height:auto;min-height:100svh;display:block}
+@media (min-width:540px){.app{height:auto;min-height:100svh;max-width:460px;overflow:visible}}
+.deck{position:static;overflow:visible}
+.scr{position:relative;inset:auto;overflow:visible;display:block;opacity:1;
+ transform:none!important;pointer-events:auto;transition:none;padding:48px 18px}
+.scr__in{margin:0 auto}
+.nav{display:none!important}
+.scr--cover{display:flex;align-items:center;min-height:100svh;isolation:isolate;
+ padding-top:58px;padding-bottom:58px}
+.scr--cover:before{content:"";position:absolute;inset:0;z-index:-1;
+ background-image:var(--cover);background-size:cover;background-position:center;
+ filter:saturate(1.04) contrast(1.02)}
+.scr--cover:after{content:"";position:absolute;inset:0;z-index:-1;
+ background:radial-gradient(120% 90% at 50% 12%,rgba(0,0,0,.30),rgba(0,0,0,.66) 70%),
+            linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.70))}
 :root{--bg:#1A1712;--ink:#F1E9DA;--accent:#D6B27A;--accentink:#0F2A1A;--paper:#FBF5E9;--paperink:#2E271B;--soft:rgba(241,233,218,.66);--display:'IBM Plex Sans Arabic';--font:'Tajawal';--navline:rgba(255,255,255,.26);--navbtn:rgba(255,255,255,.07);--navbg:rgba(0,0,0,.28);--pr:3px;--r:3px}
 
 .gate--bottom{align-items:flex-end}
@@ -104,14 +122,6 @@ img{height:auto}
 .gate--card #pw{background:#FFFDF7;color:var(--paperink);border-color:rgba(0,0,0,.18)}
 .gate--card .pw-err{color:#B3402F}
 
-
-.cov{position:relative;overflow:hidden}
-.cov > *:not(.cov__photo){position:relative;z-index:1}
-.cov__photo{position:fixed!important;inset:0;width:100%;height:100%;z-index:0;
- background-size:cover;background-position:center;filter:saturate(1.04) contrast(1.02)}
-.cov__photo:after{content:"";position:absolute;inset:0;
- background:radial-gradient(120% 90% at 50% 12%,rgba(0,0,0,.30),rgba(0,0,0,.66) 70%),
-            linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.7))}
 
 
 .cov--door{text-align:center}
@@ -212,7 +222,7 @@ body{background:radial-gradient(90% 60% at 50% 0,#173A26,#08160F 70%)}</style>
 </div></section>
 <div class="app">
   <div class="deck" id="deck">
-<section class="scr " aria-label="الغلاف"><div class="scr__in"><div class="cov cov--door"><div class="cov__photo" aria-hidden="true" style="background-image:url(/assets/img/x15c-polaroid-line.jpg)"></div>
+<section class="scr  scr--cover" aria-label="الغلاف" style="--cover:url(/assets/img/x15c-polaroid-line.jpg)"><div class="scr__in"><div class="cov cov--door">
   <p class="cov__top">التقويم · باب ٢٤</p>
   <button class="dr" data-open type="button" aria-label="افتح باب ٢٤">
     <span class="dr__frame"></span>
@@ -222,7 +232,7 @@ body{background:radial-gradient(90% 60% at 50% 0,#173A26,#08160F 70%)}</style>
   <h2 class="cov__name">يا دودو</h2>
   <p class="cov__hint">افتح آخر باب في التقويم</p>
 </div></div></section>
-<section class="scr " aria-label="الجواب"><div class="scr__in"><p class="eyebrow">جواب على التلج</p>
+<section class="scr  " aria-label="الجواب" ><div class="scr__in"><p class="eyebrow">جواب على التلج</p>
 <h2 class="h-title">يا دودو</h2>
 <div class="fr" style="margin-top:22px">
   <span class="fr__flake">❄</span>
@@ -233,26 +243,26 @@ body{background:radial-gradient(90% 60% at 50% 0,#173A26,#08160F 70%)}</style>
   <img src="/assets/img/x15p-polaroid-line-1.jpg" alt="" loading="lazy" width="1200" height="1500" style="width:50%;border-radius:8px;border:1px solid rgba(220,240,255,.35)">
   <div style="font-size:11px;color:var(--soft);align-self:flex-end">بولارويد</div>
 </div></div></section>
-<section class="scr " aria-label="الذكريات"><div class="scr__in"><p class="eyebrow">ألبوم</p>
+<section class="scr  " aria-label="الذكريات" ><div class="scr__in"><p class="eyebrow">ألبوم</p>
 <h2 class="h-title">ذكريات معلّقة</h2>
 <div class="gr"><figure><img src="/assets/img/x15p-polaroid-line-1.jpg" alt="بولارويد" loading="lazy" width="1200" height="1500"><figcaption>بولارويد</figcaption></figure><figure><img src="/assets/img/x15p-polaroid-line-2.jpg" alt="مشابك" loading="lazy" width="1200" height="1500"><figcaption>مشابك</figcaption></figure><figure><img src="/assets/img/x15p-polaroid-line-3.jpg" alt="حبل" loading="lazy" width="1200" height="1500"><figcaption>حبل</figcaption></figure><figure><img src="/assets/img/x15p-polaroid-line-4.jpg" alt="صورة" loading="lazy" width="1200" height="1500"><figcaption>صورة</figcaption></figure><figure><img src="/assets/img/x15p-polaroid-line-5.jpg" alt="لمعة" loading="lazy" width="1200" height="1500"><figcaption>لمعة</figcaption></figure></div></div></section>
-<section class="scr " aria-label="الأسباب"><div class="scr__in"><p class="eyebrow">حاجات صغيرة</p>
+<section class="scr  " aria-label="الأسباب" ><div class="scr__in"><p class="eyebrow">حاجات صغيرة</p>
 <h2 class="h-title">بحبك عشان</h2>
 <div class="tg"><span>بتصوري كل حاجة</span><span>بتخلي الذكرى تتحفظ</span><span>بتضحكي في كل صورة</span><span>بتعلقي الصور في وشي</span></div></div></section>
-<section class="scr " aria-label="الأغنية"><div class="scr__in"><p class="eyebrow">علبة مزيكا</p>
+<section class="scr  " aria-label="الأغنية" ><div class="scr__in"><p class="eyebrow">علبة مزيكا</p>
 <h2 class="h-title">ذكريات معلّقة</h2>
 <div class="mb">
   <div class="mb__case"><span class="mb__key"></span><img src="/assets/img/x15p-polaroid-line-2.jpg" alt=""></div>
   <div class="mb__meta"><b>لـ دودو</b><small>لـ دودو · تدور على طول</small></div>
   <button class="mb__btn" data-play type="button">▶ شغّل / وقّف</button>
 </div></div></section>
-<section class="scr " aria-label="الرسالة السرية"><div class="scr__in"><p class="eyebrow">مقفول بشريط</p>
+<section class="scr  " aria-label="الرسالة السرية" ><div class="scr__in"><p class="eyebrow">مقفول بشريط</p>
 <h2 class="h-title">رسالة سرية</h2>
 <div class="rbwrap" id="secret">
   <div class="rb" role="button" tabindex="0" data-secret><b>اسحب الشريط</b></div>
   <div class="rb__body" hidden><p>«أحلى صورة لسه ماتصورتش.»</p><p>وهنصورها السنة دي، وأنا واثق.</p><p class="sign">صورتنا الجاية ❤️</p></div>
 </div></div></section>
-<section class="scr " aria-label="الختام"><div class="scr__in"><div class="cf">
+<section class="scr  " aria-label="الختام" ><div class="scr__in"><div class="cf">
   <img src="/assets/img/x15p-polaroid-line-5.jpg" alt="" loading="lazy" width="1200" height="1500">
   <b>كل صورة معاكي بتبقى أحلى من اللي قبلها.</b><small>كريسمس · ذكريات معلّقة</small>
   <p class="sign">صورتنا الجاية ❤️</p>
@@ -296,18 +306,13 @@ body{background:radial-gradient(90% 60% at 50% 0,#173A26,#08160F 70%)}</style>
   }
 
   function paint(){
-    scr.forEach(function(s,n){
-      s.classList.toggle('is-on',n===i);
-      s.classList.toggle('is-past',n<i);
-      if(n===i){s.scrollTop=0;}
-    });
-    [].forEach.call(dots.children,function(d,n){d.classList.toggle('on',n===i);});
-    prev.disabled=i===0; next.disabled=i===scr.length-1;
-    if(i===scr.length-1){next.textContent='خلص';}else{next.textContent='التالي';}
-    var ev=new CustomEvent('screen',{detail:{i:i}});
-    document.dispatchEvent(ev);
+    scr.forEach(function(s){ s.classList.add('is-on'); s.classList.remove('is-past'); });
+    if(nav) nav.style.display='none';
   }
-  function go(n){ i=Math.max(0,Math.min(scr.length-1,n)); paint(); }
+  function go(n){
+    i=Math.max(0,Math.min(scr.length-1,n));
+    if(scr[i]) scr[i].scrollIntoView({behavior:'smooth',block:'start'});
+  }
 
   function start(remember){
     if(remember){try{sessionStorage.setItem(key,'1');}catch(e){}}
@@ -316,10 +321,6 @@ body{background:radial-gradient(90% 60% at 50% 0,#173A26,#08160F 70%)}</style>
     window.scrollTo(0,0);
   }
 
-  scr.forEach(function(){var d=document.createElement('i');dots.appendChild(d);});
-  [].forEach.call(dots.children,function(d,n){d.addEventListener('click',function(){go(n);});});
-  next.addEventListener('click',function(){go(i+1);});
-  prev.addEventListener('click',function(){go(i-1);});
 
   document.addEventListener('click',function(e){
     var o=e.target.closest('[data-open]');
@@ -341,23 +342,6 @@ body{background:radial-gradient(90% 60% at 50% 0,#173A26,#08160F 70%)}</style>
       if(audio.paused){audio.play().then(function(){body.classList.add('is-playing');}).catch(function(){});}
       else{audio.pause();}
     }
-  });
-
-  /* swipe */
-  var sx=0, sy=0, tracking=false;
-  deck.addEventListener('touchstart',function(e){
-    if(e.touches.length!==1)return; tracking=true;
-    sx=e.touches[0].clientX; sy=e.touches[0].clientY;
-  },{passive:true});
-  deck.addEventListener('touchend',function(e){
-    if(!tracking)return; tracking=false;
-    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
-    if(Math.abs(dx)<52||Math.abs(dy)>Math.abs(dx)*1.4)return;
-    if(dx<0){go(i+1);}else{go(i-1);}
-  },{passive:true});
-  document.addEventListener('keydown',function(e){
-    if(e.key==='ArrowLeft')go(i+1);
-    if(e.key==='ArrowRight')go(i-1);
   });
 
   if(form){

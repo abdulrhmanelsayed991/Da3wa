@@ -91,6 +91,24 @@ img{height:auto}
 .mm figure,.gr figure,.fn figure,.st figure,.pg2 figure{min-width:0}
 .lt__pic img,.mm img,.gr img,.fn img,.st img,.pg2 img{width:100%}
 .hand{font-family:'Amiri',serif}
+
+/* ---------- scroll mode: the seven sections stacked on one page ---------- */
+body{overflow-y:auto;overflow-x:hidden}
+.app{height:auto;min-height:100svh;display:block}
+@media (min-width:540px){.app{height:auto;min-height:100svh;max-width:460px;overflow:visible}}
+.deck{position:static;overflow:visible}
+.scr{position:relative;inset:auto;overflow:visible;display:block;opacity:1;
+ transform:none!important;pointer-events:auto;transition:none;padding:48px 18px}
+.scr__in{margin:0 auto}
+.nav{display:none!important}
+.scr--cover{display:flex;align-items:center;min-height:100svh;isolation:isolate;
+ padding-top:58px;padding-bottom:58px}
+.scr--cover:before{content:"";position:absolute;inset:0;z-index:-1;
+ background-image:var(--cover);background-size:cover;background-position:center;
+ filter:saturate(1.04) contrast(1.02)}
+.scr--cover:after{content:"";position:absolute;inset:0;z-index:-1;
+ background:radial-gradient(120% 90% at 50% 12%,rgba(0,0,0,.30),rgba(0,0,0,.66) 70%),
+            linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.70))}
 :root{--bg:#161D17;--ink:#EDF0E7;--accent:#A9BE9E;--accentink:#1B2A1E;--paper:#FAF8EF;--paperink:#242E23;--soft:rgba(237,240,231,.68);--display:'Amiri';--font:'Tajawal';--navline:rgba(255,255,255,.26);--navbtn:rgba(255,255,255,.07);--navbg:rgba(0,0,0,.28);--pr:3px;--r:3px}
 
 .gate--bottom{align-items:flex-end}
@@ -104,14 +122,6 @@ img{height:auto}
 .gate--card #pw{background:#FFFDF7;color:var(--paperink);border-color:rgba(0,0,0,.18)}
 .gate--card .pw-err{color:#B3402F}
 
-
-.cov{position:relative;overflow:hidden}
-.cov > *:not(.cov__photo){position:relative;z-index:1}
-.cov__photo{position:fixed!important;inset:0;width:100%;height:100%;z-index:0;
- background-size:cover;background-position:center;filter:saturate(1.04) contrast(1.02)}
-.cov__photo:after{content:"";position:absolute;inset:0;
- background:radial-gradient(120% 90% at 50% 12%,rgba(0,0,0,.30),rgba(0,0,0,.66) 70%),
-            linear-gradient(180deg,rgba(0,0,0,.52),rgba(0,0,0,.7))}
 
 
 .cov--lantern{text-align:center;position:relative}
@@ -215,7 +225,7 @@ body{background:radial-gradient(90% 60% at 50% 0,#1E2A20,#0B100C 70%)}</style>
 </div></section>
 <div class="app">
   <div class="deck" id="deck">
-<section class="scr " aria-label="الغلاف"><div class="scr__in"><div class="cov cov--lantern"><div class="cov__photo" aria-hidden="true" style="background-image:url(/assets/img/x15c-herbarium.jpg)"></div>
+<section class="scr  scr--cover" aria-label="الغلاف" style="--cover:url(/assets/img/x15c-herbarium.jpg)"><div class="scr__in"><div class="cov cov--lantern">
   <div class="lant">
     <span class="lant__wire"></span>
     <span class="lant__body"><b>يا سلمى</b></span>
@@ -224,7 +234,7 @@ body{background:radial-gradient(90% 60% at 50% 0,#1E2A20,#0B100C 70%)}</style>
   <p class="cov__hint">فانوس معلّق — دوس تفتحه</p>
   <button class="cov__tap" data-open type="button">افتح الفانوس</button>
 </div></div></section>
-<section class="scr " aria-label="الجواب"><div class="scr__in"><p class="eyebrow">رسالة قديمة</p>
+<section class="scr  " aria-label="الجواب" ><div class="scr__in"><p class="eyebrow">رسالة قديمة</p>
 <h2 class="h-title">يا سلمى</h2>
 <div class="pg" style="margin-top:22px">
   <h2>هادي أنيق</h2>
@@ -232,14 +242,14 @@ body{background:radial-gradient(90% 60% at 50% 0,#1E2A20,#0B100C 70%)}</style>
   <span class="pg__wax">✦</span>
 </div>
 <p style="font-size:11px;color:var(--soft);margin-top:22px;text-align:center">نباتات</p></div></section>
-<section class="scr " aria-label="الذكريات"><div class="scr__in"><p class="eyebrow">شريط الفيلم</p>
+<section class="scr  " aria-label="الذكريات" ><div class="scr__in"><p class="eyebrow">شريط الفيلم</p>
 <h2 class="h-title">هادي أنيق</h2>
 <div class="st"><figure><img src="/assets/img/x15p-herbarium-1.jpg" alt="نباتات" loading="lazy" width="1200" height="1500"><figcaption>نباتات</figcaption></figure><figure><img src="/assets/img/x15p-herbarium-2.jpg" alt="ورق" loading="lazy" width="1200" height="1500"><figcaption>ورق</figcaption></figure><figure><img src="/assets/img/x15p-herbarium-3.jpg" alt="ضغط" loading="lazy" width="1200" height="1500"><figcaption>ضغط</figcaption></figure><figure><img src="/assets/img/x15p-herbarium-4.jpg" alt="أغصان" loading="lazy" width="1200" height="1500"><figcaption>أغصان</figcaption></figure><figure><img src="/assets/img/x15p-herbarium-5.jpg" alt="تفاصيل" loading="lazy" width="1200" height="1500"><figcaption>تفاصيل</figcaption></figure></div>
 <p style="font-size:10.5px;color:var(--soft);margin-top:12px;text-align:center">اسحب الشريط</p></div></section>
-<section class="scr " aria-label="الأسباب"><div class="scr__in"><p class="eyebrow">من قلبي</p>
+<section class="scr  " aria-label="الأسباب" ><div class="scr__in"><p class="eyebrow">من قلبي</p>
 <h2 class="h-title">أسباب بحبك</h2>
 <div class="hh"><div>بتجمعي حاجات صغيرة وتحفظيها</div><div>بتفتكري ريحة المكان</div><div>بتهدي من غير كلام</div><div>بتشوفي الجمال في البسيط</div></div></div></section>
-<section class="scr " aria-label="الأغنية"><div class="scr__in"><p class="eyebrow">جرامافون</p>
+<section class="scr  " aria-label="الأغنية" ><div class="scr__in"><p class="eyebrow">جرامافون</p>
 <h2 class="h-title">هادي أنيق</h2>
 <div class="gm">
   <div class="gm__horn"><img src="/assets/img/x15p-herbarium-2.jpg" alt=""></div>
@@ -247,13 +257,13 @@ body{background:radial-gradient(90% 60% at 50% 0,#1E2A20,#0B100C 70%)}</style>
   <div class="gm__meta"><b>لـ سلمى</b><small>لـ سلمى</small></div>
   <button class="gm__btn" data-play type="button">▶ شغّل / وقّف</button>
 </div></div></section>
-<section class="scr " aria-label="الرسالة السرية"><div class="scr__in"><p class="eyebrow">ورقة مطوية</p>
+<section class="scr  " aria-label="الرسالة السرية" ><div class="scr__in"><p class="eyebrow">ورقة مطوية</p>
 <h2 class="h-title">رسالة سرية</h2>
 <div class="fd" id="secret">
   <div class="fd__sheet" role="button" tabindex="0" data-secret><b>افتح الورقة المطوية</b><i></i><i></i><i></i></div>
   <div class="fd__body" hidden><p>«أحتفظ بأحلى حاجة في كتاب، وانتِ في قلبي.»</p><p>كل سنة وانتي هادية وجميلة زي ورقك.</p><p class="sign">بحبك 🌿</p></div>
 </div></div></section>
-<section class="scr " aria-label="الختام"><div class="scr__in"><div class="cs">
+<section class="scr  " aria-label="الختام" ><div class="scr__in"><div class="cs">
   <img src="/assets/img/x15p-herbarium-5.jpg" alt="" loading="lazy" width="1200" height="1500">
   <div class="cs__txt">
     <b>حفظتك في الورق، وبقيتي كل سنتي.</b><small>كريسمس · هادي أنيق</small>
@@ -299,18 +309,13 @@ body{background:radial-gradient(90% 60% at 50% 0,#1E2A20,#0B100C 70%)}</style>
   }
 
   function paint(){
-    scr.forEach(function(s,n){
-      s.classList.toggle('is-on',n===i);
-      s.classList.toggle('is-past',n<i);
-      if(n===i){s.scrollTop=0;}
-    });
-    [].forEach.call(dots.children,function(d,n){d.classList.toggle('on',n===i);});
-    prev.disabled=i===0; next.disabled=i===scr.length-1;
-    if(i===scr.length-1){next.textContent='خلص';}else{next.textContent='التالي';}
-    var ev=new CustomEvent('screen',{detail:{i:i}});
-    document.dispatchEvent(ev);
+    scr.forEach(function(s){ s.classList.add('is-on'); s.classList.remove('is-past'); });
+    if(nav) nav.style.display='none';
   }
-  function go(n){ i=Math.max(0,Math.min(scr.length-1,n)); paint(); }
+  function go(n){
+    i=Math.max(0,Math.min(scr.length-1,n));
+    if(scr[i]) scr[i].scrollIntoView({behavior:'smooth',block:'start'});
+  }
 
   function start(remember){
     if(remember){try{sessionStorage.setItem(key,'1');}catch(e){}}
@@ -319,10 +324,6 @@ body{background:radial-gradient(90% 60% at 50% 0,#1E2A20,#0B100C 70%)}</style>
     window.scrollTo(0,0);
   }
 
-  scr.forEach(function(){var d=document.createElement('i');dots.appendChild(d);});
-  [].forEach.call(dots.children,function(d,n){d.addEventListener('click',function(){go(n);});});
-  next.addEventListener('click',function(){go(i+1);});
-  prev.addEventListener('click',function(){go(i-1);});
 
   document.addEventListener('click',function(e){
     var o=e.target.closest('[data-open]');
@@ -344,23 +345,6 @@ body{background:radial-gradient(90% 60% at 50% 0,#1E2A20,#0B100C 70%)}</style>
       if(audio.paused){audio.play().then(function(){body.classList.add('is-playing');}).catch(function(){});}
       else{audio.pause();}
     }
-  });
-
-  /* swipe */
-  var sx=0, sy=0, tracking=false;
-  deck.addEventListener('touchstart',function(e){
-    if(e.touches.length!==1)return; tracking=true;
-    sx=e.touches[0].clientX; sy=e.touches[0].clientY;
-  },{passive:true});
-  deck.addEventListener('touchend',function(e){
-    if(!tracking)return; tracking=false;
-    var t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
-    if(Math.abs(dx)<52||Math.abs(dy)>Math.abs(dx)*1.4)return;
-    if(dx<0){go(i+1);}else{go(i-1);}
-  },{passive:true});
-  document.addEventListener('keydown',function(e){
-    if(e.key==='ArrowLeft')go(i+1);
-    if(e.key==='ArrowRight')go(i-1);
   });
 
   if(form){
